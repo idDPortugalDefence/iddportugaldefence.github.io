@@ -1,0 +1,88 @@
+{
+ "verificado": "2026-11-29T02:19:54.546Z",
+ "tudoBem": true,
+ "problemas": [],
+ "fontes": {
+  "Diário da República": {
+   "oportunidades": 20,
+   "atualizado": "2026-11-29T02:19:18.751Z",
+   "captura": {
+    "naOrigem": 104,
+    "lidas": 104,
+    "defesa": 0,
+    "detalheFalhou": 0
+   },
+   "ok": true
+  },
+  "NSPA": {
+   "oportunidades": 305,
+   "atualizado": "2026-11-29T02:19:18.751Z",
+   "captura": {
+    "naOrigem": 2000,
+    "lidas": 2000,
+    "malformadas": 0,
+    "semTitulo": 0,
+    "semPrazo": 0
+   },
+   "ok": true
+  },
+  "NATO": {
+   "oportunidades": 372,
+   "atualizado": "2026-11-29T02:19:18.751Z",
+   "captura": {
+    "naOrigem": 485,
+    "lidas": 484,
+    "semTitulo": 1
+   },
+   "ok": true
+  },
+  "UE": {
+   "oportunidades": 46,
+   "atualizado": "2026-11-29T02:19:18.751Z",
+   "captura": {
+    "naOrigemTotal": 41,
+    "lidas": 41,
+    "fed": 41
+   },
+   "ok": true
+  },
+  "UE concursos": {
+   "oportunidades": 5,
+   "atualizado": "2026-11-29T02:19:18.751Z",
+   "captura": {
+    "naOrigem": 1419,
+    "semEntidade": 0,
+    "semTitulo": 1
+   },
+   "ok": true
+  },
+  "NCIA": {
+   "oportunidades": 43,
+   "atualizado": "2026-11-29T02:12:05.119Z",
+   "captura": null,
+   "ok": true
+  }
+ },
+ "historico": {
+  "Diário da República": [
+   20
+  ],
+  "NSPA": [
+   305
+  ],
+  "NATO": [
+   372
+  ],
+  "UE": [
+   46
+  ],
+  "UE concursos": [
+   5
+  ],
+  "NCIA": [
+   43
+  ]
+ },
+ "seguidos": {},
+ "avisados": {}
+}
