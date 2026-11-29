@@ -96,11 +96,11 @@
   var W = wpMenu(); if (W) M = W;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function ext(u) { return /^https?:/.test(u) && u.indexOf(location.host) < 0; }
+  function ext(u) { return (/^https?:/.test(u) && u.indexOf(location.host) < 0) || /\.pdf([?#]|$)/i.test(u); }
   function a(u, cls, inner) {
     var h = url(u);
     if (!h) return '<span class="' + cls + ' iddm-soon" aria-disabled="true">' + inner + '</span>';
-    return '<a class="' + cls + '" href="' + esc(h) + '" target="_blank" rel="noopener">' + inner + '</a>';
+    return '<a class="' + cls + '" href="' + esc(h) + '"' + (ext(h) ? ' target="_blank" rel="noopener"' : '') + '>' + inner + '</a>';
   }
   function item(x) {
     return a(x.u, 'iddm-it', '<span class="iddm-ic">' + ic(x.ic) + '</span><span class="iddm-tx"><b>' + esc(x.n) + (x.u ? '' : ' <em>Em breve</em>') + '</b><small>' + esc(x.d) + '</small></span>');
@@ -120,22 +120,22 @@
   var logo = GH + 'assets/logo-idd.png';
   var html =
     '<div class="iddm-sp"></div><header class="iddm" role="banner"><div class="iddm-bar"><div class="iddm-w">' +
-    '<a class="iddm-logo" href="' + esc(BASE) + '" target="_blank" rel="noopener" aria-label="idD Portugal Defence, página inicial"><img src="' + logo + '" alt="idD Portugal Defence"></a>' +
+    '<a class="iddm-logo" href="' + esc(BASE) + '" aria-label="idD Portugal Defence, página inicial"><img src="' + logo + '" alt="idD Portugal Defence"></a>' +
     '<nav class="iddm-nav" aria-label="Menu principal"><ul>' +
     M.map(function (s) { if (!s.it.length) return '<li>' + a(s.u, 'iddm-tp', esc(s.t)) + '</li>'; return '<li><button type="button" class="iddm-tp' + (ativa(s) ? ' iddm-cur' : '') + '" data-k="' + s.k + '" aria-expanded="false" aria-controls="iddm-pn-' + s.k + '">' + esc(s.t) + '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button></li>'; }).join('') +
     '</ul></nav>' +
     '<div class="iddm-ac">' +
     '<button type="button" class="iddm-sb" data-search aria-label="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>' +
-    '<span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/" target="_blank" rel="noopener">EN</a></span>' +
-    '<a class="iddm-btn" href="' + esc(url('registo/')) + '" target="_blank" rel="noopener">Registar entidade</a>' +
+    '<span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/">EN</a></span>' +
+    '<a class="iddm-btn" href="' + esc(url('registo/')) + '">Registar entidade</a>' +
     '<button type="button" class="iddm-bg" data-burger aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>' +
     '</div></div></div>' +
     '<div class="iddm-mg">' + M.filter(function (s) { return s.it.length; }).map(painel).join('') + '</div>' +
-    '<div class="iddm-sr" data-sr hidden><form class="iddm-w" action="' + SITE + '/" method="get" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input type="search" name="s" placeholder="Pesquisar no site da idD" aria-label="Pesquisar"><button type="submit">Pesquisar</button><button type="button" class="iddm-x" data-search aria-label="Fechar pesquisa">×</button></form></div>' +
+    '<div class="iddm-sr" data-sr hidden><form class="iddm-w" action="' + SITE + '/" method="get"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input type="search" name="s" placeholder="Pesquisar no site da idD" aria-label="Pesquisar"><button type="submit">Pesquisar</button><button type="button" class="iddm-x" data-search aria-label="Fechar pesquisa">×</button></form></div>' +
     '</header><div class="iddm-ov" data-ov></div>' +
     '<div class="iddm-mb" data-mb aria-hidden="true"><div class="iddm-mb-in">' +
     M.map(function (s) { if (!s.it.length) return '<div class="iddm-mbs">' + a(s.u, 'iddm-mbt', esc(s.t)) + '</div>'; return '<div class="iddm-mbs"><button type="button" class="iddm-mbt" aria-expanded="false">' + esc(s.t) + '<i></i></button><div class="iddm-mbl"><div>' + s.it.map(item).join('') + '</div></div></div>'; }).join('') +
-    '<div class="iddm-mbf"><a class="iddm-btn" href="' + esc(url('registo/')) + '" target="_blank" rel="noopener">Registar entidade</a><span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/" target="_blank" rel="noopener">EN</a></span></div>' +
+    '<div class="iddm-mbf"><a class="iddm-btn" href="' + esc(url('registo/')) + '">Registar entidade</a><span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/">EN</a></span></div>' +
     '</div></div>';
 
   var box = document.createElement('div'); box.className = 'iddm-root'; box.innerHTML = html;
