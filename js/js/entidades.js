@@ -336,5 +336,7 @@
     S.lista = (j.lista || []).sort(function (a, b) { return a.curto.localeCompare(b.curto, 'pt'); });
     if (dq) DOMS.forEach(function (d) { if (d.id === dq || norm(d.nome) === norm(dq)) S.dom = [d.id]; });
     render();
+    var vq = new URLSearchParams(location.search).get('ver');
+    if (vq) { var ve = S.lista.filter(function (e) { return String(e.id) === vq || norm(e.curto) === norm(vq); })[0]; if (ve) abrir(ve.id); }
   }).catch(function () { $('[data-grid]').innerHTML = '<div class="pde-empty"><b>Não foi possível carregar as entidades.</b><span>Tente novamente dentro de alguns minutos.</span></div>'; });
 })();
