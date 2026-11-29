@@ -70,6 +70,35 @@
       f: { eb: 'Agenda', t: 'Próximos eventos', d: 'Feiras internacionais, missões e sessões para a indústria de Defesa.', u: '', c: 'Ver agenda' } }
   ];
 
+  /* Ler o menu do WordPress (Aparência > Menus), se esta página tiver o "Menu novo" escolhido */
+  function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim(); }
+  var ICK = [[/quem|sobre|idd$/, 'info'], [/grupo|particip/, 'rede'], [/desmilit/, 'escudo'], [/orgaos|equipa|administra/, 'pessoas'], [/transpar|gestao|document/, 'doc'], [/recrut|emprego/, 'mala'],
+    [/entidade|empresa|industria/, 'fabrica'], [/entrar|primeiros|licenc|credenc/, 'seta'], [/legisl|lei/, 'lei'], [/numero|estud|dado/, 'grafico'], [/regist/, 'mais'], [/nato|otan|nspa|ncia/, 'globo'],
+    [/\bue\b|europ|fed\b|edip/, 'estrelas'], [/nacion|portugal|diario/, 'pt'], [/nfdi|front door/, 'rede'], [/guia|agencia|programa/, 'livro'], [/noticia/, 'jornal'], [/agenda|evento/, 'agenda'], [/contact/, 'info']];
+  function icDe(n) { var t = norm(n); for (var i = 0; i < ICK.length; i++) if (ICK[i][0].test(t)) return ICK[i][1]; return 'seta'; }
+  function wpMenu() {
+    var re = window.IDDM_MENU ? new RegExp(window.IDDM_MENU, 'i') : /novo|teste/i;
+    var ul = [].filter.call(document.querySelectorAll('ul[id^="menu-"]'), function (u) { return re.test(u.id) && !u.closest('.iddm-root'); })[0];
+    if (!ul) return null;
+    function txt(a) { var s = a.querySelector('.menu-text'); var t = (s || a).cloneNode(true); [].forEach.call(t.querySelectorAll('.fusion-menu-description,.menu-item-description,.description,.fusion-megamenu-icon,.fusion-caret,.fusion-dropdown-indicator'), function (x) { x.remove(); }); return t.textContent.replace(/\s+/g, ' ').trim(); }
+    function des(a, li) { var d = (li.querySelector('.fusion-menu-description,.menu-item-description,.description') || {}).textContent || a.getAttribute('title') || ''; return d.replace(/\s+/g, ' ').trim(); }
+    function href(a) { var h = a.getAttribute('href') || ''; return (!h || h === '#' || /^javascript/i.test(h)) ? '' : a.href; }
+    var tops = [].filter.call(ul.children, function (li) { return li.tagName === 'LI' && !/lang-item|wpml|pll|search|fusion-menu-cart|fusion-custom-menu-item/.test(li.className); });
+    var R = tops.map(function (li) {
+      var a = li.querySelector('a'); if (!a) return null;
+      var t = txt(a), base = M.filter(function (s) { return norm(s.t) === norm(t); })[0] || {};
+      var subs = [].filter.call(li.querySelectorAll('li'), function (x) { var b = x.querySelector('a'); return b && x.closest('ul') !== ul; });
+      var it = subs.map(function (x) {
+        var b = x.querySelector('a'), n = txt(b); if (!n) return null;
+        var old = (base.it || []).filter(function (y) { return norm(y.n) === norm(n); })[0] || {};
+        return { n: n, d: des(b, x) || old.d || '', u: href(b), ic: old.ic || icDe(n) };
+      }).filter(Boolean);
+      return { k: 'w' + Math.random().toString(36).slice(2, 7), t: t, eb: base.eb || t, h: base.h || t, d: des(a, li) || base.d || '', it: it, f: base.f, u: it.length ? '' : href(a) };
+    }).filter(function (s) { return s && s.t; });
+    return R.length >= 2 ? R : null;
+  }
+  var W = wpMenu(); if (W) M = W;
+
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ext(u) { return /^https?:/.test(u) && u.indexOf(location.host) < 0; }
   function a(u, cls, inner) {
@@ -84,7 +113,7 @@
     return '<div class="iddm-pn" id="iddm-pn-' + s.k + '" role="region" aria-label="' + esc(s.t) + '"><div class="iddm-pw">' +
       '<div class="iddm-in"><span class="iddm-eb">' + esc(s.eb) + '</span><h3>' + esc(s.h) + '</h3><p>' + esc(s.d) + '</p></div>' +
       '<div class="iddm-ls' + (s.it.length > 3 ? ' iddm-2c' : '') + '">' + s.it.map(item).join('') + '</div>' +
-      a(s.f.u, 'iddm-ft', '<span class="iddm-eb">' + esc(s.f.eb) + '</span><b>' + esc(s.f.t) + '</b><small>' + esc(s.f.d) + '</small><span class="iddm-cta">' + (s.f.u ? esc(s.f.c) + ' <i>→</i>' : 'Em breve') + '</span>') +
+      (s.f ? a(s.f.u, 'iddm-ft', '<span class="iddm-eb">' + esc(s.f.eb) + '</span><b>' + esc(s.f.t) + '</b><small>' + esc(s.f.d) + '</small><span class="iddm-cta">' + (s.f.u ? esc(s.f.c) + ' <i>→</i>' : 'Em breve') + '</span>') : '<span></span>') +
       '</div></div>';
   }
 
@@ -97,7 +126,7 @@
     '<div class="iddm-sp"></div><header class="iddm" role="banner"><div class="iddm-bar"><div class="iddm-w">' +
     '<a class="iddm-logo" href="' + esc(BASE) + '" target="_blank" rel="noopener" aria-label="idD Portugal Defence, página inicial"><img src="' + logo + '" alt="idD Portugal Defence"></a>' +
     '<nav class="iddm-nav" aria-label="Menu principal"><ul>' +
-    M.map(function (s) { return '<li><button type="button" class="iddm-tp' + (ativa(s) ? ' iddm-cur' : '') + '" data-k="' + s.k + '" aria-expanded="false" aria-controls="iddm-pn-' + s.k + '">' + esc(s.t) + '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button></li>'; }).join('') +
+    M.map(function (s) { if (!s.it.length) return '<li>' + a(s.u, 'iddm-tp', esc(s.t)) + '</li>'; return '<li><button type="button" class="iddm-tp' + (ativa(s) ? ' iddm-cur' : '') + '" data-k="' + s.k + '" aria-expanded="false" aria-controls="iddm-pn-' + s.k + '">' + esc(s.t) + '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button></li>'; }).join('') +
     '</ul></nav>' +
     '<div class="iddm-ac">' +
     '<button type="button" class="iddm-sb" data-search aria-label="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>' +
@@ -105,11 +134,11 @@
     '<a class="iddm-btn" href="' + esc(url('registo/')) + '" target="_blank" rel="noopener">Registar entidade</a>' +
     '<button type="button" class="iddm-bg" data-burger aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>' +
     '</div></div></div>' +
-    '<div class="iddm-mg">' + M.map(painel).join('') + '</div>' +
+    '<div class="iddm-mg">' + M.filter(function (s) { return s.it.length; }).map(painel).join('') + '</div>' +
     '<div class="iddm-sr" data-sr hidden><form class="iddm-w" action="' + SITE + '/" method="get" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input type="search" name="s" placeholder="Pesquisar no site da idD" aria-label="Pesquisar"><button type="submit">Pesquisar</button><button type="button" class="iddm-x" data-search aria-label="Fechar pesquisa">×</button></form></div>' +
     '</header><div class="iddm-ov" data-ov></div>' +
     '<div class="iddm-mb" data-mb aria-hidden="true"><div class="iddm-mb-in">' +
-    M.map(function (s) { return '<div class="iddm-mbs"><button type="button" class="iddm-mbt" aria-expanded="false">' + esc(s.t) + '<i></i></button><div class="iddm-mbl"><div>' + s.it.map(item).join('') + '</div></div></div>'; }).join('') +
+    M.map(function (s) { if (!s.it.length) return '<div class="iddm-mbs">' + a(s.u, 'iddm-mbt', esc(s.t)) + '</div>'; return '<div class="iddm-mbs"><button type="button" class="iddm-mbt" aria-expanded="false">' + esc(s.t) + '<i></i></button><div class="iddm-mbl"><div>' + s.it.map(item).join('') + '</div></div></div>'; }).join('') +
     '<div class="iddm-mbf"><a class="iddm-btn" href="' + esc(url('registo/')) + '" target="_blank" rel="noopener">Registar entidade</a><span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/" target="_blank" rel="noopener">EN</a></span></div>' +
     '</div></div>';
 
