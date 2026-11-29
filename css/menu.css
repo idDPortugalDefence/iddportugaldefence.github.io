@@ -62,15 +62,14 @@
 .iddm-soon.iddm-it:hover .iddm-ic{background:#eef3ea}
 .iddm-soon.iddm-it:hover .iddm-ic svg{stroke:var(--g)}
 .iddm-soon .iddm-tx b{color:#7b877e}
-.iddm-ft{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:220px;padding:24px;border-radius:14px;background:var(--gx);color:#fff!important;overflow:hidden}
-.iddm-ft:before{content:"";position:absolute;inset:0;opacity:.16;background-image:linear-gradient(rgba(140,198,63,.7) 1px,transparent 1px),linear-gradient(90deg,rgba(140,198,63,.7) 1px,transparent 1px);background-size:30px 30px;-webkit-mask-image:radial-gradient(circle at 85% 15%,#000,transparent 70%);mask-image:radial-gradient(circle at 85% 15%,#000,transparent 70%)}
-.iddm-ft:after{content:"";position:absolute;right:-50px;top:-50px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(140,198,63,.35),transparent 70%)}
+.iddm-ft{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:220px;padding:24px;border-radius:8px;background:#2c5e3b;color:#fff!important;overflow:hidden}
 .iddm-ft .iddm-eb,.iddm-ft b,.iddm-ft small,.iddm-ft .iddm-cta{position:relative;z-index:1}
-.iddm-ft .iddm-eb{color:var(--l)}
+.iddm-ft .iddm-eb{color:rgba(255,255,255,.72)}
 .iddm-ft b{display:block;margin:8px 0 8px;font-size:19px;font-weight:800;line-height:1.25}
-.iddm-ft small{font-size:13px;line-height:1.55;color:rgba(255,255,255,.75)}
-.iddm-cta{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--l)}
+.iddm-ft small{font-size:13px;line-height:1.55;color:rgba(255,255,255,.85)}
+.iddm-cta{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;margin-top:18px;padding:8px 14px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.16);border-radius:30px;transition:background .25s}
 .iddm-cta i{font-style:normal;transition:transform .25s}
+.iddm-ft:hover .iddm-cta{background:rgba(255,255,255,.26)}
 .iddm-ft:hover .iddm-cta i{transform:translateX(4px)}
 .iddm-ov{position:fixed;inset:0;z-index:9980;background:rgba(14,30,20,.28);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
 .iddm-ov.iddm-vis{opacity:1;visibility:visible;transition:opacity .3s,visibility 0s}
