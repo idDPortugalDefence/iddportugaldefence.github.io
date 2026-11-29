@@ -14,6 +14,7 @@ fs.mkdirSync(saida, { recursive: true });
 const grava = (nome, obj) => fs.writeFileSync(path.join(saida, nome), JSON.stringify(obj));
 const agora = new Date().toISOString();
 
+const CAPTURA = {};
 async function dr() {
   // 1) dataset diário (damiaocode) + 2) leitura direta do DR (RSS + detalhe) + 3) recolha anterior ainda em prazo
   const fontes = [], erros = [];
@@ -46,9 +47,11 @@ async function drDireto() {
   if (!r.ok) throw new Error('RSS ' + r.status);
   const rss = await r.text();
   const nomes = CFG.emitentes.map(e => e.nome);
-  const itens = [...rss.matchAll(/<item>[\s\S]*?<title>([\s\S]*?)<\/title>[\s\S]*?<!\[CDATA\[([\s\S]*?)\]\]>[\s\S]*?<link><!\[CDATA\[([\s\S]*?)\]\]><\/link>/g)]
-    .map(m => ({ titulo: m[1].trim(), descricao: m[2].trim(), link: m[3].trim() }))
-    .filter(i => nomes.some(n => i.descricao.startsWith(n)));
+  const nItensRss = (rss.match(/<item>/g) || []).length;
+  const todos = [...rss.matchAll(/<item>[\s\S]*?<title>([\s\S]*?)<\/title>[\s\S]*?<!\[CDATA\[([\s\S]*?)\]\]>[\s\S]*?<link><!\[CDATA\[([\s\S]*?)\]\]><\/link>/g)]
+    .map(m => ({ titulo: m[1].trim(), descricao: m[2].trim(), link: m[3].trim() }));
+  const itens = todos.filter(i => nomes.some(n => i.descricao.startsWith(n)));
+  CAPTURA['Diário da República'] = { naOrigem: nItensRss, lidas: todos.length, defesa: itens.length, detalheFalhou: 0 };
   if (!itens.length) return [];
   let tok = 'T6C+9iB49TLra4jEsMeSckDMNhQ=', cookie = '';
   try {
@@ -66,11 +69,11 @@ async function drDireto() {
     try {
       const d = await fetch(base + '/dr/screenservices/dr/Legislacao_Conteudos/Conteudo_Detalhe/DataActionGetAllConteudoDetalheData', {
         method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/json; charset=UTF-8', Accept: 'application/json', 'x-csrftoken': tok, 'outsystems-locale': 'pt-PT', Cookie: cookie }, body: JSON.stringify(corpo) });
-      if (!d.ok) continue;
+      if (!d.ok) { CAPTURA['Diário da República'].detalheFalhou++; continue; }
       const c = ((await d.json()).data || {}).DetalheConteudo || {};
-      if (!c.Texto) continue;
+      if (!c.Texto) { CAPTURA['Diário da República'].detalheFalhou++; continue; }
       out.push({ link: it.link, entidade: c.Emissor || '', designacao_contrato: c.Sumario || '', detalhes_completos: c.Texto, pdf: c.URL_PDF || '' });
-    } catch (e) {}
+    } catch (e) { CAPTURA['Diário da República'].detalheFalhou++; }
   }
   return out;
 }
@@ -100,7 +103,7 @@ async function nspa() {
   const data = (s, fim) => { const m = String(s || '').match(/(\d{1,2}) (\w{3}) (\d{4})(?: (\d{2}):(\d{2}))?/); if (!m || !MES[m[2]]) return null; return `${m[3]}-${MES[m[2]]}-${m[1].padStart(2, '0')}T${m[4] ? m[4] + ':' + m[5] : (fim ? '23:59' : '00:00')}:00`; };
   const txt = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
   const agoraIso = new Date().toISOString().slice(0, 16), lista = [], vistos = new Set();
-  let total = 0;
+  let total = 0, malformadas = 0, semTitulo = 0, semPrazo = 0;
   for (let pg = 1; pg <= 10; pg++) {
     let h;
     if (process.env.NSPA_FIXTURE) { if (pg > 1) break; h = fs.readFileSync(process.env.NSPA_FIXTURE, 'utf8'); }
@@ -115,7 +118,7 @@ async function nspa() {
     for (const [, rid, corpo] of linhas) {
       total++;
       const td = [...corpo.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(m => m[1]);
-      if (td.length < 6) continue;
+      if (td.length < 6) { malformadas++; continue; }
       const estado = txt(td[3]);
       if (/closed|cancel|award|withdraw|suspend/i.test(estado) || !/publish|amend|open/i.test(estado)) continue;
       const c0 = td[0].split(/<br\s*\/?>/i), c1 = td[1].split(/<br\s*\/?>/i), c2 = td[2].split(/<br\s*\/?>/i);
@@ -127,6 +130,8 @@ async function nspa() {
       if (!fbo && prazo && prazo < agoraIso) continue;
       const url = ((corpo.match(/href="(\/eProcurement5G\/[^"]*RowIDEncrypted=[^"&]+)/) || [])[1] || '').replace(/&amp;/g, '&');
       const id = 'NSPA:' + ref + ':' + rid.slice(-10);
+      if (!titulo) semTitulo++;
+      if (!prazo && !fbo) semPrazo++;
       if (!titulo || vistos.has(id)) continue;
       vistos.add(id); ativasNaPagina++;
       lista.push({ id, fonte: 'nspa', entidade: 'NSPA', entidadeNome: 'NATO Support and Procurement Agency' + (orgNome ? ' · ' + orgNome : ''), tipo, tipoNome: natureza,
@@ -135,6 +140,7 @@ async function nspa() {
     }
     if (pg >= 4 && !ativasNaPagina) break;
   }
+  CAPTURA['NSPA'] = { naOrigem: total, lidas: total - malformadas, malformadas, semTitulo, semPrazo };
   if (!lista.length) throw new Error('NSPA sem resultados');
   grava('nspa.json', { gerado: agora, fonte: B + '/eProcurement5G/Opportunities/OpportunitiesList', lidas: total, lista });
   return lista.length + ' em aberto (de ' + total + ' lidas)';
@@ -158,6 +164,7 @@ async function nato() {
     p++;
   } while (p <= total && p <= 50);
   let lista = core.natoBuild(items);
+  CAPTURA['NATO'] = { naOrigem: items.length, lidas: lista.length, semTitulo: items.length - lista.length };
   if (!lista.length) throw new Error('NATO sem resultados');
   lista = juntaPortal(lista, 'NCIA', 'ncia.json', 6);
   lista = juntaPortal(lista, 'NSPA', 'nspa.json', 6);
@@ -179,7 +186,9 @@ async function ue() {
     total = Math.ceil((j.totalResults || 0) / 100);
     p++;
   } while (p <= total && p <= 30);
+  CAPTURA['UE'] = { naOrigemTotal: results.length };
   const lista = core.ueBuild(results.filter(x => ((x.metadata || {}).frameworkProgramme || [])[0] === '44181033'));
+  CAPTURA['UE'].lidas = lista.length; CAPTURA['UE'].fed = results.filter(x => ((x.metadata || {}).frameworkProgramme || [])[0] === '44181033').length;
   let conc = [];
   try { conc = JSON.parse(fs.readFileSync(path.join(saida, 'ue-concursos.json'), 'utf8')).lista || []; } catch (e) {}
   grava('ue.json', { gerado: agora, lista: lista.concat(conc) });
@@ -250,12 +259,15 @@ async function ueConcursos() {
     entidades: results.reduce((a, x) => { const n = caName(x); a[n] = (a[n] || 0) + 1; return a; }, {}),
     escolhidas: lista.reduce((a, o) => { a[o.entidade + ' | ' + o.entidadeNome] = (a[o.entidadeNome && o.entidade + ' | ' + o.entidadeNome] || 0) + 1; return a; }, {}),
     exemplos: results.slice(0, 3) }, null, 1));
+  CAPTURA['UE concursos'] = { naOrigem: results.length, semEntidade: results.filter(x => !caName(x)).length, semTitulo: results.filter(x => !g(x, 'title')).length };
   grava('ue-concursos.json', { gerado: agora, lista });
   return lista.length + ' (de ' + results.length + ' concursos abertos)';
 }
 
 let erros = 0;
+const execucao = {};
 for (const [nome, f] of [['Diário da República', dr], ['NSPA', nspa], ['NATO', nato], ['UE concursos', ueConcursos], ['UE', ue]]) {
-  try { console.log(`${nome}: ${await f()} oportunidades`); }
-  catch (e) { erros++; console.error(`${nome}: erro (${e.message}); mantém-se a recolha anterior`); }
+  try { const r = await f(); execucao[nome] = { ok: true, resultado: String(r) }; console.log(`${nome}: ${r} oportunidades`); }
+  catch (e) { erros++; execucao[nome] = { ok: false, erro: String(e && e.message || e).slice(0, 300) }; console.error(`${nome}: erro (${e.message}); mantém-se a recolha anterior`); }
 }
+try { fs.writeFileSync('recolha-execucao.json', JSON.stringify({ quando: new Date().toISOString(), execucao, captura: CAPTURA }, null, 1)); } catch (e) {}
