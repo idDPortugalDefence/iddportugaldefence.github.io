@@ -158,7 +158,7 @@
     '<p class="pdx-aviso"><b>Nota:</b> as oportunidades apresentadas nesta página são recolhidas de forma automática das plataformas oficiais de cada entidade (Diário da República, agências da NATO e Comissão Europeia). O conteúdo, os prazos e as condições são da responsabilidade das entidades que os publicam. A idD divulga esta informação para facilitar o acesso da indústria de Defesa portuguesa, mas não garante a sua exatidão nem a sua atualização. Consulte sempre a fonte oficial antes de apresentar uma candidatura.</p>' +
     '<div class="pdx-more"><button type="button" class="pdx-btn pdx-btn-o" data-more hidden>Mostrar mais</button></div>' +
     '<div class="pdx-selbar" data-selbar hidden><div class="pdx-selbar-t"><b data-seltot></b><small data-selsub></small></div><div class="pdx-selbar-a"><button type="button" class="pdx-sb-l" data-selview></button><button type="button" class="pdx-sb-l" data-selclear>Limpar seleção</button><button type="button" class="pdx-sb-p" data-pdf>Catálogo PDF</button></div></div>' +
-    '<div class="pdx-dlg" data-dlg hidden><div class="pdx-dlg-bg" data-close></div><div class="pdx-dlg-in" role="dialog" aria-modal="true"><button type="button" class="pdx-x" data-close aria-label="Fechar">×</button><div data-body></div></div></div>';
+    '<div class="pdx-dlg" data-dlg hidden><div class="pdx-dlg-bg" data-close></div><div class="pdx-dlg-in" role="dialog" aria-modal="true"><div class="pdx-xw"><button type="button" class="pdx-x" data-close aria-label="Fechar">×</button></div><div data-body></div></div></div>';
   var $ = function (s) { return mount.querySelector(s); };
 
   /* ---------- desenho ---------- */

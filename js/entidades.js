@@ -44,7 +44,7 @@
       '<label class="pde-ck"><input type="checkbox" data-o="idx"><span><b>Índice</b><small>Lista das entidades com ligação para cada ficha</small></span></label>' +
       '<p class="pde-op-n">O catálogo inclui sempre a capa, as fichas das entidades selecionadas e a contracapa. Na janela de impressão escolha "Guardar como PDF" e ative "Gráficos de fundo".</p>' +
       '<button type="button" class="pde-btn pde-btn-w" data-go>Gerar catálogo PDF</button></div></div></div>' +
-    '<div class="pde-dlg" data-dlg hidden><div class="pde-dlg-bg" data-close></div><div class="pde-dlg-in" role="dialog" aria-modal="true"><button type="button" class="pde-x" data-close aria-label="Fechar">×</button><div data-body></div></div></div>';
+    '<div class="pde-dlg" data-dlg hidden><div class="pde-dlg-bg" data-close></div><div class="pde-dlg-in" role="dialog" aria-modal="true"><div class="pde-xw"><button type="button" class="pde-x" data-close aria-label="Fechar">×</button></div><div data-body></div></div></div>';
   var $ = function (s) { return mount.querySelector(s); };
 
   function filtradas(semDist) {
