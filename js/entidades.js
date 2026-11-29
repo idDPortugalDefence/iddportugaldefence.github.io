@@ -19,9 +19,10 @@
   function svg(p) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + p + '</svg>'; }
   function host(u) { return String(u || '').replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, ''); }
   function n(x) { return x === 1 ? '1 entidade' : x + ' entidades'; }
+  function part(e) { return e.pctIdD != null && e.pctIdD !== ''; }
   function pct(v) { return String(v).replace('.', ',') + '%'; }
 
-  var S = { lista: [], dom: [], dist: null, q: '', soSel: false };
+  var S = { lista: [], dom: [], set: [], setAll: false, dist: null, q: '', soSel: false };
   var SK = 'idd-entidades-selecao', OK = 'idd-entidades-catalogo', SEL = {}, OPT = { num: true, grp: true, idx: true };
   try { (JSON.parse(localStorage.getItem(SK) || '[]') || []).forEach(function (x) { SEL[x] = 1; }); } catch (e) {}
   try { var oo = JSON.parse(localStorage.getItem(OK) || 'null'); if (oo) OPT = oo; } catch (e) {}
@@ -31,9 +32,9 @@
   function dnomes(e) { return e.dominios.map(function (d) { var x = DOMS.filter(function (y) { return y.id === d; })[0]; return x ? x.nome : ''; }).filter(Boolean); }
 
   mount.innerHTML =
-    '<div class="pde-doms" data-doms></div>' +
+    '<div class="pde-doms" data-doms></div><div class="pde-sets" data-sets hidden></div>' +
     '<div class="pde-bar"><label class="pde-q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Pesquisar por nome, setor ou concelho" data-q aria-label="Pesquisar entidades"></label><div class="pde-act" data-act></div><span class="pde-res"><span data-res></span><button type="button" class="pde-lnk" data-pickall></button></span></div>' +
-    '<div class="pde-grid" data-grid><div class="pde-sk"></div><div class="pde-sk"></div><div class="pde-sk"></div></div>' +
+    '<div class="pde-grid" data-grid><div class="pde-sk"></div><div class="pde-sk"></div><div class="pde-sk"></div></div><div class="pde-more"><button type="button" data-more hidden></button></div>' +
     '<div class="pde-map-wrap"><div class="pde-map" data-map></div><div class="pde-panel" data-panel></div></div>' +
     '<div class="pde-selbar" data-selbar hidden><div><b data-seltot></b><small data-selsub></small></div><div class="pde-selbar-a"><button type="button" class="pde-sb-l" data-selview></button><button type="button" class="pde-sb-l" data-selclear>Limpar seleção</button><button type="button" class="pde-sb-p" data-pdf>Catálogo PDF</button></div></div>' +
     '<div class="pde-dlg" data-opts hidden><div class="pde-dlg-bg" data-oclose></div><div class="pde-dlg-in pde-op-in" role="dialog" aria-modal="true"><button type="button" class="pde-x pde-x-d" data-oclose aria-label="Fechar">×</button>' +
@@ -48,7 +49,7 @@
 
   function filtradas(semDist) {
     return S.lista.filter(function (e) {
-      return (!S.soSel || SEL[e.id]) && (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) &&
+      return (!S.soSel || SEL[e.id]) && (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) && (!S.set.length || S.set.some(function (x) { return e.setores.indexOf(x) > -1; })) &&
         (semDist || !S.dist || e.distrito === S.dist) &&
         (!S.q || norm([e.nome, e.curto, e.tag, e.setores.join(' '), e.concelho, e.distrito, e.resumo].join(' ')).indexOf(norm(S.q)) > -1);
     });
@@ -60,6 +61,21 @@
       var c = S.lista.filter(function (e) { return e.dominios.indexOf(d.id) > -1; }).length, on = S.dom.indexOf(d.id) > -1;
       return '<button type="button" class="pde-dom' + (on ? ' pde-on' : '') + '" data-dom="' + d.id + '" aria-pressed="' + on + '"><span class="pde-ic">' + svg(d.ic) + '</span><b>' + d.nome + '</b><span>' + n(c) + '</span></button>';
     }).join('');
+  }
+
+  var SETN = { 'Metalomecânica & Processos Produtivos': 'Metalomecânica e processos produtivos', 'Robótica & Automatização & Eletrónica': 'Robótica, automação e eletrónica', 'Têxtil & Vestuário & Calçado & EPI': 'Têxtil, vestuário, calçado e EPI', 'Inteligência Artificial & Realidade Aumentada': 'IA e realidade aumentada', 'Construção & Engenharia Civil': 'Construção e engenharia civil', 'Formação & Consultoria': 'Formação e consultoria', 'Saúde & NBQR': 'Saúde e NBQR', 'TTO': 'Transferência de tecnologia', 'C4i': 'C4I' };
+  function setNome(x) { return SETN[x] || x; }
+  function renderSets() {
+    var box = $('[data-sets]'); if (!box) return;
+    var base = S.lista.filter(function (e) { return !S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; }); });
+    var c = {}; base.forEach(function (e) { e.setores.forEach(function (x) { c[x] = (c[x] || 0) + 1; }); });
+    var all = Object.keys(c).concat(S.set.filter(function (x) { return !c[x]; })).sort(function (a, b) { return setNome(a).localeCompare(setNome(b), 'pt'); });
+    if (all.length < 2) { box.hidden = true; return; } box.hidden = false;
+    var lim = S.setAll ? all.length : 12, mostra = all.filter(function (x, i) { return i < lim || S.set.indexOf(x) > -1; });
+    box.innerHTML = '<span class="pde-sets-t">Setores de atividade' + (S.set.length ? ' <em>' + S.set.length + ' selecionado' + (S.set.length > 1 ? 's' : '') + '</em>' : '') + '</span><div class="pde-sets-l">' +
+      mostra.map(function (x) { var on = S.set.indexOf(x) > -1; return '<button type="button" class="pde-st' + (on ? ' pde-on' : '') + '" data-set="' + esc(x) + '" aria-pressed="' + on + '">' + esc(setNome(x)) + '<span>' + (c[x] || 0) + '</span></button>'; }).join('') +
+      (all.length > 12 ? '<button type="button" class="pde-st-m" data-setall>' + (S.setAll ? 'Ver menos' : 'Ver todos (' + all.length + ')') + '</button>' : '') +
+      (S.set.length ? '<button type="button" class="pde-st-m" data-setclr>Limpar setores</button>' : '') + '</div>';
   }
 
   /* ---------- mapa ---------- */
@@ -101,22 +117,42 @@
     $('[data-panel]').innerHTML = '<button type="button" class="pde-back" data-dist="">← Todo o país</button><span class="pde-eb">Distrito</span><h3>' + esc(S.dist) + ' · ' + n(L.length) + '</h3>' +
       '<div class="pde-ml">' + L.map(function (e) { return '<button type="button" class="pde-mi" data-ent="' + e.id + '">' + logoBox(e) + '<span><b>' + esc(e.curto) + '</b><small>' + esc(e.concelho) + '</small></span></button>'; }).join('') + '</div>';
   }
-  function logoBox(e) { return '<span class="pde-lg">' + (e.logo ? '<img src="' + BASE + 'assets/' + esc(e.logo) + '" alt="" loading="lazy">' : '<i>' + esc(e.curto.slice(0, 2)) + '</i>') + '</span>'; }
+  function inic(n) { var w = String(n || '').replace(/\(.*?\)/g, '').split(/[\s\-–,.&]+/).filter(function (x) { return x && /[A-Za-zÀ-ÿ0-9]/.test(x[0]) && !/^(a|o|de|da|do|das|dos|e|the|of|lda|sa|ltd|unipessoal)$/i.test(x); }); return (w.length > 1 ? w[0][0] + w[1][0] : (w[0] || n || '').slice(0, 2)).toUpperCase(); }
+  function logoBox(e) { return '<span class="pde-lg">' + (e.logo ? '<img src="' + BASE + 'assets/' + esc(e.logo) + '" alt="" loading="lazy">' : '<i>' + esc(inic(e.curto)) + '</i>') + '</span>'; }
 
   /* ---------- lista ---------- */
+  var DCUR = { mar: 'Mar', ter: 'Terra', aer: 'Ar', esp: 'Espaço', cib: 'Ciber' };
+  function curtoLocal(t) {
+    t = String(t || '');
+    if (t.length <= 14) return t;
+    var w = t.split(' ');
+    return w.map(function (x, i) { return i === w.length - 1 || /^(de|do|da|dos|das|e)$/i.test(x) ? x : x.charAt(0) + '.'; }).join(' ');
+  }
   function cartao(e) {
-    var dn = e.dominios.map(function (d) { var x = DOMS.filter(function (y) { return y.id === d; })[0]; return x ? x.nome : ''; }).filter(Boolean);
     var on = SEL[e.id];
-    return '<div class="pde-cw' + (on ? ' pde-picked' : '') + '"><button type="button" class="pde-pick' + (on ? ' pde-on' : '') + '" data-pick="' + e.id + '" aria-pressed="' + !!on + '">' + (on ? '✓ Selecionada' : '+ Selecionar') + '</button><button type="button" class="pde-c" data-ent="' + e.id + '"><span class="pde-ph"' + (e.foto ? ' style="background-image:url(\'' + BASE + 'assets/' + esc(e.foto) + '\')"' : '') + '><span class="pde-gr">Grupo idD · ' + pct(e.pctIdD) + '</span></span>' +
-      '<span class="pde-cb">' + logoBox(e) + '<span class="pde-tg">' + esc(e.tag) + '</span><b>' + esc(e.curto) + '</b><small>' + esc(e.resumo) + '</small>' +
-      '<span class="pde-meta"><span>' + esc(e.concelho) + ', ' + esc(e.distrito) + '</span>' + (dn.length ? '<span>' + esc(dn.join(' · ')) + '</span>' : '') + '</span></span></button></div>';
+    var doms = DOMS.map(function (d) {
+      var a = e.dominios.indexOf(d.id) > -1;
+      return '<span class="pde-dt' + (a ? ' pde-dt-on' : '') + '" title="' + esc(d.nome) + (a ? '' : ' (não)') + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + d.ic + '</svg><em>' + DCUR[d.id] + '</em></span>';
+    }).join('');
+    return '<div class="pde-cw' + (on ? ' pde-picked' : '') + '">' +
+      '<div class="pde-band"><button type="button" class="pde-pick' + (on ? ' pde-on' : '') + '" data-pick="' + e.id + '" aria-pressed="' + !!on + '">' + (on ? '✓ Selecionada' : '+ Selecionar') + '</button>' + (part(e) ? '<span>Grupo idD</span>' : '') + '</div>' +
+      '<button type="button" class="pde-c" data-ent="' + e.id + '" aria-label="Ver ' + esc(e.curto) + '">' +
+      '<span class="pde-ph' + (e.foto ? ' pde-ph-img' : '') + '"' + (e.foto ? ' style="background-image:url(\'' + BASE + 'assets/' + esc(e.foto) + '\')"' : '') + '>' + (e.foto ? '' : '<em class="pde-ph-w">' + esc(e.tag) + '</em>') + '</span>' +
+      '<span class="pde-cb">' + logoBox(e) + '<b>' + esc(e.curto) + '</b><small>' + esc(e.resumo) + '</small>' +
+      '<span class="pde-kvs"><span><i>Setor</i><u></u><strong>' + esc(e.tag) + '</strong></span><span><i>Sede</i><u></u><strong title="' + esc(e.concelho) + '">' + esc(curtoLocal(e.concelho)) + '</strong></span>' + (part(e) ? '<span><i>Participação idD</i><u></u><strong>' + pct(e.pctIdD) + '</strong></span>' : '<span><i>Website</i><u></u><strong>' + (e.url ? esc(host(e.url)) : '—') + '</strong></span>') + '</span>' +
+      '<span class="pde-dts" aria-label="Domínios: ' + esc(e.dominios.map(function (d) { return DCUR[d]; }).join(', ')) + '">' + doms + '</span></span></button></div>';
+  }
+  var PASSO = 24;
+  function cartaoRegisto() {
+    return '<a class="pde-c-reg" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/" target="_blank" rel="noopener"><span class="pde-c-reg-p">+</span><b>Registe a sua entidade</b><small>Empresas, associações e centros de I&amp;D que trabalham para a Defesa.</small></a>';
   }
   function render() {
-    renderDoms(); renderMap(); renderPanel();
+    renderDoms(); renderSets(); renderMap(); renderPanel();
     var L = filtradas();
     $('[data-res]').textContent = n(L.length);
     var act = [];
     S.dom.forEach(function (d) { var x = DOMS.filter(function (y) { return y.id === d; })[0]; act.push('<button type="button" class="pde-fc" data-undom="' + d + '">' + x.nome + ' ×</button>'); });
+    S.set.forEach(function (x) { act.push('<button type="button" class="pde-fc" data-unset="' + esc(x) + '">' + esc(setNome(x)) + ' ×</button>'); });
     if (S.dist) act.push('<button type="button" class="pde-fc" data-dist="">' + esc(S.dist) + ' ×</button>');
     if (act.length > 1) act.push('<button type="button" class="pde-clr" data-clear>Limpar filtros</button>');
     $('[data-act]').innerHTML = act.join('');
@@ -129,7 +165,9 @@
     $('[data-selsub]').textContent = Object.keys(dc).map(function (d) { return d + ' ' + dc[d]; }).join(' · ');
     $('[data-selview]').textContent = S.soSel ? 'Ver todas' : 'Ver só a seleção';
     $('[data-pdf]').textContent = 'Catálogo PDF (' + ns.length + ')'; $('[data-pdf]').disabled = !ns.length;
-    $('[data-grid]').innerHTML = L.length ? L.map(cartao).join('') : '<div class="pde-empty"><b>Sem entidades com estes critérios.</b><span>Experimente limpar os filtros ou a pesquisa.</span></div>';
+    var lim = S.lim || PASSO, vis = L.slice(0, lim), mb = $('[data-more]');
+    mb.hidden = L.length <= lim; mb.textContent = 'Mostrar mais ' + Math.min(PASSO, L.length - lim) + ' (' + n(L.length - lim) + ' por ver)';
+    $('[data-grid]').innerHTML = L.length ? vis.map(cartao).join('') + (S.soSel || L.length > lim ? '' : cartaoRegisto()) : '<div class="pde-empty"><b>Sem entidades com estes critérios.</b><span>Experimente limpar os filtros ou a pesquisa.</span></div>';
   }
   function abrir(id) {
     var e = S.lista.filter(function (x) { return String(x.id) === String(id); })[0]; if (!e) return;
@@ -138,7 +176,7 @@
     $('[data-body]').innerHTML = '<div class="pde-dh"' + (e.foto ? ' style="background-image:linear-gradient(0deg,rgba(20,48,30,.95),rgba(20,48,30,.35)),url(\'' + BASE + 'assets/' + esc(e.foto) + '\')"' : '') + '>' + logoBox(e) + '<span class="pde-tg">' + esc(e.tag) + '</span><h2>' + esc(e.nome) + '</h2></div>' +
       '<div class="pde-db"><p>' + esc(e.descricao || e.resumo) + '</p><div class="pde-kvs">' +
       row('Localização', esc(e.concelho + ', ' + e.distrito)) + row('Domínios', esc(dn.join(' · '))) + row('Setores', esc(e.setores.join(' · '))) +
-      row('Participação da idD', '<span class="pde-pc"><i><em style="width:' + e.pctIdD + '%"></em></i>' + pct(e.pctIdD) + '</span>' + (e.outros ? '<small>' + esc(e.outros) + '</small>' : '')) +
+      (part(e) ? row('Participação da idD', '<span class="pde-pc"><i><em style="width:' + e.pctIdD + '%"></em></i>' + pct(e.pctIdD) + '</span>' + (e.outros ? '<small>' + esc(e.outros) + '</small>' : '')) : '') +
       row('Website', e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(host(e.url)) + ' ↗</a>' : '') +
       row('E-mail', e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') + '</div>' +
       (e.url ? '<a class="pde-btn" href="' + esc(e.url) + '" target="_blank" rel="noopener">Visitar o site ↗</a>' : '') +
@@ -162,49 +200,62 @@
   var GRP = [['8', '', 'Empresas'], ['440', 'M€', 'Volume de negócios'], ['3.000', '', 'Colaboradores'], ['350', 'M€', 'Exportações']];
   function catalogo() {
     var L = S.lista.filter(function (e) { return SEL[e.id]; }).sort(function (a, b) { return a.curto.localeCompare(b.curto, 'pt'); }); if (!L.length) return;
-    var IMG = function (p) { return BASE + 'assets/' + p; }, logo = function (e) { return e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<i>' + esc(e.curto.slice(0, 2)) + '</i>'; };
-    var dc = {}, dist = {}; L.forEach(function (e) { dnomes(e).forEach(function (d) { dc[d] = (dc[d] || 0) + 1; }); dist[e.distrito] = 1; });
-    var filtros = S.dom.map(function (d) { return DOMS.filter(function (y) { return y.id === d; })[0].nome; }).concat(S.dist ? [S.dist] : []);
-    var h = '<section class="pec-cv"><div class="pec-in"><img class="pec-logo" src="' + IMG('logo-idd-white.png') + '" alt="idD Portugal Defence">' +
-      '<div class="pec-mid"><span class="pec-eb">Catálogo · ' + new Date().getFullYear() + '</span><h1>Indústria de Defesa <b>portuguesa</b></h1>' +
-      '<div class="pec-sel"><b>' + (L.length === 1 ? '1 entidade selecionada' : L.length + ' entidades selecionadas') + '</b>' + (filtros.length ? '<small>Filtros: ' + esc(filtros.join(' · ')) + '</small>' : '') +
-      '<div class="pec-chips">' + Object.keys(dc).map(function (d) { return '<span>' + esc(d) + ' · ' + dc[d] + '</span>'; }).join('') + '</div></div></div>' +
-      '<div class="pec-ft"><div class="pec-st"><div><b>' + L.length + '</b><span>Entidades</span></div><div><b>' + Object.keys(dc).length + '</b><span>Domínios</span></div><div><b>' + Object.keys(dist).length + '</b><span>Distritos</span></div></div>' +
-      '<div class="pec-bt"><span>' + hoje() + '</span><span>www.iddportugal.pt</span></div></div></div></section>';
-    if (OPT.num) h += '<section class="pec-dk"><div class="pec-in"><span class="pec-eb">Indústria de Defesa portuguesa</span><h2>Os números da <b>indústria de Defesa</b></h2>' +
-      '<p class="pec-lead">Empresas, universidades e centros de I&amp;D que intervêm em todo o ciclo de vida dos sistemas de defesa, da conceção ao apoio, integrados em cadeias de abastecimento globais.</p>' +
-      '<div class="pec-kp">' + NUM.map(function (k) { return '<div><b>' + k[0] + (k[1] ? '<small> ' + k[1] + '</small>' : '') + '</b><h3>' + k[2] + '</h3><p>' + k[3] + '</p></div>'; }).join('') + '</div>' +
-      '<div class="pec-dm">' + DOMS.map(function (d) { return '<span>' + svg(d.ic) + d.nome + '</span>'; }).join('') + '</div>' +
-      '<p class="pec-src">Dados atualizados em março de 2026 · Fontes: idD, INFORMA, IES, INE e Banco de Portugal</p></div></section>';
+    var IMG = function (p) { return BASE + 'assets/' + p; }, logo = function (e) { return e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<i>' + esc(inic(e.curto)) + '</i>'; };
+    var secs = {}, dist = {}; L.forEach(function (e) { e.setores.forEach(function (x) { secs[x] = (secs[x] || 0) + 1; }); if (e.distrito) dist[e.distrito] = 1; });
+    var partes = S.dom.map(function (d) { return ['Domínio', DOMS.filter(function (y) { return y.id === d; })[0].nome]; })
+      .concat(S.set.map(function (x) { return ['Setor', setNome(x)]; })).concat(S.dist ? [['Distrito', S.dist]] : []).concat(S.q ? [['Pesquisa', S.q]] : []);
+    var cab = partes[0], resto = partes.slice(1), ano = new Date().getFullYear();
+    var ic = cab && cab[0] === 'Domínio' ? '<i class="cv-ic">' + svg(DOMS.filter(function (y) { return y.nome === cab[1]; })[0].ic) + '</i>' : '';
+    var h = '<section class="cv"><div class="cv-top"><img src="' + IMG('logo-idd-white.png') + '" alt=""><span>' + hoje() + '</span></div>' +
+      '<div class="cv-mid"><div class="cv-ey">Catálogo · ' + ano + '</div><h1>Indústria de Defesa <b>portuguesa</b></h1>' +
+      '<div class="cv-sel"><span>' + ic + esc(cab ? cab[0] : 'Seleção') + '</span><b>' + esc(cab ? cab[1] : (L.length === 1 ? '1 entidade selecionada' : L.length + ' entidades selecionadas')) + '</b></div>' +
+      (resto.length ? '<div class="cv-chips">' + resto.map(function (p) { return '<span><em>' + esc(p[0]) + '</em>' + esc(p[1]) + '</span>'; }).join('') + '</div>' : '') + '</div>' +
+      '<img class="cv-mosaic" src="' + IMG('mosaic.webp') + '" alt="">' +
+      '<div class="cv-stats"><div><b>' + L.length + '</b><span>' + (L.length === 1 ? 'entidade' : 'entidades') + '</span></div><div><b>' + Object.keys(secs).length + '</b><span>setores de atividade</span></div><div><b>' + Object.keys(dist).length + '</b><span>distritos e regiões</span></div></div>' +
+      '<div class="cv-bot"><a href="https://www.iddportugal.pt">iddportugal.pt</a></div></section>';
+    if (OPT.num) h += '<section class="pg pg-dark"><div class="pg-in"><div class="pg-head"><div><div class="pg-ey">Indústria de Defesa portuguesa</div><h2 class="pg-h">Os números da <b>indústria de Defesa</b></h2></div><div class="pg-date"><span>Dados atualizados</span><b>março 2026</b></div></div>' +
+      '<p class="pg-lead">Empresas, universidades e centros de I&amp;D que intervêm em todo o ciclo de vida dos sistemas de defesa, da conceção ao apoio, integrados em cadeias de abastecimento globais.</p>' +
+      '<div class="pg-kpis">' + NUM.map(function (k) { return '<div><b>' + k[0] + (k[1] ? '<small>' + k[1] + '</small>' : '') + '</b><h3>' + k[2] + '</h3><p>' + k[3] + '</p></div>'; }).join('') + '</div>' +
+      '<div class="pg-doms">' + DOMS.map(function (d) { return '<span>' + d.nome + '</span>'; }).join('') + '</div>' +
+      '<div class="pg-foot"><img src="' + IMG('logo-idd-white.png') + '" alt=""><p>Números da indústria da factsheet "Economia de Defesa em Portugal" (março de 2026). Fontes: idD, INFORMA, IES, INE e Banco de Portugal. A lista de entidades deste catálogo vem da base de dados da idD, pelo que o número de entidades pode ser diferente.</p></div></div></section>';
     if (OPT.grp) {
-      var P = S.lista.slice().sort(function (a, b) { return b.pctIdD - a.pctIdD; });
-      h += '<section class="pec-gp"><span class="pec-eb2">Grupo idD Portugal</span><h2>O grupo <b>em números</b></h2><p class="pec-lead2">Dados de 2025 do grupo idD Portugal Defence.</p>' +
-        '<div class="pec-gn">' + GRP.map(function (k) { return '<div><b>' + k[0] + (k[1] ? '<small> ' + k[1] + '</small>' : '') + '</b><span>' + k[2] + '</span></div>'; }).join('') + '</div>' +
-        '<h3 class="pec-gh">Empresas <b>participadas</b></h3><div class="pec-gc">' + P.map(function (e) {
-          return '<div class="pec-pc"><span class="pec-ph"' + (e.foto ? ' style="background-image:url(\'' + IMG(e.foto) + '\')"' : '') + '></span><div class="pec-pb"><span class="pec-tg">' + esc(e.tag) + '</span><b>' + esc(e.curto) + '</b><small>' + esc(e.resumo) + '</small>' +
-            '<span class="pec-bar"><i><em style="width:' + e.pctIdD + '%"></em></i>' + pct(e.pctIdD) + '</span>' + (e.outros ? '<span class="pec-ot">' + esc(e.outros) + '</span>' : '') + '</div></div>'; }).join('') + '</div></section>';
+      var P = S.lista.filter(part).sort(function (a, b) { return b.pctIdD - a.pctIdD; });
+      h += '<section class="pg pg-light"><div class="pg-in"><div class="pg-head"><div><div class="pg-ey">Grupo idD Portugal Defence</div><h2 class="pg-h">O grupo <b>em números</b></h2></div><div class="pg-date"><span>Dados</span><b>2025</b></div></div>' +
+        '<div class="pg-nums">' + GRP.map(function (k) { return '<div><b>' + k[0] + (k[1] ? '<small>' + k[1] + '</small>' : '') + '</b><span>' + k[2] + '</span></div>'; }).join('') + '</div>' +
+        '<h3 class="pg-sub">Empresas <b>participadas</b></h3><div class="pg-parts">' + P.map(function (e) {
+          return '<div class="pp"><div class="pp-ph' + (e.foto ? '' : ' noimg') + '"' + (e.foto ? ' style="background-image:linear-gradient(0deg,rgba(20,48,30,.95) 0%,rgba(20,48,30,.5) 60%,rgba(20,48,30,.1) 100%),url(\'' + IMG(e.foto) + '\')"' : '') + '><span>' + esc(e.tag) + '</span><b>' + esc(e.curto) + '</b></div>' +
+            '<p>' + esc(e.resumo) + '</p><div class="pp-s"><b>' + pct(e.pctIdD) + '</b><small>idD Portugal Defence</small></div><i><em style="width:' + e.pctIdD + '%"></em></i>' + (e.outros ? '<div class="pp-o">' + esc(e.outros) + '</div>' : '') + '</div>'; }).join('') + '</div>' +
+        '<div class="pg-foot dark"><img src="' + IMG('logo-idd.png') + '" alt=""></div></div></section>';
     }
-    if (OPT.idx) h += '<section class="pec-ix"><span class="pec-eb2">Índice</span><h2>Entidades <b>selecionadas</b></h2><div class="pec-ih"><span>N.º</span><span>Entidade</span><span>Localização</span></div>' +
-      L.map(function (e, i) { return '<a class="pec-ir" href="#pec-' + e.id + '"><i>' + ('0' + (i + 1)).slice(-2) + '</i><span><b>' + esc(e.nome) + '</b><small>' + esc(dnomes(e).join(' · ') || e.tag) + '</small></span><em>' + esc(e.concelho) + '</em></a>'; }).join('') + '</section>';
-    h += '<section class="pec-ls">' + L.map(function (e, i) {
-      var kv = function (l, v) { return v ? '<dt>' + l + '</dt><dd>' + v + '</dd>' : ''; };
-      return '<article class="pec-f" id="pec-' + e.id + '">' + (e.foto ? '<div class="pec-fp" style="background-image:url(\'' + IMG(e.foto) + '\')"></div>' : '') +
-        '<div class="pec-fb"><aside><span class="pec-lg">' + logo(e) + '</span><dl>' + kv('Localização', esc(e.concelho + ', ' + e.distrito)) + kv('Website', e.url ? '<a href="' + esc(e.url) + '">' + esc(host(e.url)) + '</a>' : '') +
-        kv('E-mail', e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') + kv('Participação da idD', pct(e.pctIdD) + (e.outros ? '<small>' + esc(e.outros) + '</small>' : '')) + '</dl></aside>' +
-        '<div class="pec-fm"><span class="pec-n">' + ('0' + (i + 1)).slice(-2) + '</span><div class="pec-tags">' + dnomes(e).map(function (d) { return '<span class="pec-d">' + esc(d) + '</span>'; }).join('') + e.setores.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' +
-        '<h3>' + esc(e.nome) + '</h3><p>' + esc(e.descricao || e.resumo) + '</p></div></div></article>'; }).join('') + '</section>';
-    h += '<section class="pec-cb"><div class="pec-in pec-in-b"><img class="pec-logo" src="' + IMG('logo-idd-white.png') + '" alt="idD Portugal Defence"><span class="pec-eb">idD Portugal Defence</span><h2>Ao serviço da <b>indústria de Defesa Nacional</b></h2>' +
-      '<p>A idD promove a indústria de Defesa portuguesa, aproxima as empresas das Forças Armadas, da NATO e da UE e apoia a sua internacionalização.</p>' +
-      '<div class="pec-cl"><a href="https://www.iddportugal.pt/">www.iddportugal.pt</a><a href="mailto:geral@iddportugal.pt">geral@iddportugal.pt</a></div><small>Catálogo gerado a ' + hoje() + '.</small></div></section>';
+    var IX = [];
+    var ultima = '';
+    var itens = L.map(function (e) {
+      var loc = [e.concelho, e.distrito].filter(function (x, i, a) { return x && a.indexOf(x) === i; }).join(', ');
+      var l0 = (norm(e.nome).match(/[a-z0-9]/) || ['#'])[0].toUpperCase(), letra = /[0-9]/.test(l0) ? '0–9' : l0, nova = letra !== ultima, div = nova ? '<div class="cp-letter"><span>' + letra + '</span></div>' : ''; ultima = letra;
+      IX.push({ e: e, letra: letra, nova: nova, loc: e.concelho || e.distrito || '', doms: dnomes(e).join(', ') });
+      var d = e.descricao || e.resumo;
+      var doms = DOMS.map(function (dd) { var on = e.dominios.indexOf(dd.id) > -1; return '<span class="fx-dt' + (on ? ' on' : '') + '">' + svg(dd.ic) + '<em>' + DCUR[dd.id] + '</em></span>'; }).join('');
+      return '<div class="fx-u">' + div + '<article class="fx' + ((d || '').length < 1300 ? ' fx-short' : '') + '">' +
+        '<div class="fx-hd"><div class="fx-lg">' + (e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<b>' + esc(inic(e.curto)) + '</b>') + '</div>' +
+          '<div class="fx-ttl"><span>' + esc(e.tag) + (part(e) ? ' <em>Grupo idD · ' + pct(e.pctIdD) + '</em>' : '') + '</span><h2>' + esc(e.nome) + '</h2></div><div class="fx-dts">' + doms + '</div></div>' +
+        '<p class="fx-p' + (d ? '' : ' nd') + '">' + esc(d || 'Descrição não disponível.') + '</p>' +
+        '<div class="fx-ft"><div class="fx-sets">' + e.setores.map(function (x) { return '<span>' + esc(setNome(x)) + '</span>'; }).join('') + '</div>' +
+          '<div class="fx-mt">' + (loc ? '<span>' + esc(loc) + '</span>' : '') + (e.url ? '<a href="' + esc(e.url) + '">' + esc(host(e.url)) + '</a>' : '') + (e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') + '</div></div></article></div>';
+    });
+    var cauda = '<section class="cb"><div class="cb-foot"><img src="' + IMG('logo-idd-white.png') + '" alt=""><div class="cv-ey">Catálogo · ' + ano + '</div><p class="cb-t">Indústria de Defesa <b>portuguesa</b></p>' +
+      '<div class="cb-l"><a href="https://www.iddportugal.pt">www.iddportugal.pt</a><a href="mailto:geral@iddportugal.pt">geral@iddportugal.pt</a></div>' +
+      '<p class="cb-n">Informação disponibilizada pelas entidades e compilada pela idD Portugal Defence · ' + hoje() + '</p></div></section>';
     var box = document.getElementById('pde-print'); if (!box) { box = document.createElement('div'); box.id = 'pde-print'; document.body.appendChild(box); }
-    box.innerHTML = h;
+    var queroIx = OPT.idx && L.length > 1;
+    box.innerHTML = h + '<div data-ixslot></div><section class="cp-list">' + itens.join('') + '</section>' + cauda;
     var imgs = Array.prototype.slice.call(box.querySelectorAll('img')), bgs = [];
     Array.prototype.forEach.call(box.querySelectorAll('[style*="background-image"]'), function (el) { var m = el.getAttribute('style').match(/url\('([^']+)'\)/); if (m) bgs.push(m[1]); });
     var espera = imgs.map(function (im) { return im.complete ? 1 : new Promise(function (r) { im.onload = im.onerror = r; }); }).concat(bgs.map(function (u) { return new Promise(function (r) { var i2 = new Image(); i2.onload = i2.onerror = r; i2.src = u; }); }));
-    Promise.all([rodape()].concat(espera)).then(function (res) {
+    Promise.all([rodape(), document.fonts && document.fonts.ready].concat(espera)).then(function (res) {
+      paginar(box, IX, queroIx, (OPT.num ? 1 : 0) + (OPT.grp ? 1 : 0));
       var lg = res[0], st = document.getElementById('pde-print-st');
       if (!st) { st = document.createElement('style'); st.id = 'pde-print-st'; document.head.appendChild(st); }
-      st.textContent = '@page{size:A4;margin:16mm 15mm 18mm;' + (lg ? '@bottom-left{content:url("' + lg + '");vertical-align:middle}' : '') + '@bottom-center{content:"Indústria de Defesa portuguesa · catálogo idD · ' + hoje() + '";font:500 6.5pt Montserrat,Arial,sans-serif;color:#8a978d;vertical-align:middle}@bottom-right{content:counter(page);font:600 8pt Montserrat,Arial,sans-serif;color:#5d6b61;vertical-align:middle}}@page pecdk{margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}';
+      st.textContent = '@page{size:A4;margin:16mm 15mm 18mm;' + (lg ? '@bottom-left{content:url("' + lg + '");vertical-align:middle}' : '') + '@bottom-center{content:"Indústria de Defesa portuguesa · catálogo idD · ' + hoje() + '";font:500 6.5pt Montserrat,Arial,sans-serif;color:#8a978d;vertical-align:middle}@bottom-right{content:counter(page);font:600 8pt Montserrat,Arial,sans-serif;color:#5d6b61;vertical-align:middle}}@page pecdk{margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}' + ['cover', 'back', 'dark'].map(function (n) { return '@page ' + n + '{size:A4;margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}'; }).join('');
       if (lg) { var pre = new Image(); pre.className = 'pec-pre'; pre.src = lg; box.insertBefore(pre, box.firstChild); }
       document.body.classList.add('pde-printing');
       var tit = document.title; document.title = 'Indústria de Defesa · catálogo idD · ' + new Date().toISOString().slice(0, 10);
@@ -213,18 +264,54 @@
       setTimeout(function () { window.print(); }, 250);
     });
   }
+  function paginar(box, IX, queroIx, extra) {
+    var MM = 96 / 25.4, H = (297 - 16 - 18) * MM - 16;
+    box.style.cssText = 'display:block;position:absolute;left:-30000px;top:0;width:180mm;visibility:hidden';
+    var alt = function (el) { var c = getComputedStyle(el); return el.getBoundingClientRect().height + parseFloat(c.marginTop) + parseFloat(c.marginBottom); };
+    var us = Array.prototype.slice.call(box.querySelectorAll('.cp-list > .fx-u')), pag = [], cur = 0, p = 0;
+    us.forEach(function (u, i) {
+      var h = alt(u);
+      if (cur > 0 && cur + h > H) { p++; cur = 0; u.classList.add('pg-br'); }
+      if (h > H) { p += Math.floor(h / H); cur = h % H; } else cur += h;
+      pag[i] = p;
+    });
+    var slot = box.querySelector('[data-ixslot]');
+    if (!queroIx) { slot.remove(); box.style.cssText = ''; return; }
+    var item = function (x, n) {
+      return (x.nova ? '<div class="ix-l"><span>' + x.letra + (x.cont ? ' <small>(cont.)</small>' : '') + '</span></div>' : '') + '<a class="ix-r" href="#"><span class="ix-n"><b>' + esc(x.e.nome) + '</b><small>' + esc([x.loc, x.doms].filter(Boolean).join(' · ')) + '</small></span><i></i><em>' + (n == null ? '000' : n) + '</em></a>';
+    };
+    var cab = '<header class="ix-hd"><span class="ix-ey">Índice</span><h2>Entidades <b>neste catálogo</b></h2><p>' + IX.length + ' entidades por ordem alfabética, com o número da página de cada ficha.</p></header>';
+    var RL = 7, RR = 8.6, HP = 259, pgs = [[[]]], col = 0, c = 0, cap = HP - 34;
+    IX.forEach(function (x, i) {
+      var h = (x.nova ? RL : 0) + RR;
+      if (c > 0 && c + h > cap) { c = 0; if (col === 0) col = 1; else { pgs.push([[]]); col = 0; cap = HP - 11; } if (!pgs[pgs.length - 1][col]) pgs[pgs.length - 1][col] = []; }
+      if (c === 0 && !x.nova) { x = IX[i] = Object.assign({}, x, { nova: true, cont: true }); h += RL; }
+      pgs[pgs.length - 1][col].push(i); c += h;
+    });
+    var ini = 1 + extra + pgs.length + 1;
+    slot.innerHTML = pgs.map(function (pg, k) {
+      return '<section class="ix-pg">' + (k === 0 ? cab : '<header class="ix-hd ix-hd2"><span class="ix-ey">Índice · continuação</span></header>') + '<div class="ix-cols">' +
+        [0, 1].map(function (ci) { return '<div class="ix-col">' + (pg[ci] || []).map(function (i) { return item(IX[i], ini + pag[i]); }).join('') + '</div>'; }).join('') + '</div></section>';
+    }).join('');
+    box.style.cssText = '';
+  }
   function fechar() { $('[data-dlg]').hidden = true; document.documentElement.classList.remove('pde-lock'); }
 
   mount.addEventListener('click', function (ev) {
     var t = ev.target;
-    var d = t.closest('[data-dom]'); if (d) { var id = d.getAttribute('data-dom'), i = S.dom.indexOf(id); if (i > -1) S.dom.splice(i, 1); else S.dom.push(id); render(); return; }
+    var d = t.closest('[data-dom]'); if (d) { var id = d.getAttribute('data-dom'), i = S.dom.indexOf(id); if (i > -1) S.dom.splice(i, 1); else S.dom.push(id); S.lim = 0; render(); return; }
+    var st = t.closest('[data-set]'); if (st) { var sv = st.getAttribute('data-set'), si = S.set.indexOf(sv); if (si > -1) S.set.splice(si, 1); else S.set.push(sv); S.lim = 0; render(); return; }
+    if (t.closest('[data-setall]')) { S.setAll = !S.setAll; renderSets(); return; }
+    if (t.closest('[data-setclr]')) { S.set = []; S.lim = 0; render(); return; }
+    var us = t.closest('[data-unset]'); if (us) { S.set = S.set.filter(function (x) { return x !== us.getAttribute('data-unset'); }); S.lim = 0; render(); return; }
     var u = t.closest('[data-undom]'); if (u) { S.dom = S.dom.filter(function (x) { return x !== u.getAttribute('data-undom'); }); render(); return; }
-    var di = t.closest('[data-dist]'); if (di) { var k = di.getAttribute('data-dist'); S.dist = k && S.dist !== k ? k : null; render(); return; }
-    if (t.closest('[data-clear]')) { S.dom = []; S.dist = null; S.q = ''; $('[data-q]').value = ''; render(); return; }
+    var di = t.closest('[data-dist]'); if (di) { var k = di.getAttribute('data-dist'); S.dist = k && S.dist !== k ? k : null; S.lim = 0; render(); return; }
+    if (t.closest('[data-clear]')) { S.dom = []; S.set = []; S.dist = null; S.q = ''; $('[data-q]').value = ''; render(); return; }
     var pk = t.closest('[data-pick]'); if (pk) { var pid = pk.getAttribute('data-pick'); if (SEL[pid]) delete SEL[pid]; else SEL[pid] = 1; guarda(); render(); return; }
     if (t.closest('[data-pickall]')) { filtradas().forEach(function (x) { SEL[x.id] = 1; }); guarda(); render(); return; }
     if (t.closest('[data-selclear]')) { SEL = {}; S.soSel = false; guarda(); render(); return; }
     if (t.closest('[data-selview]')) { S.soSel = !S.soSel; render(); return; }
+    if (t.closest('[data-more]')) { S.lim = (S.lim || PASSO) + PASSO; render(); return; }
     if (t.closest('[data-pdf]')) { abreOpcoes(); return; }
     if (t.closest('[data-oclose]')) { $('[data-opts]').hidden = true; document.documentElement.classList.remove('pde-lock'); return; }
     if (t.closest('[data-go]')) { Array.prototype.forEach.call(mount.querySelectorAll('[data-o]'), function (c) { OPT[c.getAttribute('data-o')] = c.checked; }); try { localStorage.setItem(OK, JSON.stringify(OPT)); } catch (er) {} $('[data-opts]').hidden = true; document.documentElement.classList.remove('pde-lock'); catalogo(); return; }
@@ -233,10 +320,14 @@
   });
   mount.addEventListener('keydown', function (ev) { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.closest('.pde-pin')) { ev.preventDefault(); ev.target.closest('.pde-pin').dispatchEvent(new MouseEvent('click', { bubbles: true })); } });
   document.addEventListener('keydown', function (ev) { if (ev.key !== 'Escape') return; if (!$('[data-dlg]').hidden) fechar(); if (!$('[data-opts]').hidden) { $('[data-opts]').hidden = true; document.documentElement.classList.remove('pde-lock'); } });
-  var tq; $('[data-q]').addEventListener('input', function (ev) { clearTimeout(tq); var v = ev.target.value; tq = setTimeout(function () { S.q = v; render(); }, 160); });
+  var tq; $('[data-q]').addEventListener('input', function (ev) { clearTimeout(tq); var v = ev.target.value; tq = setTimeout(function () { S.q = v; S.lim = 0; render(); }, 160); });
 
   var dq = new URLSearchParams(location.search).get('dominio');
-  fetch(BASE + 'dados/entidades.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
+  var pImg = window.PDE_IMG ? Promise.resolve(window.PDE_IMG) : fetch(BASE + 'dados/imagens.js', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { var i = t.indexOf('{'), k = t.lastIndexOf('}'); return i > -1 ? JSON.parse(t.slice(i, k + 1)) : {}; }).catch(function () { return {}; });
+  var pDados = window.PDE_DADOS ? Promise.resolve(window.PDE_DADOS) : fetch(BASE + 'dados/entidades.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
+  Promise.all([pDados, pImg]).then(function (res) {
+    var j = res[0], IM = res[1] || {};
+    (j.lista || []).forEach(function (e) { var x = IM[e.id]; if (!x) return; if (!e.logo && x.l) e.logo = x.l; if (!e.foto && x.c) e.foto = x.c; });
     S.lista = (j.lista || []).sort(function (a, b) { return a.curto.localeCompare(b.curto, 'pt'); });
     if (dq) DOMS.forEach(function (d) { if (d.id === dq || norm(d.nome) === norm(dq)) S.dom = [d.id]; });
     render();
