@@ -253,3 +253,13 @@ html.pdx-lock,html.pdx-lock body{overflow:hidden}
 .pdx-aviso b{color:var(--ink)}
 @media (max-width:1000px){.pdx-como-l{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.pdx-como-l{grid-template-columns:1fr}.pdx-como-l li{padding:0 0 0 40px}}
+
+/* fechar no telemóvel */
+.pdx-x{position:sticky;top:10px;float:right;margin:10px 10px -48px 0;display:flex;align-items:center;justify-content:center;width:42px;height:42px;background:rgba(20,48,30,.72);color:#fff;font-size:26px;box-shadow:0 4px 14px rgba(0,0,0,.25);-webkit-tap-highlight-color:transparent}
+.pdx-x:hover{background:rgba(20,48,30,.9)}
+.pdx-x:focus-visible{outline:3px solid #8cc63f;outline-offset:2px}
+@media (max-width:700px){
+.pdx-dlg{padding:0;align-items:stretch}
+.pdx-dlg-in{max-width:none;max-height:none;height:100%;height:100dvh;border-radius:0;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.pdx-x{width:46px;height:46px;font-size:28px;top:12px;margin:12px 12px -58px 0}
+}

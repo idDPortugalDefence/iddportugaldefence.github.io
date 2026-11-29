@@ -227,11 +227,13 @@
       '<div class="pdx-acts"><a class="pdx-btn" href="' + esc(o.link) + '" target="_blank" rel="noopener">' + esc(D.botao) + ' ↗</a><button type="button" class="pdx-btn pdx-btn-o" data-dpick="' + i + '">' + (SEL[chave(k, o)] ? '✓ Selecionada' : '+ Selecionar') + '</button></div>' +
       '<div class="pdx-nf"><label for="pdx-nota-t">Nota interna <small>Aparece no catálogo PDF. Fica guardada só neste browser.</small></label><textarea id="pdx-nota-t" data-nota="' + i + '" rows="3" placeholder="Ex.: Responsável: Ana · decidir até 5 dez · pedir DoE">' + esc(NOTAS[chave(k, o)] || '') + '</textarea></div>' +
       (D.nota ? '<p class="pdx-nota">' + esc(D.nota) + '</p>' : '');
-    $('[data-dlg]').hidden = false; document.documentElement.classList.add('pdx-lock');
+    $('[data-dlg]').hidden = false; document.documentElement.classList.add('pdx-lock'); if (!HIST) { try { history.pushState({ pdxdlg: 1 }, ''); HIST = true; } catch (er) {} }
     var x = $('.pdx-x'); if (x) x.focus();
   }
   function alterna(o) { if (!o) return; var c = chave(S.tab, o); if (SEL[c]) delete SEL[c]; else SEL[c] = 1; guardaSel(); }
-  function fechar() { $('[data-dlg]').hidden = true; document.documentElement.classList.remove('pdx-lock'); }
+  var HIST = false;
+  function fechar(doHist) { $('[data-dlg]').hidden = true; document.documentElement.classList.remove('pdx-lock'); if (HIST && doHist !== false) { HIST = false; try { history.back(); } catch (er) {} } }
+  window.addEventListener('popstate', function () { if (HIST) { HIST = false; if (!$('[data-dlg]').hidden) fechar(false); } });
 
   /* ---------- eventos ---------- */
   mount.addEventListener('click', function (e) {
