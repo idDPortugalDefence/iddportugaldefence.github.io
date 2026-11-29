@@ -36,9 +36,7 @@
   var M = [
     { k: 'idd', t: 'A idD', eb: 'idD Portugal Defence', h: 'Quem somos', d: 'Gerimos as participações do Estado em empresas de Defesa e aproximamos a indústria de Defesa portuguesa das Forças Armadas.',
       it: [
-        { n: 'Quem somos e o que fazemos', d: 'Missão, áreas de atividade e equipa', u: '', ic: 'info' },
-        { n: 'Grupo idD', d: 'As empresas participadas', u: 'entidades/?grupo=1', ic: 'rede' },
-        { n: 'Desmilitarização', d: 'Materiais energéticos', u: '/a-idd/desmilitarizacao/', ic: 'escudo' },
+        { n: 'Grupo idD', d: 'As empresas participadas, incluindo a desmilitarização', u: 'entidades/?grupo=1', ic: 'rede' },
         { n: 'Órgãos Sociais', d: 'Administração e fiscalização', u: '', ic: 'pessoas' },
         { n: 'Transparência', d: 'Informação de gestão e documentos', u: '/a-idd/informacao-de-gestao/', ic: 'doc' },
         { n: 'Recrutamento', d: 'Oportunidades para trabalhar na idD', u: '', ic: 'mala' }
@@ -49,8 +47,7 @@
         { n: 'Entidades', d: 'Empresas, I&D, academia e associações, com mapa', u: 'entidades/', ic: 'fabrica' },
         { n: 'Entrar no setor', d: 'Licenciamento, credenciação e primeiros passos', u: '', ic: 'seta' },
         { n: 'Legislação', d: 'Enquadramento legal e fontes oficiais', u: '', ic: 'lei' },
-        { n: 'Números e estudos', d: 'A indústria em dados', u: '', ic: 'grafico' },
-        { n: 'Registar entidade', d: 'Junte a sua entidade à página da indústria', u: 'registo/', ic: 'mais' }
+        { n: 'Números e estudos', d: 'A indústria em dados', u: '', ic: 'grafico' }
       ],
       f: { eb: 'Para as empresas', t: 'A sua entidade ainda não aparece?', d: 'Registe-a e passe a constar da página e do catálogo da indústria de Defesa.', u: 'registo/', c: 'Registar entidade' } },
     { k: 'op', t: 'Oportunidades', eb: 'Oportunidades', h: 'Concursos e financiamento', d: 'Oportunidades da NATO, da UE e nacionais, atualizadas de hora a hora.',
@@ -58,8 +55,7 @@
         { n: 'NATO', d: 'NSPA, NCIA, sede e comandos', u: 'oportunidades/#nato', ic: 'globo' },
         { n: 'UE', d: 'FED, EDIP e concursos das agências', u: 'oportunidades/#ue', ic: 'estrelas' },
         { n: 'Nacionais', d: 'Forças Armadas e Ministério da Defesa', u: 'oportunidades/#nacionais', ic: 'pt' },
-        { n: 'NATO Front Door for Industry', d: 'A porta única da NATO para a indústria', u: 'oportunidades/#nfdi', ic: 'rede' },
-        { n: 'Agências, programas e guias', d: 'Como participar e guias de procurement', u: 'oportunidades/#guias', ic: 'livro' }
+        { n: 'Agências, programas e guias', d: 'NFDI, NSPA, FED e outros, e guias de procurement', u: 'oportunidades/#guias', ic: 'livro' }
       ],
       f: { eb: 'Guia', t: 'Concorrer na NATO', d: 'Entidades, registo, Declaração de Elegibilidade e procedimentos.', u: 'https://www.iddportugal.pt/wp-content/uploads/2026/05/Guia-Aquisicao-NATO-2023.pdf', c: 'Abrir o guia (PDF)' } },
     { k: 'at', t: 'Atualidade', eb: 'Atualidade', h: 'Notícias e agenda', d: 'O que a idD está a fazer e os próximos eventos para a indústria.',
