@@ -68,7 +68,7 @@
 
   /* Ler o menu do WordPress (Aparência > Menus), se esta página tiver o "Menu novo" escolhido */
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim(); }
-  var ICK = [[/quem|sobre|idd$/, 'info'], [/grupo|particip/, 'rede'], [/desmilit/, 'escudo'], [/orgaos|equipa|administra/, 'pessoas'], [/transpar|gestao|document/, 'doc'], [/recrut|emprego/, 'mala'],
+  var ICK = [[/agenda|evento/, 'agenda'], [/noticia/, 'jornal'], [/contact/, 'info'], [/quem|sobre|idd$/, 'info'], [/grupo|particip/, 'rede'], [/desmilit/, 'escudo'], [/orgaos|equipa|administra/, 'pessoas'], [/transpar|gestao|document/, 'doc'], [/recrut|emprego/, 'mala'],
     [/entidade|empresa|industria/, 'fabrica'], [/entrar|primeiros|licenc|credenc/, 'seta'], [/legisl|lei/, 'lei'], [/numero|estud|dado/, 'grafico'], [/regist/, 'mais'], [/nato|otan|nspa|ncia/, 'globo'],
     [/\bue\b|europ|fed\b|edip/, 'estrelas'], [/nacion|portugal|diario/, 'pt'], [/nfdi|front door/, 'rede'], [/guia|agencia|programa/, 'livro'], [/noticia/, 'jornal'], [/agenda|evento/, 'agenda'], [/contact/, 'info']];
   function icDe(n) { var t = norm(n); for (var i = 0; i < ICK.length; i++) if (ICK[i][0].test(t)) return ICK[i][1]; return 'seta'; }
