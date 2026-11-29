@@ -22,7 +22,7 @@
   function part(e) { return e.pctIdD != null && e.pctIdD !== ''; }
   function pct(v) { return String(v).replace('.', ',') + '%'; }
 
-  var S = { lista: [], dom: [], set: [], setAll: false, dist: null, q: '', soSel: false };
+  var S = { lista: [], dom: [], set: [], setAll: false, dist: null, q: '', soSel: false, grp: false };
   var SK = 'idd-entidades-selecao', OK = 'idd-entidades-catalogo', SEL = {}, OPT = { num: true, grp: true, idx: true };
   try { (JSON.parse(localStorage.getItem(SK) || '[]') || []).forEach(function (x) { SEL[x] = 1; }); } catch (e) {}
   try { var oo = JSON.parse(localStorage.getItem(OK) || 'null'); if (oo) OPT = oo; } catch (e) {}
@@ -49,7 +49,7 @@
 
   function filtradas(semDist) {
     return S.lista.filter(function (e) {
-      return (!S.soSel || SEL[e.id]) && (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) && (!S.set.length || S.set.some(function (x) { return e.setores.indexOf(x) > -1; })) &&
+      return (!S.soSel || SEL[e.id]) && (!S.grp || part(e)) && (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) && (!S.set.length || S.set.some(function (x) { return e.setores.indexOf(x) > -1; })) &&
         (semDist || !S.dist || e.distrito === S.dist) &&
         (!S.q || norm([e.nome, e.curto, e.tag, e.setores.join(' '), e.concelho, e.distrito, e.resumo].join(' ')).indexOf(norm(S.q)) > -1);
     });
@@ -151,6 +151,7 @@
     var L = filtradas();
     $('[data-res]').textContent = n(L.length);
     var act = [];
+    if (S.grp) act.push('<button type="button" class="pde-fc" data-ungrp>Só o Grupo idD ×</button>');
     S.dom.forEach(function (d) { var x = DOMS.filter(function (y) { return y.id === d; })[0]; act.push('<button type="button" class="pde-fc" data-undom="' + d + '">' + x.nome + ' ×</button>'); });
     S.set.forEach(function (x) { act.push('<button type="button" class="pde-fc" data-unset="' + esc(x) + '">' + esc(setNome(x)) + ' ×</button>'); });
     if (S.dist) act.push('<button type="button" class="pde-fc" data-dist="">' + esc(S.dist) + ' ×</button>');
@@ -203,7 +204,7 @@
     var IMG = function (p) { return BASE + 'assets/' + p; }, logo = function (e) { return e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<i>' + esc(inic(e.curto)) + '</i>'; };
     var secs = {}, dist = {}; L.forEach(function (e) { e.setores.forEach(function (x) { secs[x] = (secs[x] || 0) + 1; }); if (e.distrito) dist[e.distrito] = 1; });
     var partes = S.dom.map(function (d) { return ['Domínio', DOMS.filter(function (y) { return y.id === d; })[0].nome]; })
-      .concat(S.set.map(function (x) { return ['Setor', setNome(x)]; })).concat(S.dist ? [['Distrito', S.dist]] : []).concat(S.q ? [['Pesquisa', S.q]] : []);
+      .concat(S.set.map(function (x) { return ['Setor', setNome(x)]; })).concat(S.grp ? [['Filtro', 'Grupo idD']] : []).concat(S.dist ? [['Distrito', S.dist]] : []).concat(S.q ? [['Pesquisa', S.q]] : []);
     var cab = partes[0], resto = partes.slice(1), ano = new Date().getFullYear();
     var ic = cab && cab[0] === 'Domínio' ? '<i class="cv-ic">' + svg(DOMS.filter(function (y) { return y.nome === cab[1]; })[0].ic) + '</i>' : '';
     var h = '<section class="cv"><div class="cv-top"><img src="' + IMG('logo-idd-white.png') + '" alt=""><span>' + hoje() + '</span></div>' +
@@ -308,7 +309,8 @@
     var us = t.closest('[data-unset]'); if (us) { S.set = S.set.filter(function (x) { return x !== us.getAttribute('data-unset'); }); S.lim = 0; render(); return; }
     var u = t.closest('[data-undom]'); if (u) { S.dom = S.dom.filter(function (x) { return x !== u.getAttribute('data-undom'); }); render(); return; }
     var di = t.closest('[data-dist]'); if (di) { var k = di.getAttribute('data-dist'); S.dist = k && S.dist !== k ? k : null; S.lim = 0; render(); return; }
-    if (t.closest('[data-clear]')) { S.dom = []; S.set = []; S.dist = null; S.q = ''; $('[data-q]').value = ''; render(); return; }
+    if (t.closest('[data-ungrp]')) { S.grp = false; S.lim = 0; render(); try { history.replaceState(null, '', location.pathname + location.hash); } catch (x) {} return; }
+    if (t.closest('[data-clear]')) { S.grp = false; S.dom = []; S.set = []; S.dist = null; S.q = ''; $('[data-q]').value = ''; render(); return; }
     var pk = t.closest('[data-pick]'); if (pk) { var pid = pk.getAttribute('data-pick'); if (SEL[pid]) delete SEL[pid]; else SEL[pid] = 1; guarda(); render(); return; }
     if (t.closest('[data-pickall]')) { filtradas().forEach(function (x) { SEL[x.id] = 1; }); guarda(); render(); return; }
     if (t.closest('[data-selclear]')) { SEL = {}; S.soSel = false; guarda(); render(); return; }
@@ -325,6 +327,7 @@
   var tq; $('[data-q]').addEventListener('input', function (ev) { clearTimeout(tq); var v = ev.target.value; tq = setTimeout(function () { S.q = v; S.lim = 0; render(); }, 160); });
 
   var dq = new URLSearchParams(location.search).get('dominio');
+  S.grp = new URLSearchParams(location.search).has('grupo') || /^#grupo$/.test(location.hash);
   var pImg = window.PDE_IMG ? Promise.resolve(window.PDE_IMG) : fetch(BASE + 'dados/imagens.js', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { var i = t.indexOf('{'), k = t.lastIndexOf('}'); return i > -1 ? JSON.parse(t.slice(i, k + 1)) : {}; }).catch(function () { return {}; });
   var pDados = window.PDE_DADOS ? Promise.resolve(window.PDE_DADOS) : fetch(BASE + 'dados/entidades.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
   Promise.all([pDados, pImg]).then(function (res) {
@@ -333,5 +336,7 @@
     S.lista = (j.lista || []).sort(function (a, b) { return a.curto.localeCompare(b.curto, 'pt'); });
     if (dq) DOMS.forEach(function (d) { if (d.id === dq || norm(d.nome) === norm(dq)) S.dom = [d.id]; });
     render();
+    var vq = new URLSearchParams(location.search).get('ver');
+    if (vq) { var ve = S.lista.filter(function (e) { return String(e.id) === vq || norm(e.curto) === norm(vq); })[0]; if (ve) abrir(ve.id); }
   }).catch(function () { $('[data-grid]').innerHTML = '<div class="pde-empty"><b>Não foi possível carregar as entidades.</b><span>Tente novamente dentro de alguns minutos.</span></div>'; });
 })();
