@@ -144,9 +144,10 @@
       'Cada concurso tem condições próprias, incluindo os do EDIP: confirme sempre o documento do concurso. A idD pode ajudar a encontrar parceiros portugueses.',
       'Os concursos das agências e serviços da UE (Agência Europeia de Defesa, EUSPA, Frontex, Serviço Europeu para a Ação Externa, entre outros) são contratos públicos: a proposta é submetida pela empresa, sozinha ou em agrupamento, na plataforma indicada em cada anúncio.']
   };
-  var GUIA_NATO = 'https://www.iddportugal.pt/wp-content/uploads/2023/07/Guia-Aquisicao-NATO-2023.pdf';
-  var h0 = (location.hash || '').replace('#', '');
-  if (FONTES[h0]) S.tab = h0;
+  var GUIA_NATO = 'https://www.iddportugal.pt/wp-content/uploads/2026/05/Guia-Aquisicao-NATO-2023.pdf';
+  function lerHash() { var p = decodeURIComponent((location.hash || '').replace('#', '')).split('/'); return { tab: p[0], ent: p[1] || '' }; }
+  var h0 = lerHash();
+  if (FONTES[h0.tab]) { S.tab = h0.tab; if (h0.ent && FONTES[h0.tab].ents.indexOf(h0.ent) > -1) S.f[h0.tab].ent = h0.ent; }
 
   /* ---------- estrutura ---------- */
   mount.innerHTML =
@@ -259,7 +260,7 @@
   mount.addEventListener('change', function (e) { if (e.target.closest('[data-nota]')) render(); });
   $('[data-sort]').addEventListener('change', function (e) { S.f[S.tab].sort = e.target.value; render(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('[data-dlg]').hidden) fechar(); });
-  window.addEventListener('hashchange', function () { var h = location.hash.replace('#', ''); if (FONTES[h]) { S.tab = h; render(); mount.scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
+  window.addEventListener('hashchange', function () { var h = lerHash(); if (FONTES[h.tab]) { S.tab = h.tab; S.f[h.tab].ent = h.ent && FONTES[h.tab].ents.indexOf(h.ent) > -1 ? h.ent : ''; S.f[h.tab].n = POR_PAG; render(); mount.scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
 
   /* ---------- catálogo PDF ---------- */
   var RODAPE = null;
