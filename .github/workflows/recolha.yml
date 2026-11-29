@@ -13,11 +13,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - run: node recolha/recolher.mjs
-      - run: |
+      - name: Recolher oportunidades
+        run: node recolha/recolher.mjs
+      - name: Verificar fontes
+        run: node recolha/verificar.mjs
+      - name: Guardar
+        run: |
           git config user.name "recolha-automatica"
           git config user.email "recolha@users.noreply.github.com"
           git add dados
           git diff --cached --quiet || git commit -m "Oportunidades atualizadas $(date -u +%F)"
           git pull --rebase origin main
           git push
+      - name: Alerta
+        run: |
+          if [ -f recolha-alerta.txt ]; then
+            echo "Problemas na recolha de oportunidades:"
+            cat recolha-alerta.txt
+            exit 1
+          fi
+          echo "Sem alertas novos."
