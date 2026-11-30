@@ -2,7 +2,7 @@
   if (document.querySelector('.iddm')) return;
   var GH = 'https://iddportugaldefence.github.io/';
   var SITE = 'https://www.iddportugal.pt';
-  var FILHAS = ['entidades', 'oportunidades', 'registo', 'legislacao', 'entrar-no-setor', 'numeros'];
+  var FILHAS = ['entidades', 'oportunidades', 'registo', 'legislacao', 'entrar-no-setor', 'numeros', 'noticias', 'agenda'];
 
   /* Base das páginas novas: tudo o que vem antes da primeira página "filha" */
   var seg = location.pathname.replace(/\/+$/, '').split('/'), cut = seg.length;
@@ -45,7 +45,7 @@
     { k: 'ind', t: 'Indústria', eb: 'Indústria de Defesa', h: 'A indústria de Defesa portuguesa', d: 'Entidades, números e o caminho para quem quer entrar no setor.',
       it: [
         { n: 'Entidades', d: 'Empresas, I&D, academia e associações, com mapa', u: 'entidades/', ic: 'fabrica' },
-        { n: 'Entrar no setor', d: 'Licenciamento, credenciação e primeiros passos', u: '', ic: 'seta' },
+        { n: 'Entrar no setor', d: 'Licenciamento, credenciação e primeiros passos', u: 'entrar-no-setor/', ic: 'seta' },
         { n: 'Legislação', d: 'Enquadramento legal e fontes oficiais', u: '', ic: 'lei' },
         { n: 'Números e estudos', d: 'A indústria em dados', u: '', ic: 'grafico' }
       ],
@@ -60,10 +60,10 @@
       f: { eb: 'Guia', t: 'Concorrer na NATO', d: 'Entidades, registo, Declaração de Elegibilidade e procedimentos.', u: 'https://www.iddportugal.pt/wp-content/uploads/2026/05/Guia-Aquisicao-NATO-2023.pdf', c: 'Abrir o guia (PDF)' } },
     { k: 'at', t: 'Atualidade', eb: 'Atualidade', h: 'Notícias e agenda', d: 'O que a idD está a fazer e os próximos eventos para a indústria.',
       it: [
-        { n: 'Notícias', d: 'Atividade da idD e do setor', u: '', ic: 'jornal' },
-        { n: 'Agenda', d: 'Feiras, conferências e eventos para empresas', u: '', ic: 'agenda' }
+        { n: 'Notícias', d: 'Atividade da idD e do setor', u: 'noticias/', ic: 'jornal' },
+        { n: 'Agenda', d: 'Feiras, conferências e eventos para empresas', u: 'agenda/', ic: 'agenda' }
       ],
-      f: { eb: 'Agenda', t: 'Próximos eventos', d: 'Feiras internacionais, missões e sessões para a indústria de Defesa.', u: '', c: 'Ver agenda' } }
+      f: { eb: 'Agenda', t: 'Próximos eventos', d: 'Feiras internacionais, missões e sessões para a indústria de Defesa.', u: 'agenda/', c: 'Ver agenda' } }
   ];
 
   /* Ler o menu do WordPress (Aparência > Menus), se esta página tiver o "Menu novo" escolhido */
