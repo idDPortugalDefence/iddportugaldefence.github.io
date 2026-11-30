@@ -483,3 +483,4 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 }
 
 @media (max-width:700px){.pde-pick,.pde-band .pde-pick{padding:8px 12px;min-height:32px}}
+@media (max-width:700px){.pde-more button{width:100%}}
