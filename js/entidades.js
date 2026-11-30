@@ -144,7 +144,7 @@
   }
   var PASSO = 24;
   function cartaoRegisto() {
-    return '<a class="pde-c-reg" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/" target="_blank" rel="noopener"><span class="pde-c-reg-p">+</span><b>Registe a sua entidade</b><small>Empresas, associações e centros de I&amp;D que trabalham para a Defesa.</small></a>';
+    return '<a class="pde-c-reg" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/"><span class="pde-c-reg-p">+</span><b>Registe a sua entidade</b><small>Empresas, associações e centros de I&amp;D que trabalham para a Defesa.</small></a>';
   }
   function render() {
     renderDoms(); renderSets(); renderMap(); renderPanel();
@@ -181,7 +181,7 @@
       row('Website', e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(host(e.url)) + ' ↗</a>' : '') +
       row('E-mail', e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') + '</div>' +
       (e.url ? '<a class="pde-btn" href="' + esc(e.url) + '" target="_blank" rel="noopener">Visitar o site ↗</a>' : '') +
-      '<a class="pde-upd" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/?entidade=' + encodeURIComponent(e.nome) + '#atualizar" target="_blank" rel="noopener">É a sua entidade? <b>Atualizar dados →</b></a></div>';
+      '<a class="pde-upd" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/?entidade=' + encodeURIComponent(e.nome) + '#atualizar">É a sua entidade? <b>Atualizar dados →</b></a></div>';
     $('[data-dlg]').hidden = false; document.documentElement.classList.add('pde-lock'); if (!HIST) { try { history.pushState({ pdedlg: 1 }, ''); HIST = true; } catch (er) {} } var x = $('[data-dlg] .pde-x'); if (x) x.focus();
   }
   function abreOpcoes() {

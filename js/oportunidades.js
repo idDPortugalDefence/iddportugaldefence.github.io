@@ -178,7 +178,7 @@
     return todos.filter(function (o) { return (!S.soSel || SEL[chave(k, o)]) && (!f.ent || F.ent(o) === f.ent) && match(f.q, F.pesquisa(o)); });
   }
   var CK = 'idd-oportunidades-como-fechado', COMOF = false;
-  try { COMOF = localStorage.getItem(CK) === '1'; } catch (e) {}
+  try { var cv = localStorage.getItem(CK); COMOF = cv === null ? window.innerWidth <= 700 : cv === '1'; } catch (e) { COMOF = window.innerWidth <= 700; }
   function renderComo() {
     var k = S.tab, F = FONTES[k];
     $('[data-como]').innerHTML = '<button type="button" class="pdx-como-h" data-comot aria-expanded="' + !COMOF + '"><span><b>Como participar</b><small>' + esc(F.nome) + ' · ' + esc(F.sub) + '</small></span><i>' + (COMOF ? 'Mostrar' : 'Esconder') + '</i></button>' +
