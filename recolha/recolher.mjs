@@ -229,12 +229,18 @@ async function ueConcursos() {
   }
   const md = x => x.metadata || {};
   const g = (x, k) => [].concat(md(x)[k] || [])[0];
-  const caName = x => String(g(x, 'caName') || '').trim();
-  const ident = n => UE_ENT.find(([, , cod]) => cod.test(n.toUpperCase().replace(/\s+/g, ''))) || UE_ENT.find(([, , , nome]) => nome.test(n)) || null;
+  const autoridade = x => {
+    for (const v of [].concat(md(x).cftLeadContractingAuthorityCode || [])) {
+      try { const l = [].concat(JSON.parse(v)); const c = l.find(o => o && o.isLeadAuthority) || l[0]; if (c && c.name) return String(c.name).trim(); } catch (e) {}
+    }
+    return '';
+  };
+  const caName = x => autoridade(x) || String(g(x, 'caName') || '').trim();
+  const ident = (n, ref) => UE_ENT.find(([, , cod]) => cod.test(n.toUpperCase().replace(/\s+/g, ''))) || UE_ENT.find(([, , , nome]) => nome.test(n)) || UE_ENT.find(([c]) => new RegExp('^(EC-)?' + c.replace('-', '-?') + '\\b', 'i').test(ref || '')) || null;
   const hojeUE = new Date().toISOString().slice(0, 10), limiteUE = new Date(Date.now() - 548 * 864e5).toISOString().slice(0, 10);
   const lista = [], vistos = new Set();
   for (const x of results) {
-    const n = caName(x), e = ident(n);
+    const n = caName(x), e = ident(n, String(g(x, 'callIdentifier') || ''));
     if (!e) continue;
     const titulo = String(g(x, 'title') || x.summary || '').replace(/\s+/g, ' ').trim();
     const desc = String(g(x, 'description') || '').replace(/\s+/g, ' ').trim();
