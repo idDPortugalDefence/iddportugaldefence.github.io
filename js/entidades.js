@@ -142,7 +142,7 @@
       '<span class="pde-kvs"><span><i>Setor</i><u></u><strong>' + esc(e.tag) + '</strong></span><span><i>Sede</i><u></u><strong title="' + esc(e.concelho) + '">' + esc(curtoLocal(e.concelho)) + '</strong></span>' + (part(e) ? '<span><i>Participação idD</i><u></u><strong>' + pct(e.pctIdD) + '</strong></span>' : '<span><i>Website</i><u></u><strong>' + (e.url ? esc(host(e.url)) : '—') + '</strong></span>') + '</span>' +
       '<span class="pde-dts" aria-label="Domínios: ' + esc(e.dominios.map(function (d) { return DCUR[d]; }).join(', ')) + '">' + doms + '</span></span></button></div>';
   }
-  var PASSO = 24;
+  var PASSO = window.innerWidth <= 700 ? 6 : 24;
   function cartaoRegisto() {
     return '<a class="pde-c-reg" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/"><span class="pde-c-reg-p">+</span><b>Registe a sua entidade</b><small>Empresas, associações e centros de I&amp;D que trabalham para a Defesa.</small></a>';
   }
