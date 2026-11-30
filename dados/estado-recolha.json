@@ -1,11 +1,13 @@
 {
- "verificado": "2026-11-30T04:29:14.826Z",
- "tudoBem": true,
- "problemas": [],
+ "verificado": "2026-11-30T06:28:32.154Z",
+ "tudoBem": false,
+ "problemas": [
+  "NSPA: não foi possível ler a página de origem (fetch failed). O site continua a mostrar a recolha anterior."
+ ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 19,
-   "atualizado": "2026-11-30T04:28:38.982Z",
+   "atualizado": "2026-11-30T06:28:00.976Z",
    "captura": {
     "naOrigem": 104,
     "lidas": 104,
@@ -17,18 +19,12 @@
   "NSPA": {
    "oportunidades": 305,
    "atualizado": "2026-11-30T04:28:38.982Z",
-   "captura": {
-    "naOrigem": 2000,
-    "lidas": 2000,
-    "malformadas": 0,
-    "semTitulo": 0,
-    "semPrazo": 0
-   },
-   "ok": true
+   "captura": null,
+   "ok": false
   },
   "NATO": {
    "oportunidades": 373,
-   "atualizado": "2026-11-30T04:28:38.982Z",
+   "atualizado": "2026-11-30T06:28:00.976Z",
    "captura": {
     "naOrigem": 485,
     "lidas": 484,
@@ -38,7 +34,7 @@
   },
   "UE": {
    "oportunidades": 46,
-   "atualizado": "2026-11-30T04:28:38.982Z",
+   "atualizado": "2026-11-30T06:28:00.976Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -48,7 +44,7 @@
   },
   "UE concursos": {
    "oportunidades": 5,
-   "atualizado": "2026-11-30T04:28:38.982Z",
+   "atualizado": "2026-11-30T06:28:00.976Z",
    "captura": {
     "naOrigem": 1424,
     "semEntidade": 0,
@@ -89,9 +85,11 @@
    19,
    19,
    19,
+   19,
    19
   ],
   "NSPA": [
+   305,
    305,
    305,
    305,
@@ -143,9 +141,11 @@
    373,
    373,
    373,
+   373,
    373
   ],
   "UE": [
+   46,
    46,
    46,
    46,
@@ -197,6 +197,7 @@
    5,
    5,
    5,
+   5,
    5
   ],
   "NCIA": [
@@ -224,9 +225,12 @@
    43,
    43,
    43,
+   43,
    43
   ]
  },
- "seguidos": {},
+ "seguidos": {
+  "NSPA:erro": 1
+ },
  "avisados": {}
 }
