@@ -6,7 +6,7 @@
   mount.setAttribute('data-init', '1');
   var BASE = mount.getAttribute('data-base') || 'https://iddportugaldefence.github.io/dados/';
   var ASSETS = mount.getAttribute('data-assets') || BASE.replace(/dados\/$/, 'assets/');
-  var POR_PAG = window.innerWidth <= 700 ? 6 : 24;
+  var POR_PAG = window.innerWidth <= 700 ? 6 : 12;
 
   /* ---------- utilitários ---------- */
   var MES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
@@ -156,8 +156,8 @@
     '<div class="pdx-bar"><div class="pdx-chips" data-chips></div><div class="pdx-tools"><label class="pdx-q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Pesquisar por palavra, referência, CPV…" data-q aria-label="Pesquisar"></label><select data-sort aria-label="Ordenar"></select></div></div>' +
     '<div class="pdx-info"><span><span data-res></span><button type="button" class="pdx-lnk" data-pickall></button></span><span data-upd></span></div>' +
     '<div class="pdx-list" data-list></div>' +
-    '<p class="pdx-aviso"><b>Nota:</b> as oportunidades apresentadas nesta página são recolhidas de forma automática das plataformas oficiais de cada entidade (Diário da República, agências da NATO e Comissão Europeia). O conteúdo, os prazos e as condições são da responsabilidade das entidades que os publicam. A idD divulga esta informação para facilitar o acesso da indústria de Defesa portuguesa, mas não garante a sua exatidão nem a sua atualização. Consulte sempre a fonte oficial antes de apresentar uma candidatura.</p>' +
     '<div class="pdx-more"><button type="button" class="pdx-btn pdx-btn-o" data-more hidden>Mostrar mais</button></div>' +
+    '<p class="pdx-aviso"><b>Nota:</b> as oportunidades apresentadas nesta página são recolhidas de forma automática das plataformas oficiais de cada entidade (Diário da República, agências da NATO e Comissão Europeia). O conteúdo, os prazos e as condições são da responsabilidade das entidades que os publicam. A idD divulga esta informação para facilitar o acesso da indústria de Defesa portuguesa, mas não garante a sua exatidão nem a sua atualização. Consulte sempre a fonte oficial antes de apresentar uma candidatura.</p>' +
     '<div class="pdx-selbar" data-selbar hidden><div class="pdx-selbar-t"><b data-seltot></b><small data-selsub></small></div><div class="pdx-selbar-a"><button type="button" class="pdx-sb-l" data-selview></button><button type="button" class="pdx-sb-l" data-selclear>Limpar seleção</button><button type="button" class="pdx-sb-p" data-pdf>Catálogo PDF</button></div></div>' +
     '<div class="pdx-dlg" data-dlg hidden><div class="pdx-dlg-bg" data-close></div><div class="pdx-dlg-in" role="dialog" aria-modal="true"><div class="pdx-xw"><button type="button" class="pdx-x" data-close aria-label="Fechar">×</button></div><div data-body></div></div></div>';
   var $ = function (s) { return mount.querySelector(s); };
@@ -205,7 +205,7 @@
     var g = S.gerado[k]; $('[data-upd]').textContent = g ? 'Atualizado a ' + new Date(g).toLocaleDateString('pt-PT') + ', ' + tfmt(g) : '';
     $('[data-list]').innerHTML = L.length ? L.slice(0, f.n).map(function (o, i) { return cartao(k, o, i); }).join('') :
       '<div class="pdx-empty"><b>Sem oportunidades em aberto com estes critérios.</b><span>' + (k === 'ue' && f.ent === 'FED' ? 'Os concursos do FED abrem uma vez por ano, quando é aprovado o programa de trabalho.' : 'Experimente limpar os filtros ou a pesquisa.') + '</span></div>';
-    $('[data-more]').hidden = L.length <= f.n;
+    $('[data-more]').hidden = L.length <= f.n; $('[data-more]').style.display = L.length <= f.n ? 'none' : '';
     $('[data-more]').textContent = 'Mostrar mais ' + Math.min(POR_PAG, L.length - f.n) + ' (' + Math.max(0, L.length - f.n) + ' por ver)';
     var faltam = L.filter(function (o) { return !SEL[chave(k, o)]; }).length, pa = $('[data-pickall]');
     pa.hidden = !L.length || S.soSel; pa.textContent = faltam ? '+ Selecionar todas (' + L.length + ')' : '✓ Todas selecionadas';
