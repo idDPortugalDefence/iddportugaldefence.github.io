@@ -204,6 +204,8 @@ const UE_ENT = [
   ['EASA', 3, /^EASA$/, /\bEASA\b/], ['CONSILIUM', 3, /^(COUNCIL|CONSILIUM)$/, /General Secretariat of the Council/]
 ];
 const UE_ADMIN = /\b(cleaning|stationery|office supplies|travel (agency|services)|travel|catering|canteen|restaurant|vending|electricity|electric power|energy cards|fuel|removal services|insurance|furniture|legal advice|translation|interpret\w*|fit-out|front desk|guarding|internet services|copywriting|proofreading|certification audits?|recruitment|courier|donation|nursery|crèche|signage)\b|eletricidade|nettoyage|limpieza|vending|mobilier/i;
+const UE_NUNCA = /\b(gender|women|woman|girls?)\b|g[ée]nero/i;
+const UE_INFO = /\b(IT|ICT) (hardware|equipment|infrastructure|assets|services)|\bhardware\b|spare parts|computer equipment|software development|managed ICT|technology acquisition framework/i;
 const UE_CPV_ADMIN = /^(09|15|18|22|30192|39|45|55|60|63|64|66|70|79|80|85|90|92|98)/;
 const UE_FORTE = /\b(defen[cs]e|military|armed forces|ammunition|arms|weapon\w*|munition\w*|drones?|uas|uav|rpas|unmanned|cbrn|surveillance (aircraft|systems?|services)|aerial surveillance|maritime surveillance|satellite\w*|galileo|gnss|govsatcom|secure connectivity|cyber\w*|intrusion|cctv|access control|security (equipment|installations|systems)|biometric\w*|critical infrastructure|csdp|cfsp|crisis)\b/i;
 const UE_TERMOS = /\b(defen[cs]e|military|armed forces|security|surveillance|drones?|uas|uav|rpas|unmanned|cbrn|cyber\w*|satellite|space|ammunition|weapon\w*|munition\w*|border|maritime awareness|crisis management|csdp|cfsp)\b/i;
@@ -237,7 +239,7 @@ async function ueConcursos() {
   };
   const caName = x => autoridade(x) || String(g(x, 'caName') || '').trim();
   const ident = (n, ref) => UE_ENT.find(([, , cod]) => cod.test(n.toUpperCase().replace(/\s+/g, ''))) || UE_ENT.find(([, , , nome]) => nome.test(n)) || UE_ENT.find(([c]) => new RegExp('^(EC-)?' + c.replace('-', '-?') + '\\b', 'i').test(ref || '')) || null;
-  const hojeUE = new Date().toISOString().slice(0, 10), limiteUE = new Date(Date.now() - 548 * 864e5).toISOString().slice(0, 10);
+  const hojeUE = new Date().toISOString().slice(0, 10), limiteUE = new Date(Date.now() - 183 * 864e5).toISOString().slice(0, 10);
   const lista = [], vistos = new Set();
   for (const x of results) {
     const n = caName(x), e = ident(n, String(g(x, 'callIdentifier') || ''));
@@ -246,6 +248,8 @@ async function ueConcursos() {
     const desc = String(g(x, 'description') || '').replace(/\s+/g, ' ').trim();
     if (e[1] === 3 && !UE_TERMOS.test(titulo)) continue;
     if (/call for experts|(list|pool) of (external |individual |remunerated )*experts|remunerated experts/i.test(titulo)) continue;
+    if (UE_NUNCA.test(titulo) || UE_NUNCA.test(desc.slice(0, 400))) continue;
+    if (UE_INFO.test(titulo) && !/\b(military|armed forces|defen[cs]e|cyber\w*)\b/i.test(titulo + ' ' + desc.slice(0, 400))) continue;
     if ((UE_ADMIN.test(titulo) || UE_CPV_ADMIN.test(String(g(x, 'mainCpv') || ''))) && !UE_FORTE.test(titulo)) continue;
     const dl = g(x, 'deadlineDate') || g(x, 'closingDate'), ini = g(x, 'startDate');
     if (dl && String(dl).slice(0, 10) < hojeUE) continue;
