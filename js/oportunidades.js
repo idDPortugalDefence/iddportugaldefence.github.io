@@ -6,7 +6,7 @@
   mount.setAttribute('data-init', '1');
   var BASE = mount.getAttribute('data-base') || 'https://iddportugaldefence.github.io/dados/';
   var ASSETS = mount.getAttribute('data-assets') || BASE.replace(/dados\/$/, 'assets/');
-  var POR_PAG = 24;
+  var POR_PAG = window.innerWidth <= 700 ? 6 : 24;
 
   /* ---------- utilitários ---------- */
   var MES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
@@ -206,6 +206,7 @@
     $('[data-list]').innerHTML = L.length ? L.slice(0, f.n).map(function (o, i) { return cartao(k, o, i); }).join('') :
       '<div class="pdx-empty"><b>Sem oportunidades em aberto com estes critérios.</b><span>' + (k === 'ue' && f.ent === 'FED' ? 'Os concursos do FED abrem uma vez por ano, quando é aprovado o programa de trabalho.' : 'Experimente limpar os filtros ou a pesquisa.') + '</span></div>';
     $('[data-more]').hidden = L.length <= f.n;
+    $('[data-more]').textContent = 'Mostrar mais ' + Math.min(POR_PAG, L.length - f.n) + ' (' + Math.max(0, L.length - f.n) + ' por ver)';
     var faltam = L.filter(function (o) { return !SEL[chave(k, o)]; }).length, pa = $('[data-pickall]');
     pa.hidden = !L.length || S.soSel; pa.textContent = faltam ? '+ Selecionar todas (' + L.length + ')' : '✓ Todas selecionadas';
     pa.disabled = !faltam;
