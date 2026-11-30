@@ -49,7 +49,7 @@
         { n: 'Legislação', d: 'Enquadramento legal e fontes oficiais', u: '', ic: 'lei' },
         { n: 'Números e estudos', d: 'A indústria em dados', u: '', ic: 'grafico' }
       ],
-      f: { eb: 'Para as empresas', t: 'A sua entidade ainda não aparece?', d: 'Registe-a e passe a constar da página e do catálogo da indústria de Defesa.', u: 'registo/', c: 'Registar entidade' } },
+      f: { eb: 'Para as empresas', t: 'A sua entidade ainda não aparece?', d: 'Registe-a e passe a constar da página e do catálogo da indústria de Defesa.', u: 'entidades/registo/', c: 'Registar entidade' } },
     { k: 'op', t: 'Oportunidades', eb: 'Oportunidades', h: 'Concursos e financiamento', d: 'Oportunidades da NATO, da UE e nacionais, atualizadas de hora a hora.',
       it: [
         { n: 'NATO', d: 'NSPA, NCIA, sede e comandos', u: 'oportunidades/#nato', ic: 'globo' },
@@ -127,7 +127,7 @@
     '<div class="iddm-ac">' +
     '<button type="button" class="iddm-sb" data-search aria-label="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>' +
     '<span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/">EN</a></span>' +
-    '<a class="iddm-btn" href="' + esc(url('registo/')) + '">Registar entidade</a>' +
+    '<a class="iddm-btn" href="' + esc(url('entidades/registo/')) + '">Registar entidade</a>' +
     '<button type="button" class="iddm-bg" data-burger aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>' +
     '</div></div></div>' +
     '<div class="iddm-mg">' + M.filter(function (s) { return s.it.length; }).map(painel).join('') + '</div>' +
@@ -135,7 +135,7 @@
     '</header><div class="iddm-ov" data-ov></div>' +
     '<div class="iddm-mb" data-mb aria-hidden="true"><div class="iddm-mb-in">' +
     M.map(function (s) { if (!s.it.length) return '<div class="iddm-mbs">' + a(s.u, 'iddm-mbt', esc(s.t)) + '</div>'; return '<div class="iddm-mbs"><button type="button" class="iddm-mbt" aria-expanded="false">' + esc(s.t) + '<i></i></button><div class="iddm-mbl"><div>' + s.it.map(item).join('') + '</div></div></div>'; }).join('') +
-    '<div class="iddm-mbf"><a class="iddm-btn" href="' + esc(url('registo/')) + '">Registar entidade</a><span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/">EN</a></span></div>' +
+    '<div class="iddm-mbf"><a class="iddm-btn" href="' + esc(url('entidades/registo/')) + '">Registar entidade</a><span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/">EN</a></span></div>' +
     '</div></div>';
 
   var box = document.createElement('div'); box.className = 'iddm-root'; box.innerHTML = html;
