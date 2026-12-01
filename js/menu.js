@@ -37,9 +37,9 @@
     { k: 'idd', t: 'A idD', eb: 'idD Portugal Defence', h: 'Quem somos', d: 'Gerimos as participações do Estado em empresas de Defesa e aproximamos a indústria de Defesa portuguesa das Forças Armadas.',
       it: [
         { n: 'Grupo idD', d: 'As empresas participadas, incluindo a desmilitarização', u: 'entidades/?grupo=1', ic: 'rede' },
-        { n: 'Órgãos Sociais', d: 'Administração e fiscalização', u: '', ic: 'pessoas' },
+        { n: 'Órgãos Sociais', d: 'Administração e fiscalização', u: '/a-idd/orgaos-sociais/', ic: 'pessoas' },
         { n: 'Transparência', d: 'Informação de gestão e documentos', u: '/a-idd/informacao-de-gestao/', ic: 'doc' },
-        { n: 'Recrutamento', d: 'Oportunidades para trabalhar na idD', u: '', ic: 'mala' }
+        { n: 'Recrutamento', d: 'Oportunidades para trabalhar na idD', u: '/recrutamento/', ic: 'mala' }
       ],
       f: { eb: 'Grupo idD', t: 'Um grupo multidomínio', d: 'Naval, aeronáutica, simulação e treino, comunicações e sistemas críticos.', u: 'entidades/?grupo=1', c: 'Ver empresas do grupo' } },
     { k: 'ind', t: 'Indústria', eb: 'Indústria de Defesa', h: 'A indústria de Defesa portuguesa', d: 'Entidades, números e o caminho para quem quer entrar no setor.',
@@ -142,6 +142,24 @@
   document.body.insertBefore(box, document.body.firstChild);
   /* Esconder o contentor do Avada onde está o Code Block do menu (evita o espaço branco por cima do 1.º bloco) */
   [].forEach.call(document.querySelectorAll('script[src*="menu.js"],link[href*="menu.css"]'), function (el) { var c = el.closest('.fusion-fullwidth'); if (c && !c.textContent.trim() && !c.querySelector('img,iframe,video,section')) c.style.display = 'none'; });
+  /* Bloco "Explore o site" no fundo das páginas: <div class="iddm-ex"></div> num Code Block. Usa o mesmo menu (WordPress ou reserva). */
+  (function () {
+    var alvos = document.querySelectorAll('.iddm-ex'); if (!alvos.length) return;
+    var aqui = location.pathname.replace(/\/?$/, '/');
+    function item(x) {
+      var h = url(x.u), on = h && !ext(h) && h.replace(/^https?:\/\/[^\/]+/, '').replace(/[?#].*$/, '').replace(/\/?$/, '/') === aqui && !/[?#]/.test(x.u);
+      var nome = a(x.u, 'iddm-ex-a' + (on ? ' iddm-ex-on' : ''), esc(x.n) + (url(x.u) ? '' : ' <i>Em breve</i>'));
+      return '<li>' + nome + (x.d ? '<small>' + esc(x.d) + '</small>' : '') + '</li>';
+    }
+    var cols = M.map(function (s) {
+      var its = s.it && s.it.length ? s.it : (s.u ? [{ n: s.t, d: s.d, u: s.u }] : []);
+      return '<div class="iddm-ex-c"><h3>' + esc(s.t) + '</h3><ul>' + its.map(item).join('') + '</ul></div>';
+    }).join('');
+    var html = '<section class="iddm-ex-s"><div class="iddm-ex-w"><div class="iddm-ex-hd"><div><span class="iddm-ex-eb">idD Portugal Defence</span><h2>Explore <b>o site</b></h2></div>' +
+      '<a class="iddm-ex-lg" href="' + esc(BASE) + '" aria-label="Página inicial"><img src="https://iddportugaldefence.github.io/assets/logo-idd-white.png" alt="idD Portugal Defence" loading="lazy"></a></div>' +
+      '<div class="iddm-ex-g" style="grid-template-columns:repeat(' + Math.min(M.length, 4) + ',minmax(0,1fr))">' + cols + '</div></div></section>';
+    [].forEach.call(alvos, function (el) { el.innerHTML = html; });
+  })();
   document.documentElement.classList.add('iddm-on');
 
   var hd = box.querySelector('.iddm'), mg = box.querySelector('.iddm-mg'), ov = box.querySelector('[data-ov]'), mb = box.querySelector('[data-mb]'), sr = box.querySelector('[data-sr]');
