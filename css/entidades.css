@@ -493,7 +493,7 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 #pde-print .pp-im,#pde-print .pp-sh{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0}
 #pde-print .pp-ph span,#pde-print .pp-ph b{position:relative;z-index:1}
 #pde-print.wk{width:100%}
-#pde-print.wk .cv,#pde-print.wk .cb,#pde-print.wk .pg,#pde-print.wk .ix-pg{width:100%;height:auto;aspect-ratio:210/294;max-height:none}
+#pde-print.wk .cv,#pde-print.wk .cb,#pde-print.wk .pg,#pde-print.wk .ix-pg{width:100%;height:auto;aspect-ratio:210/284;max-height:none}
 #pde-print.wk .ix-pg{padding:14mm 12mm 12mm;box-sizing:border-box}
 #pde-print.wk .cv{padding:14mm 14mm 12mm}
 #pde-print.wk .cb{padding:14mm 14mm 14mm}
