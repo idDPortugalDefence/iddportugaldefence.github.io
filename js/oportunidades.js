@@ -303,7 +303,7 @@
     }).join('') + '</section>';
     var stats = ORDEM.map(function (k) { return '<div style="--c:' + FONTES[k].cor + '"><b>' + (n[k] || 0) + '</b><span>' + FONTES[k].nome + '</span><small>' + FONTES[k].sub + '</small></div>'; }).join('');
     var chips = [];
-    ORDEM.forEach(function (k) { if (!n[k]) return; var ents = {}; selLista(k).forEach(function (o) { var e = FONTES[k].ent(o); ents[e] = (ents[e] || 0) + 1; }); Object.keys(ents).forEach(function (e) { chips.push('<span>' + esc(e) + ' · ' + ents[e] + '</span>'); }); });
+    ORDEM.forEach(function (k) { if (!n[k]) return; var ents = {}; selLista(k).forEach(function (o) { var e = k === 'ue' && o.programa === 'Concurso' && o.entidade ? o.entidade : FONTES[k].ent(o); ents[e] = (ents[e] || 0) + 1; }); Object.keys(ents).forEach(function (e) { chips.push('<span>' + esc(e) + ' · ' + ents[e] + '</span>'); }); });
     var html =
       '<section class="pdc-cv"><img class="cat-bg" src="' + ASSETS + 'cat-fundo.jpg" alt=""><div class="pdc-cv-in"><img class="pdc-logo" src="' + ASSETS + 'logo-idd-white.png" alt="idD Portugal Defence">' +
       '<div class="pdc-cv-mid"><span class="pdc-eb">Catálogo de oportunidades · ' + new Date().getFullYear() + '</span><h1>Oportunidades na <b>Defesa</b></h1>' +
