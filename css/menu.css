@@ -163,3 +163,4 @@ html.iddm-slock,html.iddm-slock body{overflow:hidden}
 @media (max-width:1080px){.iddm-sr{max-height:calc(100vh - 76px)}.iddm-rs .iddm-w{padding:22px 20px 30px}.iddm-rgs{columns:1}.iddm-ri b{font-size:14px}}
 .iddm-sr input::-webkit-search-cancel-button,.iddm-sr input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
 html.pdx-lock .iddm,html.pde-lock .iddm{visibility:hidden}
+.fusion-builder-row:has(.pdx-dlg:not([hidden])),.fusion-builder-row:has(.pde-dlg:not([hidden])),.fusion-fullwidth:has(.pdx-dlg:not([hidden])),.fusion-fullwidth:has(.pde-dlg:not([hidden])){z-index:100001!important}
