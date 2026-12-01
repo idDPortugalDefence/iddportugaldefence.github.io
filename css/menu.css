@@ -113,3 +113,8 @@ html.iddm-lock,html.iddm-lock body{overflow:hidden}
 }
 @media (max-width:1080px){.iddm-mb .iddm-tx em{display:none}}
 @media (prefers-reduced-motion:reduce){.iddm,.iddm-pn,.iddm-mb,.iddm-mbl,.iddm-w,.iddm-logo img{transition:none!important}}
+body.admin-bar .iddm{top:32px}
+@media (max-width:782px){body.admin-bar .iddm{top:46px}}
+#main{padding-top:0!important}
+.fusion-page-title-bar,.avada-page-titlebar-wrapper{display:none!important}
+#content .post-content .fusion-fullwidth:first-child{margin-top:0!important;padding-top:0!important}
