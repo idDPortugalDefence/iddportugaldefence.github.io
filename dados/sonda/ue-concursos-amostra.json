@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T06:30:53.702Z",
+ "gerado": "2026-12-01T09:51:40.626Z",
  "tipoUsado": "0",
  "total": 1428,
  "entidades": {
@@ -30,10 +30,10 @@
   "138": 35,
   "European Commission, DG COMM - Communication": 30,
   "European Union Agency for the Space Programme": 18,
-  "European Commission, Publications Office": 3,
   "European Maritime Safety Agency": 3,
   "Europäische Kommission, DG COMM - Communication": 8,
-  "European Union Agency for Asylum": 15,
+  "European Commission, Publications Office": 3,
+  "European Union Agency for Asylum": 16,
   "European Commission, INTPA - International Partnerships": 14,
   "European Parliament, SG - Directorate-General for Parliamentary Research Services": 1,
   "Cour de justice de l’Union européenne": 12,
@@ -52,7 +52,7 @@
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 6,
   "European Union Drugs Agency": 2,
   "European Union Intellectual Property Office": 15,
-  "European External Action Service (EEAS)": 13,
+  "European External Action Service (EEAS)": 12,
   "European Training Foundation (ETF)": 5,
   "European Cybersecurity Industrial, Technology and Research Competence Centre": 1,
   "European Defence Agency": 6,
@@ -654,24 +654,24 @@
   },
   {
    "apiVersion": "2.159",
-   "reference": "6fc59672-4d10-4cd4-8365-d73ca99b8132-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6fc59672-4d10-4cd4-8365-d73ca99b8132-CN",
+   "reference": "055e4906-8233-4914-b110-bf23f180c030-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/055e4906-8233-4914-b110-bf23f180c030-CN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Provision of language-editing services related to general publications",
+   "summary": "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment.",
    "weight": 0,
    "groupById": "1",
-   "content": "Provision of language-editing services related to general publications",
+   "content": "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment.",
    "accessRestriction": false,
-   "checksum": "E726F0D9E2770B552D7B6574141442C380999A53582367D104E68964FD9E843F",
+   "checksum": "A69010BD1570469A10739606C4663DE2B08F0C33B356C6B2755161D3BBD6ECC8",
    "metadata": {
     "es_SortDate": [
      "2026-12-01T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352552"
+     "47352430"
     ],
     "cftMaxNumberOfLots": [
      "0"
@@ -689,10 +689,10 @@
      "0"
     ],
     "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537981134\",\"sortKey\":\"00012\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"12_Technical Annex IV. UPP_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537981134\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"12 Technical Annex IV. UPP\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537693f92\",\"sortKey\":\"00005\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"05_CT 12067_Draft FWC_Lot 2_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537693f92\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"05 CT 12067 Draft FWC Lot 2\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537693ee6\",\"sortKey\":\"00004\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"04_CT 12067_Draft FWC_Lot 1_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537693ee6\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"04 CT 12067 Draft FWC Lot 1\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e5377079d6\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"01_AO_12067 - Invitation to tender_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e5377079d6\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"01 AO 12067 - Invitation to tender\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e53771142c\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"02_AO 12067_Tender specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e53771142c\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"02 AO 12067 Tender specifications\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d6e\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"08_Technical Annex I. Accessibility guidelines 2026_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d6e\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"08 Technical Annex I. Accessibility guidelines 2026\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e53756fe62\",\"sortKey\":\"00003\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"03_AO 12067_Price schedule-Case study_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e53756fe62\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"03 AO 12067 Price schedule-Case study\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d7f\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"10_Technical Annex III. Communication matrix_lot 1_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d7f\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"10 Technical Annex III. Communication matrix lot 1\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d6c\",\"sortKey\":\"00007\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"07_CT 12067_FWC_ Appendix 3 Security baseline_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d6c\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"07 CT 12067 FWC  Appendix 3 Security baseline\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d6a\",\"sortKey\":\"00006\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"06_CT 12067_FWC_Appendix 2 Security requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d6a\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"06 CT 12067 FWC Appendix 2 Security requirements\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d7d\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"09_Technical Annex II. Comments sheet_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d7d\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"09 Technical Annex II. Comments sheet\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d81\",\"sortKey\":\"00011\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"11_Technical Annex III. Communication matrix_lot 2_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d81\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"11 Technical Annex III. Communication matrix lot 2\"}]}"
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c39\",\"sortKey\":\"00005\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"I.02 Framework Service Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c39\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"I.02 Framework Service Contract\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c36\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"A.01 Tenderer (Candidate) Checklist_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c36\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"A.01 Tenderer (Candidate) Checklist\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c37\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"B.02 Tender Specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c37\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"B.02 Tender Specifications\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c38\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to tender (request for offer)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"B.01 Invitation to tender_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c38\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"B.01 Invitation to tender\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c3a\",\"sortKey\":\"00003\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"List of references and standards - Appendix A_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c3a\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"List of references and standards - Appendix A\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bbb6aa\",\"sortKey\":\"00004\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Financial Offer template - Appendix B_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bbb6aa\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Financial Offer template - Appendix B\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb9737\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"A.29 EMSA study report template_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb9737\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"A.29 EMSA study report template\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb9738\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"A.42 List of documents to be submitted by tenderers_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb9738\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"A.42 List of documents to be submitted by tenderers\"}]}"
     ],
     "callIdentifier": [
-     "EC-OP/2026/OP/0020"
+     "EMSA/2026/OP/0026"
     ],
     "cftSubmissionsAllowed": [
      "true"
@@ -703,7 +703,7 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
+     "055e4906-8233-4914-b110-bf23f180c030-CN"
     ],
     "es_ContentType": [
      "text/plain"
@@ -717,29 +717,28 @@
      "true"
     ],
     "deadlineDate": [
-     "2027-01-14T10:00:59.000+0000",
-     "2027-01-14T10:00:59.000+0000"
+     "2027-02-01T16:00:59.000+0000"
     ],
     "cftCorrigendaList": [],
     "closingDate": [
-     "2027-01-14T10:00:59Z",
-     "2027-01-14T10:00:59Z"
+     "2027-02-01T16:00:59Z"
     ],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/055e4906-8233-4914-b110-bf23f180c030-CN"
     ],
     "esDA_QueueDate": [
-     "2026-12-01T05:02:08.631+0100"
+     "2026-12-01T05:02:13.847+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "79821100"
+     "73210000",
+     "73112000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"79821100\"}"
+     "{\"mainCode\":\"73112000\"}"
     ],
     "startDate": [
      "2026-12-01T00:00:00.000+0000"
@@ -751,40 +750,39 @@
      "47396220"
     ],
     "updateDate": [
-     "2027-01-14T15:00:00.000+0000",
-     "2027-01-14T15:00:00.000+0000"
+     "2027-02-03T10:00:00.000+0000"
     ],
     "sortStatus": [
      "1"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "Provision of language-editing services related to general publications\nLot 1 – Language-editing services in English\nLot 2 – Language-editing services in EU official languages (except English) and non-EU-official languages"
+     "The study concerns the development, integration and application of a Hybrid MASS Validation Platform (HMVP) to support the verification and validation of autonomous and remotely operated ship functions under representative operating conditions."
     ],
     "title": [
-     "Provision of language-editing services related to general publications"
+     "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment."
     ],
     "esST_checksum": [
-     "E726F0D9E2770B552D7B6574141442C380999A53582367D104E68964FD9E843F"
+     "A69010BD1570469A10739606C4663DE2B08F0C33B356C6B2755161D3BBD6ECC8"
     ],
     "cftId": [
-     "6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
+     "055e4906-8233-4914-b110-bf23f180c030-CN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
+     "055e4906-8233-4914-b110-bf23f180c030-CN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Luxembourg"
+     "Europe/Lisbon"
     ],
     "cftEstimatedTotalProcedureValue": [
-     "8000000   EUR"
+     "2800000   EUR"
     ],
     "cftContractNoticeLink": [
-     "[\"832596-2026\",\"233/2026\",\"2026-12-01T00:00:00\"]"
+     "[\"833379-2026\",\"233/2026\",\"2026-12-01T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
@@ -796,34 +794,34 @@
      "31095498"
     ],
     "cftEstimatedOverallContractAmount": [
-     "8000000"
+     "2800000"
     ],
     "caName": [
-     "Provision of language-editing services related to general publications"
+     "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment."
     ],
     "cftPlannedDate": [],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-01T05:02:08.637+0100"
+     "2026-12-01T05:02:13.853+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-01T05:02:08.637+0100"
+     "2026-12-01T05:02:13.853+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/055e4906-8233-4914-b110-bf23f180c030-CN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=6fc59672-4d10-4cd4-8365-d73ca99b8132\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-OP/2026/OP/0020-LOT-1\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79821100\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":4000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Language-editing services in English\",\"description\":\"Provision of language-editing services related to general publications\\nLot 1 \\u2013 Language-editing services in English\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":true,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-14+01:00\",\"occurrenceTime\":\"15:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-14+01:00\",\"endTime\":\"10:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-06+01:00\",\"endTime\":\"2027-01-06+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=6fc59672-4d10-4cd4-8365-d73ca99b8132\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-OP/2026/OP/0020-LOT-2\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79821100\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":4000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Lot 2 \\u2013 Language-editing services in EU official languages (except English) and non-EU-official languages\",\"description\":\"Lot 2 \\u2013 Language-editing services in EU official languages (except English) and non-EU-official languages\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":true,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-14+01:00\",\"occurrenceTime\":\"15:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-14+01:00\",\"endTime\":\"10:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-06+01:00\",\"endTime\":\"2027-01-06+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0002\"}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"9\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=055e4906-8233-4914-b110-bf23f180c030\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EMSA/2026/OP/0026\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73112000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":2800000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment.\",\"description\":\"The study concerns the development, integration and application of a Hybrid MASS Validation Platform (HMVP) to support the verification and validation of autonomous and remotely operated ship functions under representative operating conditions.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"73210000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-03+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-01+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-22+00:00\",\"endTime\":\"2027-01-22+00:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
     ],
     "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
     "geographicalZone": [],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, Publications Office\",\"link\":\"https://op.europa.eu/en/\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"European Maritime Safety Agency\",\"link\":\"https://www.emsa.europa.eu/\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
@@ -836,7 +834,7 @@
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Provision of language-editing services related to general publications. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
+   "citation": "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment.. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/055e4906-8233-4914-b110-bf23f180c030-CN"
   }
  ]
 }
