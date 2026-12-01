@@ -47,7 +47,7 @@
         { n: 'Entidades', d: 'Empresas, I&D, academia e associações, com mapa', u: 'entidades/', ic: 'fabrica' },
         { n: 'Entrar no setor', d: 'Licenciamento, credenciação e primeiros passos', u: 'entrar-no-setor/', ic: 'seta' },
         { n: 'Legislação', d: 'Enquadramento legal e fontes oficiais', u: '', ic: 'lei' },
-        { n: 'Números e estudos', d: 'A indústria em dados', u: '', ic: 'grafico' }
+        { n: 'Números e estudos', d: 'A indústria em dados', u: 'numeros/', ic: 'grafico' }
       ],
       f: { eb: 'Para as empresas', t: 'A sua entidade ainda não aparece?', d: 'Registe-a e passe a constar da página e do catálogo da indústria de Defesa.', u: 'entidades/registo/', c: 'Registar entidade' } },
     { k: 'op', t: 'Oportunidades', eb: 'Oportunidades', h: 'Concursos e financiamento', d: 'Oportunidades da NATO, da UE e nacionais, atualizadas de hora a hora.',
