@@ -1,11 +1,11 @@
 {
- "verificado": "2026-12-01T09:52:23.573Z",
+ "verificado": "2026-12-01T12:25:23.276Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 16,
-   "atualizado": "2026-12-01T09:51:40.626Z",
+   "atualizado": "2026-12-01T12:24:38.083Z",
    "captura": {
     "naOrigem": 124,
     "lidas": 124,
@@ -15,8 +15,8 @@
    "ok": true
   },
   "NSPA": {
-   "oportunidades": 292,
-   "atualizado": "2026-12-01T09:51:40.626Z",
+   "oportunidades": 286,
+   "atualizado": "2026-12-01T12:24:38.083Z",
    "captura": {
     "naOrigem": 2000,
     "lidas": 2000,
@@ -27,8 +27,8 @@
    "ok": true
   },
   "NATO": {
-   "oportunidades": 361,
-   "atualizado": "2026-12-01T09:51:40.626Z",
+   "oportunidades": 352,
+   "atualizado": "2026-12-01T12:24:38.083Z",
    "captura": {
     "naOrigem": 468,
     "lidas": 467,
@@ -38,7 +38,7 @@
   },
   "UE": {
    "oportunidades": 58,
-   "atualizado": "2026-12-01T09:51:40.626Z",
+   "atualizado": "2026-12-01T12:24:38.083Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -48,17 +48,17 @@
   },
   "UE concursos": {
    "oportunidades": 17,
-   "atualizado": "2026-12-01T09:51:40.626Z",
+   "atualizado": "2026-12-01T12:24:38.083Z",
    "captura": {
-    "naOrigem": 1428,
+    "naOrigem": 1429,
     "semEntidade": 0,
     "semTitulo": 1
    },
    "ok": true
   },
   "NCIA": {
-   "oportunidades": 42,
-   "atualizado": "2026-12-01T01:12:05.009Z",
+   "oportunidades": 41,
+   "atualizado": "2026-12-01T12:12:06.581Z",
    "captura": null,
    "ok": true
   }
@@ -102,6 +102,7 @@
    19,
    19,
    19,
+   16,
    16,
    16,
    16,
@@ -152,7 +153,8 @@
    291,
    291,
    291,
-   292
+   292,
+   286
   ],
   "NATO": [
    372,
@@ -197,7 +199,8 @@
    358,
    358,
    358,
-   361
+   361,
+   352
   ],
   "UE": [
    46,
@@ -240,6 +243,7 @@
    56,
    56,
    56,
+   58,
    58,
    58,
    58
@@ -287,6 +291,7 @@
    15,
    17,
    17,
+   17,
    17
   ],
   "NCIA": [
@@ -332,7 +337,8 @@
    42,
    42,
    42,
-   42
+   42,
+   41
   ]
  },
  "seguidos": {},

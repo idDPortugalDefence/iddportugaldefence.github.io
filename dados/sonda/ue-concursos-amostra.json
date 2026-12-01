@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-01T09:51:40.626Z",
+ "gerado": "2026-12-01T12:24:38.083Z",
  "tipoUsado": "0",
- "total": 1428,
+ "total": 1429,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,25 +28,25 @@
   "109": 1,
   "127": 2,
   "138": 35,
-  "European Commission, DG COMM - Communication": 30,
+  "Fusion for Energy(F4E)": 5,
+  "European Commission, DG COMM - Communication": 31,
   "European Union Agency for the Space Programme": 18,
   "European Maritime Safety Agency": 3,
   "Europäische Kommission, DG COMM - Communication": 8,
   "European Commission, Publications Office": 3,
   "European Union Agency for Asylum": 16,
   "European Commission, INTPA - International Partnerships": 14,
-  "European Parliament, SG - Directorate-General for Parliamentary Research Services": 1,
-  "Cour de justice de l’Union européenne": 12,
   "Commission européenne, OIB - Office for Infrastructure and Logistics in Brussels": 13,
+  "Cour de justice de l’Union européenne": 12,
+  "European Parliament, SG - Directorate-General for Parliamentary Research Services": 1,
   "European Food Safety Authority": 10,
-  "Fusion for Energy(F4E)": 4,
-  "European Banking Authority": 8,
-  "European Union Aviation Safety Agency": 10,
   "European Commission, DG JRC - Joint Research Centre": 99,
+  "European Union Aviation Safety Agency": 10,
+  "European Banking Authority": 8,
   "European Commission, DG CNECT - Communications Networks, Content and Technology": 9,
+  "European Parliament, SG - Directorate-General for Infrastructure and Logistics": 6,
   "European Commission, DG AGRI - Agriculture and Rural Development": 2,
   "Commissione europea, OIB - Office for Infrastructure and Logistics in Brussels": 8,
-  "European Parliament, SG - Directorate-General for Infrastructure and Logistics": 6,
   "European Commission, DG DEFIS - Defence Industry and Space": 3,
   "European Centre for Disease Prevention and Control": 10,
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 6,
@@ -61,9 +61,9 @@
   "European Commission, ENEST - Enlargement and Eastern Neighbourhood": 2,
   "Europäische Kommission, Gemeinsame Forschungsstelle (JRC)": 24,
   "European Border and Coast Guard Agency (FRONTEX)": 30,
-  "European Union Agency for the Cooperation of Energy Regulators": 9,
   "European Union Agency for Cybersecurity (ENISA)": 2,
   "European Union Agency for Law Enforcement Cooperation": 2,
+  "European Union Agency for the Cooperation of Energy Regulators": 9,
   "European Foundation for the Improvement of Living and Working Conditions": 3,
   "European Commission, DG JUST - Justice and Consumers": 3,
   "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 3,
@@ -71,7 +71,7 @@
   "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 5,
   "European Commission, DG MOVE - Mobility and Transport": 4,
   "European Commission, DG CLIMA - Climate Action": 1,
-  "European Parliament, SG - Directorate-General for Communication": 3,
+  "European Parliament, SG - Directorate-General for Communication": 2,
   "Comisión Europea, DG COMM - Communication": 1,
   "The General Secretariat of the Council of the European Union": 3,
   "European Labour Authority (ELA)": 5,
@@ -290,6 +290,124 @@
   "FRONTEX | European Border and Coast Guard Agency (FRONTEX)": 1
  },
  "exemplos": [
+  {
+   "apiVersion": "2.159",
+   "reference": "887a61b-ab73-40c0-b863-5185c95c19a5F4Een",
+   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Supply of the Injector for IFMIF - DONES",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Supply of the Injector for IFMIF - DONES",
+   "accessRestriction": false,
+   "checksum": "B183C8B5BAC0960FBD5883032F3B39EF7A6E39758767E7AAD77477AA70D77F7C",
+   "metadata": {
+    "procedureType": [
+     "NEGOTIATED_COMPETITIVE"
+    ],
+    "es_SortDate": [
+     "2026-12-01T01:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "description": [
+     "This contract is intended for the Design, Manufacturing, Delivery, Installation and Commissioning of an Injector for IFMIF DONES. "
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Supply of the Injector for IFMIF - DONES "
+    ],
+    "type": [
+     "0"
+    ],
+    "esST_checksum": [
+     "B183C8B5BAC0960FBD5883032F3B39EF7A6E39758767E7AAD77477AA70D77F7C"
+    ],
+    "cftId": [
+     "887a61b-ab73-40c0-b863-5185c95c19a5"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "callIdentifier": [
+     "F4E-OPE-2073"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "REFERENCE": [
+     "887a61b-ab73-40c0-b863-5185c95c19a5F4Een"
+    ],
+    "additionalCpvs": [
+     "[]"
+    ],
+    "identifier": [
+     "887a61b-ab73-40c0-b863-5185c95c19a5"
+    ],
+    "caName": [
+     "Fusion for Energy(F4E)"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-12-01T12:00:38.673+0100"
+    ],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-01-20T16:00:00.000+0000"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-01T12:00:38.673+0100"
+    ],
+    "closingDate": [
+     "2027-01-20T16:00:00Z"
+    ],
+    "url": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "lots": [
+     "[]"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-01T12:00:38.659+0100"
+    ],
+    "mainCpv": [
+     "31643100"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"31643100\",\"supplementaryCode\":[]}"
+    ],
+    "startDate": [
+     "2026-12-01T01:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Supply of the Injector for IFMIF - DONES . Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+  },
   {
    "apiVersion": "2.159",
    "reference": "72059eab-2229-42cc-a3e0-5119b5da320f-CN",
@@ -651,190 +769,6 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
-  },
-  {
-   "apiVersion": "2.159",
-   "reference": "055e4906-8233-4914-b110-bf23f180c030-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/055e4906-8233-4914-b110-bf23f180c030-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment.",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment.",
-   "accessRestriction": false,
-   "checksum": "A69010BD1570469A10739606C4663DE2B08F0C33B356C6B2755161D3BBD6ECC8",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352430"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c39\",\"sortKey\":\"00005\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"I.02 Framework Service Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c39\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"I.02 Framework Service Contract\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c36\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"A.01 Tenderer (Candidate) Checklist_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c36\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"A.01 Tenderer (Candidate) Checklist\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c37\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"B.02 Tender Specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c37\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"B.02 Tender Specifications\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c38\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to tender (request for offer)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"B.01 Invitation to tender_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c38\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"B.01 Invitation to tender\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb6c3a\",\"sortKey\":\"00003\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"List of references and standards - Appendix A_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb6c3a\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"List of references and standards - Appendix A\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bbb6aa\",\"sortKey\":\"00004\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Financial Offer template - Appendix B_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bbb6aa\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Financial Offer template - Appendix B\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb9737\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"A.29 EMSA study report template_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb9737\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"A.29 EMSA study report template\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537bb9738\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"A.42 List of documents to be submitted by tenderers_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537babccd\",\"attachmentID\":\"090166e537bb9738\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"A.42 List of documents to be submitted by tenderers\"}]}"
-    ],
-    "callIdentifier": [
-     "EMSA/2026/OP/0026"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "055e4906-8233-4914-b110-bf23f180c030-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-02-01T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-02-01T16:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/055e4906-8233-4914-b110-bf23f180c030-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-01T05:02:13.847+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "73210000",
-     "73112000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"73112000\"}"
-    ],
-    "startDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-02-03T10:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "The study concerns the development, integration and application of a Hybrid MASS Validation Platform (HMVP) to support the verification and validation of autonomous and remotely operated ship functions under representative operating conditions."
-    ],
-    "title": [
-     "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment."
-    ],
-    "esST_checksum": [
-     "A69010BD1570469A10739606C4663DE2B08F0C33B356C6B2755161D3BBD6ECC8"
-    ],
-    "cftId": [
-     "055e4906-8233-4914-b110-bf23f180c030-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "055e4906-8233-4914-b110-bf23f180c030-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Lisbon"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "2800000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"833379-2026\",\"233/2026\",\"2026-12-01T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "2800000"
-    ],
-    "caName": [
-     "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment."
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-01T05:02:13.853+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-01T05:02:13.853+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/055e4906-8233-4914-b110-bf23f180c030-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"9\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=055e4906-8233-4914-b110-bf23f180c030\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EMSA/2026/OP/0026\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73112000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":2800000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment.\",\"description\":\"The study concerns the development, integration and application of a Hybrid MASS Validation Platform (HMVP) to support the verification and validation of autonomous and remotely operated ship functions under representative operating conditions.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"73210000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-03+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-01+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-22+00:00\",\"endTime\":\"2027-01-22+00:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Maritime Safety Agency\",\"link\":\"https://www.emsa.europa.eu/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-01T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Hybrid MASS Validation Platform supporting designated tests, sea trials and risk assessment.. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/055e4906-8233-4914-b110-bf23f180c030-CN"
   }
  ]
 }
