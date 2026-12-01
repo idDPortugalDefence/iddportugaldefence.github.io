@@ -147,6 +147,7 @@
   var GUIA_NATO = 'https://www.iddportugal.pt/wp-content/uploads/2026/05/Guia-Aquisicao-NATO-2023.pdf';
   function lerHash() { var p = decodeURIComponent((location.hash || '').replace('#', '')).split('/'); return { tab: p[0], ent: p[1] || '' }; }
   var h0 = lerHash();
+  var VER = (new URLSearchParams(location.search).get('ver') || '').split('|'); if (!FONTES[VER[0]] || !VER[1]) VER = null; else h0 = { tab: VER[0], ent: '' };
   if (FONTES[h0.tab]) { S.tab = h0.tab; if (h0.ent && FONTES[h0.tab].ents.indexOf(h0.ent) > -1) S.f[h0.tab].ent = h0.ent; }
 
   /* ---------- estrutura ---------- */
@@ -338,6 +339,7 @@
       S.dados[k] = j.lista || []; S.gerado[k] = j.gerado;
       var el = mount.querySelector('[data-cnt="' + k + '"]'); if (el) el.textContent = S.dados[k].filter(aberta).length;
       if (k === S.tab) render();
+      if (VER && k === VER[0]) { var vi = -1; ATUAL.forEach(function (o, i) { if (vi < 0 && String(o.id) === VER[1]) vi = i; }); VER = null; mount.scrollIntoView({ block: 'start' }); if (vi > -1) abrir(vi); }
     }).catch(function () { S.dados[k] = false; var el = mount.querySelector('[data-cnt="' + k + '"]'); if (el) el.textContent = '–'; if (k === S.tab) render(); });
   });
   if (FONTES[h0]) setTimeout(function () { mount.scrollIntoView({ block: 'start' }); }, 300);
