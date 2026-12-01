@@ -155,13 +155,9 @@
       var its = s.it && s.it.length ? s.it : (s.u ? [{ n: s.t, d: s.d, u: s.u }] : []);
       return '<div class="iddm-ex-c"><h3>' + esc(s.t) + '</h3><ul>' + its.map(item).join('') + '</ul></div>';
     }).join('');
-    var html = '<section class="iddm-ex-s"><div class="iddm-ex-w"><div class="iddm-ex-g">' +
-      '<div class="iddm-ex-id"><a class="iddm-ex-lg" href="' + esc(BASE) + '" aria-label="Página inicial"><img src="https://iddportugaldefence.github.io/assets/logo-idd-white.png" alt="idD Portugal Defence" loading="lazy"></a>' +
-      '<div class="iddm-ex-ct">' +
-      '<a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('idD Portugal Defence, Estrada da Luz 153, 1600-153 Lisboa') + '" target="_blank" rel="noopener">' + ic('pt') + '<span>Estrada da Luz, n.º 153<br>1600-153 Lisboa</span></a>' +
-      '<a href="tel:+351215885020"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4z"/></svg><span>+351 215 885 020<em>Chamada para a rede fixa nacional</em></span></a>' +
-      '<a href="mailto:geral@iddportugal.pt"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg><span>geral@iddportugal.pt</span></a>' +
-      '</div></div>' + cols + '</div></div></section>';
+    var html = '<section class="iddm-ex-s"><div class="iddm-ex-w"><div class="iddm-ex-hd"><div><span class="iddm-ex-eb">idD Portugal Defence</span><h2>Explore <b>o site</b></h2></div>' +
+      '<a class="iddm-ex-lg" href="' + esc(BASE) + '" aria-label="Página inicial"><img src="https://iddportugaldefence.github.io/assets/logo-idd-white.png" alt="idD Portugal Defence" loading="lazy"></a></div>' +
+      '<div class="iddm-ex-g" style="grid-template-columns:repeat(' + Math.min(M.length, 4) + ',minmax(0,1fr))">' + cols + '</div></div></section>';
     [].forEach.call(alvos, function (el) { el.innerHTML = html; var c = el; while (c && c !== document.body) { if (/fusion-(fullwidth|layout-column|column-wrapper|builder-row)/.test(c.className)) { c.style.paddingTop = '0'; c.style.paddingBottom = '0'; c.style.marginTop = '0'; c.style.marginBottom = '0'; } c = c.parentElement; } var mn = document.getElementById('main'); if (mn) mn.style.paddingBottom = '0'; });
   })();
   document.documentElement.classList.add('iddm-on');
