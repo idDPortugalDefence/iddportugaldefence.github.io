@@ -1,11 +1,11 @@
 {
- "verificado": "2026-12-01T12:25:23.276Z",
+ "verificado": "2026-12-01T15:24:42.306Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 16,
-   "atualizado": "2026-12-01T12:24:38.083Z",
+   "atualizado": "2026-12-01T15:23:58.453Z",
    "captura": {
     "naOrigem": 124,
     "lidas": 124,
@@ -15,8 +15,8 @@
    "ok": true
   },
   "NSPA": {
-   "oportunidades": 286,
-   "atualizado": "2026-12-01T12:24:38.083Z",
+   "oportunidades": 287,
+   "atualizado": "2026-12-01T15:23:58.453Z",
    "captura": {
     "naOrigem": 2000,
     "lidas": 2000,
@@ -27,8 +27,8 @@
    "ok": true
   },
   "NATO": {
-   "oportunidades": 352,
-   "atualizado": "2026-12-01T12:24:38.083Z",
+   "oportunidades": 354,
+   "atualizado": "2026-12-01T15:23:58.453Z",
    "captura": {
     "naOrigem": 468,
     "lidas": 467,
@@ -38,7 +38,7 @@
   },
   "UE": {
    "oportunidades": 58,
-   "atualizado": "2026-12-01T12:24:38.083Z",
+   "atualizado": "2026-12-01T15:23:58.453Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -48,7 +48,7 @@
   },
   "UE concursos": {
    "oportunidades": 17,
-   "atualizado": "2026-12-01T12:24:38.083Z",
+   "atualizado": "2026-12-01T15:23:58.453Z",
    "captura": {
     "naOrigem": 1429,
     "semEntidade": 0,
@@ -57,8 +57,8 @@
    "ok": true
   },
   "NCIA": {
-   "oportunidades": 41,
-   "atualizado": "2026-12-01T12:12:06.581Z",
+   "oportunidades": 42,
+   "atualizado": "2026-12-01T13:12:05.917Z",
    "captura": null,
    "ok": true
   }
@@ -102,6 +102,7 @@
    19,
    19,
    19,
+   16,
    16,
    16,
    16,
@@ -154,7 +155,8 @@
    291,
    291,
    292,
-   286
+   286,
+   287
   ],
   "NATO": [
    372,
@@ -200,7 +202,8 @@
    358,
    358,
    361,
-   352
+   352,
+   354
   ],
   "UE": [
    46,
@@ -243,6 +246,7 @@
    56,
    56,
    56,
+   58,
    58,
    58,
    58,
@@ -292,6 +296,7 @@
    17,
    17,
    17,
+   17,
    17
   ],
   "NCIA": [
@@ -338,7 +343,8 @@
    42,
    42,
    42,
-   41
+   41,
+   42
   ]
  },
  "seguidos": {},
