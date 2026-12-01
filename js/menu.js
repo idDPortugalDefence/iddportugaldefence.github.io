@@ -131,7 +131,7 @@
     '<button type="button" class="iddm-bg" data-burger aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>' +
     '</div></div></div>' +
     '<div class="iddm-mg">' + M.filter(function (s) { return s.it.length; }).map(painel).join('') + '</div>' +
-    '<div class="iddm-sr" data-sr hidden><form class="iddm-w" action="' + SITE + '/" method="get"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input type="search" name="s" placeholder="Pesquisar no site da idD" aria-label="Pesquisar"><button type="submit">Pesquisar</button><button type="button" class="iddm-x" data-search aria-label="Fechar pesquisa">×</button></form></div>' +
+    '<div class="iddm-sr" data-sr hidden><form class="iddm-w" role="search" autocomplete="off"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input type="search" name="q" placeholder="Pesquisar no site da idD" aria-label="Pesquisar" aria-controls="iddm-rs"><button type="button" class="iddm-x" data-search aria-label="Fechar pesquisa">×</button></form><div class="iddm-rs" id="iddm-rs" data-rs aria-live="polite"></div></div>' +
     '</header><div class="iddm-ov" data-ov></div>' +
     '<div class="iddm-mb" data-mb aria-hidden="true"><div class="iddm-mb-in">' +
     M.map(function (s) { if (!s.it.length) return '<div class="iddm-mbs">' + a(s.u, 'iddm-mbt', esc(s.t)) + '</div>'; return '<div class="iddm-mbs"><button type="button" class="iddm-mbt" aria-expanded="false">' + esc(s.t) + '<i></i></button><div class="iddm-mbl"><div>' + s.it.map(item).join('') + '</div></div></div>'; }).join('') +
@@ -187,7 +187,97 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (aberto) { var b = box.querySelector('.iddm-tp[data-k="' + aberto + '"]'); fecha(); if (b) b.focus(); } if (!sr.hidden) pesquisa(false); if (mb.classList.contains('iddm-vis')) menuM(false); } });
   box.addEventListener('focusin', function (e) { if (aberto && !hd.contains(e.target)) fecha(); });
 
-  function pesquisa(on) { sr.hidden = !on; hd.classList.toggle('iddm-sopen', on); if (on) { fecha(); setTimeout(function () { sr.querySelector('input').focus(); }, 30); } }
+  function pesquisa(on) { sr.hidden = !on; hd.classList.toggle('iddm-sopen', on); document.documentElement.classList.toggle('iddm-slock', on); if (on) { fecha(); menuM(false); hd.classList.remove('iddm-hide'); carregaDados(); setTimeout(function () { sr.querySelector('input').focus(); }, 30); } }
+
+  /* ---------- Pesquisa: páginas novas, entidades, oportunidades, notícias e agenda ---------- */
+  var PAL = {
+    'entidades/?grupo=1': 'participadas empresas do grupo arsenal do alfeite extra desmilitarizacao holding',
+    '/a-idd/orgaos-sociais/': 'administracao conselho de administracao presidente fiscal conselho fiscal revisor oficial de contas',
+    '/a-idd/informacao-de-gestao/': 'transparencia relatorio e contas contas plano de atividades orcamento documentos governo societario informacao de gestao',
+    '/recrutamento/': 'emprego vagas carreiras trabalhar candidatura estagio',
+    'entidades/': 'empresas diretorio mapa catalogo industria fornecedores distrito setor dominio academia associacoes centros de investigacao',
+    'entrar-no-setor/': 'licenciamento licenca credenciacao seguranca ncage primeiros passos certificacao aqap dgapdn gns marcas de qualificacao',
+    'legislacao/': 'lei decreto-lei diretiva portaria regulamento contratacao publica exportacao controlo transferencias diplomas',
+    'numeros/': 'estatisticas dados volume de negocios emprego exportacoes estudos factsheet economia de defesa',
+    'oportunidades/#nato': 'nspa ncia concursos procurement nopo act aco declaracao de elegibilidade',
+    'oportunidades/#ue': 'fed fundo europeu de defesa edip eda financiamento candidaturas concursos agencias',
+    'oportunidades/#nacionais': 'diario da republica forcas armadas exercito marinha forca aerea emgfa concursos publicos',
+    'oportunidades/#guias': 'nfdi diana guia procurement como concorrer agencias programas',
+    'noticias/': 'novidades imprensa atividade',
+    'agenda/': 'eventos feiras conferencias missoes pavilhao',
+    'entidades/registo/': 'registar entidade inscrever aparecer atualizar dados formulario'
+  };
+  function paginas() {
+    var L = [{ n: 'Página inicial', d: 'idD Portugal Defence', u: '' }, { n: 'Registar entidade', d: 'Registo e atualização de dados da entidade', u: 'entidades/registo/' }];
+    M.forEach(function (s) { s.it.forEach(function (x) { if (x.u) L.push({ n: x.n, d: s.t + ' · ' + (x.d || ''), u: x.u }); }); });
+    return L.map(function (x) { return { t: x.n, s: x.d, h: x.u ? url(x.u) : BASE, k: norm(x.n + ' ' + x.d + ' ' + (PAL[x.u] || '')) }; });
+  }
+  var DADOS = null, WPC = {};
+  function carregaDados() {
+    if (DADOS) return; DADOS = { ent: [], op: [] };
+    var j = function (f) { return fetch(GH + 'dados/' + f, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+    var dt = function (d) { return d ? new Date(d).toLocaleDateString('pt-PT', { day: 'numeric', month: 'short', year: 'numeric' }) : ''; };
+    var ab = function (o) { return o.prazo ? new Date(o.prazo) >= Date.now() : !!o.semPrazo; };
+    DADOS.ag = [];
+    fetch(SITE + '/?mec-ical-feed=1', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+      var MA = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'], hj = new Date(); hj = new Date(hj.getFullYear(), hj.getMonth(), hj.getDate());
+      var un = function (v) { return String(v || '').replace(/\\n/gi, ' ').replace(/\\([,;\\])/g, '$1').replace(/\s+/g, ' ').trim(); };
+      var dd = function (v) { var m = String(v || '').match(/(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2}))?/); return m ? { d: new Date(+m[1], +m[2] - 1, +m[3]), h: m[4] ? m[4] + m[5] : '' } : null; };
+      t = t.replace(/\r\n/g, '\n').replace(/\n[ \t]/g, '');
+      t.split('BEGIN:VEVENT').slice(1).forEach(function (b) {
+        var o = {}; b.split('END:VEVENT')[0].split('\n').forEach(function (l) { var i = l.indexOf(':'); if (i < 1) return; var k = l.slice(0, i).split(';')[0]; if (!(k in o)) o[k] = l.slice(i + 1); });
+        var a = dd(o.DTSTART), e = dd(o.DTEND); if (!a || !o.SUMMARY || a.d < new Date(2025, 0, 1)) return;
+        var f = e ? e.d : a.d; if (e && e.h === '0000' && e.d > a.d) f = new Date(f.getFullYear(), f.getMonth(), f.getDate() - 1); if (f < a.d) f = a.d;
+        var q = +a.d === +f ? a.d.getDate() + ' ' + MA[a.d.getMonth()] : (a.d.getMonth() === f.getMonth() ? a.d.getDate() + '–' + f.getDate() + ' ' + MA[a.d.getMonth()] : a.d.getDate() + ' ' + MA[a.d.getMonth()] + ' – ' + f.getDate() + ' ' + MA[f.getMonth()]);
+        var fut = f >= hj, tt = un(o.SUMMARY);
+        DADOS.ag.push({ t: tt, s: q + ' ' + f.getFullYear() + (a.d <= hj && fut ? ' · a decorrer' : fut ? '' : ' · já decorreu'), h: (o.URL || '').trim() || url('agenda/'), k: norm(tt), p: fut ? '0' + (+a.d + 1e13) : '1' + (9e13 - a.d) });
+      });
+      corre();
+    }).catch(function () {});
+    j('entidades.json').then(function (d) { DADOS.ent = (d.lista || []).map(function (e) { return { t: e.curto || e.nome, s: (e.setores || []).join(' · '), h: url('entidades/?ver=' + encodeURIComponent(e.id)), k: norm([e.nome, e.curto, (e.setores || []).join(' ')].join(' ')), k2: norm(e.descricao) }; }); corre(); });
+    [['oportunidades.json', 'nacionais', 'Nacionais', function (o) { return o.emitente; }, function (o) { return [o.titulo, o.emitente, o.emitenteNome, o.servico, o.cpv, o.ref, o.id]; }],
+     ['nato.json', 'nato', 'NATO', function (o) { return o.entidade; }, function (o) { return [o.titulo, o.ref, o.tipo, o.entidade, o.entidadeNome]; }],
+     ['ue.json', 'ue', 'UE', function (o) { return o.programa === 'Concurso' ? o.entidade : o.programa; }, function (o) { return [o.titulo, o.concurso, o.id, o.call, o.programa, o.tipoAcao, o.entidade, o.entidadeNome, o.ref]; }]
+    ].forEach(function (F) {
+      j(F[0]).then(function (d) { (d.lista || []).filter(ab).forEach(function (o) { DADOS.op.push({ t: o.titulo && o.titulo === o.titulo.toUpperCase() ? o.titulo.charAt(0) + o.titulo.slice(1).toLowerCase() : o.titulo, s: F[2] + ' · ' + (F[3](o) || '') + (o.prazo ? ' · prazo ' + dt(o.prazo) : ''), h: url('oportunidades/?ver=' + F[1] + '|' + encodeURIComponent(o.id)), k: norm(F[4](o).join(' ')), p: o.prazo || '9' }); }); corre(); });
+    });
+  }
+  function procura(L, q, max, soData) {
+    var w = q.split(' ');
+    var R = L.map(function (x) { var t = norm(x.t), sc = 0; for (var i = 0; i < w.length; i++) { var hit = x.k.indexOf(w[i]) > -1; if (!hit && !(x.k2 && x.k2.indexOf(w[i]) > -1)) return null; sc += t.indexOf(w[i]) === 0 ? 4 : t.indexOf(w[i]) > -1 ? 3 : hit ? 2 : 1; } return { x: x, sc: sc }; }).filter(Boolean);
+    R.sort(function (a, b) { return (soData ? 0 : b.sc - a.sc) || String(a.x.p || '').localeCompare(String(b.x.p || '')); });
+    return { n: R.length, L: R.slice(0, max).map(function (r) { return r.x; }) };
+  }
+  function wp(tipo, q) {
+    var c = tipo + '|' + q; if (WPC[c]) return WPC[c];
+    WPC[c] = fetch(SITE + '/wp-json/wp/v2/' + tipo + '?search=' + encodeURIComponent(q) + '&per_page=4&_fields=title,link,date').then(function (r) { return r.ok ? r.json() : []; }).then(function (L) {
+      return (L || []).map(function (p) { var d = document.createElement('textarea'); d.innerHTML = (p.title && p.title.rendered) || ''; return { t: d.value, s: tipo === 'posts' ? new Date(p.date).toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' }) : '', h: p.link }; });
+    }).catch(function () { return []; });
+    return WPC[c];
+  }
+  var rs = box.querySelector('[data-rs]'), inp = sr.querySelector('input'), QA = '', tw;
+  function grupo(tit, R, mais) {
+    if (!R || !R.L.length) return '';
+    return '<div class="iddm-rg"><h4>' + tit + (R.n ? ' <small>' + R.n + '</small>' : '') + '</h4>' + R.L.map(function (x) { var e = ext(x.h); return '<a class="iddm-ri" href="' + esc(x.h) + '"' + (e ? ' target="_blank" rel="noopener"' : '') + '><b>' + esc(x.t) + '</b>' + (x.s ? '<small>' + esc(x.s) + '</small>' : '') + '</a>'; }).join('') +
+      (mais && R.n > R.L.length ? '<a class="iddm-rm" href="' + esc(url(mais[0])) + '">' + mais[1] + ' →</a>' : '') + '</div>';
+  }
+  function corre() {
+    var q = norm(inp.value).replace(/[^a-z0-9 \-]/g, ' ').replace(/\s+/g, ' ').trim(); QA = q;
+    if (q.length < 2) { rs.innerHTML = ''; rs.classList.remove('iddm-rs-on'); return; }
+    var P = procura(paginas(), q, 5), E = procura(DADOS ? DADOS.ent : [], q, 5), O = procura(DADOS ? DADOS.op : [], q, 5);
+    var pinta = function (N, A) {
+      if (QA !== q) return;
+      var h = grupo('Páginas', P) + grupo('Entidades', E, ['entidades/', 'Ver todas as entidades']) + grupo('Oportunidades', O, ['oportunidades/', 'Ver todas as oportunidades']) + grupo('Notícias', N, ['noticias/', 'Ver todas as notícias']) + grupo('Agenda', A, ['agenda/', 'Ver a agenda']);
+      rs.innerHTML = '<div class="iddm-w">' + (h ? '<div class="iddm-rgs">' + h + '</div>' : '<div class="iddm-r0"><b>Sem resultados para «' + esc(inp.value.trim()) + '».</b><span>Experimente outra palavra ou veja <a href="' + esc(url('entidades/')) + '">Entidades</a>, <a href="' + esc(url('oportunidades/')) + '">Oportunidades</a> ou <a href="' + esc(url('entrar-no-setor/')) + '">Entrar no setor</a>. Também pode escrever para <a href="mailto:geral@iddportugal.pt">geral@iddportugal.pt</a>.</span></div>') + '</div>';
+      rs.classList.add('iddm-rs-on');
+    };
+    var A = procura(DADOS ? DADOS.ag : [], q, 4, true);
+    pinta(null, A);
+    wp('posts', q).then(function (r) { pinta({ n: 0, L: r }, A); });
+  }
+  inp.addEventListener('input', function () { clearTimeout(tw); tw = setTimeout(corre, 200); });
+  sr.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); var a1 = rs.querySelector('.iddm-ri'); if (a1) a1.click(); else corre(); });
+  (function () { var q0 = new URLSearchParams(location.search).get('s'); if (q0) { inp.value = q0; pesquisa(true); setTimeout(corre, 400); } })();
   box.querySelectorAll('[data-search]').forEach(function (b) { b.addEventListener('click', function () { pesquisa(sr.hidden); }); });
 
   var bg = box.querySelector('[data-burger]');
