@@ -271,3 +271,14 @@ html.pdx-lock,html.pdx-lock body{overflow:hidden}
 
 #pdx-app .pdx-aviso{margin:32px 0 0!important}
 .pdx-more:empty,.pdx-more button[hidden]{display:none!important}
+
+@media print{
+  #pdx-print .pdc-cv,#pdx-print .pdc-cb{background:#1a3a25}
+  #pdx-print .pdc-cv:before,#pdx-print .pdc-cb:before{display:none}
+  #pdx-print .cat-bg{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+  #pdx-print .pdc-cv-in,#pdx-print .pdc-cb-in{z-index:1}
+  #pdx-print.wk{padding:0 9mm}
+  #pdx-print.wk .pdc-cv,#pdx-print.wk .pdc-cb{width:auto;height:auto;margin:0 -9mm;aspect-ratio:210/284}
+  #pdx-print.wk .pdc-cv-in,#pdx-print.wk .pdc-cb-in{padding:14mm 14mm 12mm}
+  #pdx-print.wk .pdc-cv-mid{margin-top:30mm}
+}
