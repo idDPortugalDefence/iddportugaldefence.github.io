@@ -304,13 +304,13 @@
     var chips = [];
     ORDEM.forEach(function (k) { if (!n[k]) return; var ents = {}; selLista(k).forEach(function (o) { var e = FONTES[k].ent(o); ents[e] = (ents[e] || 0) + 1; }); Object.keys(ents).forEach(function (e) { chips.push('<span>' + esc(e) + ' · ' + ents[e] + '</span>'); }); });
     var html =
-      '<section class="pdc-cv"><div class="pdc-cv-in"><img class="pdc-logo" src="' + ASSETS + 'logo-idd-white.png" alt="idD Portugal Defence">' +
+      '<section class="pdc-cv"><img class="cat-bg" src="' + ASSETS + 'cat-fundo.jpg" alt=""><div class="pdc-cv-in"><img class="pdc-logo" src="' + ASSETS + 'logo-idd-white.png" alt="idD Portugal Defence">' +
       '<div class="pdc-cv-mid"><span class="pdc-eb">Catálogo de oportunidades · ' + new Date().getFullYear() + '</span><h1>Oportunidades na <b>Defesa</b></h1>' +
       '<div class="pdc-sel"><b>' + n.total + (n.total === 1 ? ' oportunidade selecionada' : ' oportunidades selecionadas') + '</b><div class="pdc-chips">' + chips.join('') + '</div></div></div>' +
       '<div class="pdc-cv-ft"><div class="pdc-stats">' + stats + '</div><p class="pdc-cv-av">Informação extraída a ' + hojeExt() + '. Os prazos e as condições podem mudar: consulte sempre a fonte oficial, indicada em cada oportunidade.</p><div class="pdc-cv-bt"><span>' + hojeExt() + '</span><span>www.iddportugal.pt</span></div></div></div></section>' +
       '<section class="pdc-idx"><span class="pdc-eb2">Índice</span><h2>Oportunidades <b>selecionadas</b></h2><p class="pdc-aviso">Informação extraída a ' + hojeExt() + ', às ' + tfmt(new Date()) + '. Os prazos e as condições podem mudar: consulte sempre a fonte oficial, indicada em cada oportunidade.</p>' + idx + '</section>' +
       calHtml + fichas +
-      '<section class="pdc-cb"><div class="pdc-cb-in"><img class="pdc-logo" src="' + ASSETS + 'logo-idd-white.png" alt="idD Portugal Defence"><span class="pdc-eb">idD Portugal Defence</span><h2>Ao serviço da <b>indústria de Defesa Nacional</b></h2>' +
+      '<section class="pdc-cb"><img class="cat-bg" src="' + ASSETS + 'cat-fundo.jpg" alt=""><div class="pdc-cb-in"><img class="pdc-logo" src="' + ASSETS + 'logo-idd-white.png" alt="idD Portugal Defence"><span class="pdc-eb">idD Portugal Defence</span><h2>Ao serviço da <b>indústria de Defesa Nacional</b></h2>' +
       '<p>A idD acompanha as oportunidades das Forças Armadas, da NATO e da UE e apoia as empresas portuguesas no acesso a estes mercados.</p>' +
       '<div class="pdc-cb-l"><a href="https://www.iddportugal.pt/">www.iddportugal.pt</a><a href="mailto:geral@iddportugal.pt">geral@iddportugal.pt</a></div><small>Catálogo gerado a ' + hojeExt() + '.</small></div></section>';
     var box = document.getElementById('pdx-print'); if (!box) { box = document.createElement('div'); box.id = 'pdx-print'; document.body.appendChild(box); }
@@ -319,7 +319,9 @@
     Promise.all([carregaRodape()].concat(imgs.map(function (im) { return im.complete ? 1 : new Promise(function (r) { im.onload = im.onerror = r; }); }))).then(function (res) {
       var logo = res[0], st = document.getElementById('pdx-print-st');
       if (!st) { st = document.createElement('style'); st.id = 'pdx-print-st'; document.head.appendChild(st); }
-      st.textContent = '@page{size:A4;margin:16mm 15mm 18mm;' + (logo ? '@bottom-left{content:url("' + logo + '");vertical-align:middle}' : '') + '@bottom-center{content:"Extraído a ' + hojeExt() + ' · confirme sempre na fonte oficial";font:500 6.5pt Montserrat,Arial,sans-serif;color:#8a978d;vertical-align:middle}@bottom-right{content:counter(page);font:600 8pt Montserrat,Arial,sans-serif;color:#5d6b61;vertical-align:middle}}@page pdxcv{margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}';
+      var WK = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) || (/Safari/.test(navigator.userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(navigator.userAgent));
+      box.classList.toggle('wk', WK);
+      st.textContent = WK ? '@page{size:A4;margin:0}' : '@page{size:A4;margin:16mm 15mm 18mm;' + (logo ? '@bottom-left{content:url("' + logo + '");vertical-align:middle}' : '') + '@bottom-center{content:"Extraído a ' + hojeExt() + ' · confirme sempre na fonte oficial";font:500 6.5pt Montserrat,Arial,sans-serif;color:#8a978d;vertical-align:middle}@bottom-right{content:counter(page);font:600 8pt Montserrat,Arial,sans-serif;color:#5d6b61;vertical-align:middle}}@page pdxcv{margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}';
       if (logo) { var pre = new Image(); pre.className = 'pdc-pre'; pre.src = logo; box.insertBefore(pre, box.firstChild); }
       document.body.classList.add('pdx-printing');
       var doc = document.title; document.title = 'Oportunidades na Defesa · idD · ' + new Date().toISOString().slice(0, 10);
