@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-01T01:55:58.696Z",
+ "gerado": "2026-12-01T04:11:14.627Z",
  "tipoUsado": "0",
- "total": 1423,
+ "total": 1428,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,6 +28,11 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "European Commission, Publications Office": 3,
+  "European Commission, DG COMM - Communication": 30,
+  "European Union Agency for the Space Programme": 18,
+  "European Maritime Safety Agency": 3,
+  "Europäische Kommission, DG COMM - Communication": 8,
   "European Commission, INTPA - International Partnerships": 14,
   "Commission européenne, OIB - Office for Infrastructure and Logistics in Brussels": 13,
   "Cour de justice de l’Union européenne": 12,
@@ -42,8 +47,6 @@
   "European Commission, DG AGRI - Agriculture and Rural Development": 2,
   "Commissione europea, OIB - Office for Infrastructure and Logistics in Brussels": 8,
   "European Parliament, SG - Directorate-General for Infrastructure and Logistics": 6,
-  "European Union Agency for the Space Programme": 17,
-  "European Commission, DG COMM - Communication": 29,
   "European Commission, DG DEFIS - Defence Industry and Space": 3,
   "European Centre for Disease Prevention and Control": 10,
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 6,
@@ -62,7 +65,6 @@
   "European Union Agency for Law Enforcement Cooperation": 2,
   "European Union Agency for the Cooperation of Energy Regulators": 9,
   "European Foundation for the Improvement of Living and Working Conditions": 3,
-  "European Maritime Safety Agency": 2,
   "European Commission, DG JUST - Justice and Consumers": 3,
   "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 3,
   "European Commission, DG ENV - Environment": 7,
@@ -72,10 +74,10 @@
   "European Parliament, SG - Directorate-General for Communication": 3,
   "Comisión Europea, DG COMM - Communication": 1,
   "The General Secretariat of the Council of the European Union": 3,
-  "European Parliament, SG - Directorate-General for Personnel": 1,
-  "European Union, represented by the European Commission on behalf of and for the account of Jordan": 1,
   "European Labour Authority (ELA)": 5,
   "Ministry of Finance": 1,
+  "European Parliament, SG - Directorate-General for Personnel": 1,
+  "European Union, represented by the European Commission on behalf of and for the account of Jordan": 1,
   "Commission européenne, MENA.A.1 - Morocco, Algeria, Tunisia and Libya": 4,
   "European Commission, DG REGIO - Regional and Urban Policy": 8,
   "European Commission, PMO - Office for the Administration and Payment of Individual Entitlements": 3,
@@ -85,7 +87,6 @@
   "European Chemicals Agency": 6,
   "European High-Performance Computing Joint Undertaking": 3,
   "General Directorate of European Union and Foreign Relations, Ministry of Environment Urbanization an": 2,
-  "European Commission, Publications Office": 2,
   "Ministry of public works": 1,
   "European Institute of Innovation and Technology": 8,
   "Commission européenne, DG HR - Human Resources and Security": 2,
@@ -117,7 +118,6 @@
   "Government of Montenegro": 1,
   "European Parliament, SG - Directorate-General for Logistics and Interpretation for Conferences": 1,
   "European Commission, DG SCIC - Interpretation": 1,
-  "Europäische Kommission, DG COMM - Communication": 7,
   "Government of Montenegro, The Ministry of Finance, The Directorate for Finance, Contracting and Impl": 1,
   "Committee of the Regions of the European Union": 1,
   "Court of Justice of the European Union": 1,
@@ -279,408 +279,37 @@
   "JRC": 1
  },
  "escolhidas": {
-  "EUSPA | European Union Agency for the Space Programme": 4,
+  "EUSPA | European Union Agency for the Space Programme": 5,
+  "EMSA | European Maritime Safety Agency": 2,
   "DEFIS | European Commission, DG DEFIS - Defence Industry and Space": 2,
   "ECCC | European Cybersecurity Industrial, Technology and Research Competence Centre": 1,
   "EDA | European Defence Agency": 3,
   "ENISA | European Union Agency for Cybersecurity (ENISA)": 1,
   "EEAS | European External Action Service (EEAS)": 1,
   "FPI | European Commission, FPI - Service for Foreign Policy Instruments": 1,
-  "EMSA | European Maritime Safety Agency": 1,
   "FRONTEX | European Border and Coast Guard Agency (FRONTEX)": 1
  },
  "exemplos": [
   {
    "apiVersion": "2.159",
-   "reference": "cd124d35-a665-4bf6-9032-8f8d34dde5c2-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cd124d35-a665-4bf6-9032-8f8d34dde5c2-CN",
+   "reference": "6fc59672-4d10-4cd4-8365-d73ca99b8132-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6fc59672-4d10-4cd4-8365-d73ca99b8132-CN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Technical Assistance for Water Wise Communities in PNG",
+   "summary": "Provision of language-editing services related to general publications",
    "weight": 0,
    "groupById": "1",
-   "content": "Technical Assistance for Water Wise Communities in PNG",
+   "content": "Provision of language-editing services related to general publications",
    "accessRestriction": false,
-   "checksum": "BEAAA290595028C70C0DED9B26803E1DB5FBC9DFAED93A77242A26F0489DABBB",
+   "checksum": "E726F0D9E2770B552D7B6574141442C380999A53582367D104E68964FD9E843F",
    "metadata": {
     "es_SortDate": [
-     "2026-11-30T00:00:00.000+0000"
+     "2026-12-01T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352462"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [
-     "2027-01-15T22:00:59Z"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e536e5fbae\",\"sortKey\":\"00002\",\"documentType\":\"Invitation to submit a request to participate\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2. Additional Information to the Contract Notice_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53560c697\",\"attachmentID\":\"090166e536e5fbae\",\"versionNR\":\"1\",\"publicationDate\":\"2026-11-30T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2. Additional Information to the Contract Notice\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e5372d279d\",\"sortKey\":\"00003\",\"documentType\":\"Invitation to submit a request to participate\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"1. Contract notice_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53560c697\",\"attachmentID\":\"090166e5372d279d\",\"versionNR\":\"1\",\"publicationDate\":\"2026-11-30T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"1. Contract notice\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e536e5e5ff\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to submit a request to participate\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"3. Request to participate_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53560c697\",\"attachmentID\":\"090166e536e5e5ff\",\"versionNR\":\"1\",\"publicationDate\":\"2026-11-30T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"3. Request to participate\"}]}"
-    ],
-    "callIdentifier": [
-     "EC-INTPA/SUV/2026/EA-RP/0157"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "cd124d35-a665-4bf6-9032-8f8d34dde5c2-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [
-     "31085511",
-     "20000983"
-    ],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-01-15T22:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cd124d35-a665-4bf6-9032-8f8d34dde5c2-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-11-30T05:01:46.130+0100"
-    ],
-    "programmeDivisionProspect": [
-     "44995882"
-    ],
-    "mainCpv": [
-     "90713100"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"90713100\"}"
-    ],
-    "startDate": [
-     "2026-11-30T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396224"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "The procurement concerns a Technical Assistance service contract to support Water PNG Limited in the implementation and monitoring of the Water Wise Communities Papua New Guinea programme. The TA will support the establishment and operation of the programme management arrangements within Water PNG and provide the technical, financial, managerial and specialist expertise required for the implementation of the EU/EIB-supported investments. This includes support for the four district water supply systems, the Non-Revenue Water component in Port Moresby, financial and contract management, monitoring and evaluation, capacity building, and community awareness and engagement activities.\nThe procurement is required because Water PNG will need additional specialised capacity to manage and monitor a complex five-year investment programme and to ensure that the infrastructure is implemented effectively and sustainably. The TA will complement and strengthen Water PNG’s existing capacities, support compliance with EU/EIB requirements, improve technical and financial management, and help transfer knowledge and responsibilities to Water PNG staff over the course of the programme. The overall purpose is to ensure effective implementation of the investments and their long-term operational and financial sustainability."
-    ],
-    "title": [
-     "Technical Assistance for Water Wise Communities in PNG"
-    ],
-    "esST_checksum": [
-     "BEAAA290595028C70C0DED9B26803E1DB5FBC9DFAED93A77242A26F0489DABBB"
-    ],
-    "cftId": [
-     "cd124d35-a665-4bf6-9032-8f8d34dde5c2-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "cd124d35-a665-4bf6-9032-8f8d34dde5c2-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Pacific/Fiji"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "3000000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"828317-2026\",\"232/2026\",\"2026-11-30T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "3000000"
-    ],
-    "caName": [
-     "Technical Assistance for Water Wise Communities in PNG"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-11-30T05:01:46.138+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-11-30T05:01:46.138+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cd124d35-a665-4bf6-9032-8f8d34dde5c2-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{},\"languages\":[{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=cd124d35-a665-4bf6-9032-8f8d34dde5c2\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"80\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"20\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[{\"ccmCode\":\"AP\",\"ccmTaxonomyTree\":\"45091444.45091456.44995882\",\"ccmType\":\"Program\",\"description\":\"Asia and the Pacific\",\"ccmInternalId\":\"44995882\",\"ccmContext\":\"RELEX\"}],\"procurementProject\":{\"procurementProjectID\":\"EC-INTPA/SUV/2026/EA-RP/0157\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"90713100\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":3000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":60},\"procurementTypeCode\":\"services\",\"name\":\"Technical Assistance for Water Wise Communities in PNG\",\"description\":\"The procurement concerns a Technical Assistance service contract to support Water PNG Limited in the implementation and monitoring of the Water Wise Communities Papua New Guinea programme. The TA will support the establishment and operation of the programme management arrangements within Water PNG and provide the technical, financial, managerial and specialist expertise required for the implementation of the EU/EIB-supported investments. This includes support for the four district water supply systems, the Non-Revenue Water component in Port Moresby, financial and contract management, monitoring and evaluation, capacity building, and community awareness and engagement activities.\\nThe procurement is required because Water PNG will need additional specialised capacity to manage and monitor a complex five-year investment programme and to ensure that the infrastructure is implemented effectively and sustainably. The TA will complement and strengthen Water PNG\\u2019s existing capacities, support compliance with EU/EIB requirements, improve technical and financial management, and help transfer knowledge and responsibilities to Water PNG staff over the course of the programme. The overall purpose is to ensure effective implementation of the investments and their long-term operational and financial sustainability.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{\"endDate\":\"2027-01-15+12:00\",\"endTime\":\"22:00:59+12:00\"}},\"benefittingZones\":[{\"ccmCode\":\"PG\",\"ccmTaxonomyTree\":\"31085511.20000983\",\"ccmType\":\"Country\",\"description\":\"Papua New Guinea\",\"ccmInternalId\":\"20000983\",\"ccmContext\":\"GEN\"}],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [
-     "20000983"
-    ],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, INTPA - International Partnerships\",\"link\":\"https://international-partnerships.ec.europa.eu/index_en\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-11-30T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Technical Assistance for Water Wise Communities in PNG. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cd124d35-a665-4bf6-9032-8f8d34dde5c2-CN"
-  },
-  {
-   "apiVersion": "2.159",
-   "reference": "a8ef9987-2d36-4ff9-aa41-f60041fc04e6-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a8ef9987-2d36-4ff9-aa41-f60041fc04e6-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Fourniture d'équipements électroménagers et services associés",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Fourniture d'équipements électroménagers et services associés",
-   "accessRestriction": false,
-   "checksum": "CF51A0B3E54B8DAEC1497F2B2AE5FF27D4142818758EA80655F2FB4FF20C4FA3",
-   "metadata": {
-    "es_SortDate": [
-     "2026-11-30T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352326"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095499"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e5370f7f0c\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexe 6 - CC Appendice 2_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536985fc8\",\"attachmentID\":\"090166e5370f7f0c\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"Annexe 6 - CC Appendice 2\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e5370fc726\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation à soumissionner_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536985fc8\",\"attachmentID\":\"090166e5370fc726\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"Invitation à soumissionner\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537105a47\",\"sortKey\":\"00003\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexe 2 - Clauses administratives  _V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536985fc8\",\"attachmentID\":\"090166e537105a47\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"Annexe 2 - Clauses administratives\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e5371000b0\",\"sortKey\":\"00006\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexe 5 - Bordereau de soumission financier_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536985fc8\",\"attachmentID\":\"090166e5371000b0\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"Annexe 5 - Bordereau de soumission financier\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537890969\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexe 1 - Check-list des documents à compléter et a fournir _V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536985fc8\",\"attachmentID\":\"090166e537890969\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"Annexe 1 - Check-list des documents à compléter et a fournir\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537890e39\",\"sortKey\":\"00007\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexe 6 - Projet de contrat cadre_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536985fc8\",\"attachmentID\":\"090166e537890e39\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"Annexe 6 - Projet de contrat cadre\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53698841b\",\"sortKey\":\"00005\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexe 4 - Bordereau de soumission Technique _V1.doc\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536985fc8\",\"attachmentID\":\"090166e53698841b\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"Annexe 4 - Bordereau de soumission technique\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53698755c\",\"sortKey\":\"00004\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexe 3 - Prescriptions techniques _V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536985fc8\",\"attachmentID\":\"090166e53698755c\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"Annexe 3 - Prescriptions techniques\"}]}"
-    ],
-    "callIdentifier": [
-     "EC-OIB/2026/OP/0093"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "a8ef9987-2d36-4ff9-aa41-f60041fc04e6-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-01-15T15:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-01-15T15:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a8ef9987-2d36-4ff9-aa41-f60041fc04e6-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-11-30T05:01:56.625+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "39710000",
-     "42513220",
-     "39713100",
-     "39713200",
-     "39711110",
-     "39711120",
-     "39711362",
-     "39711130",
-     "39711361"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"39710000\"}"
-    ],
-    "startDate": [
-     "2026-11-30T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-01-18T14:30:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Fourniture, sans installation, en renouvellement et en premier équipement, d'équipements électroménagers de type gros blanc y compris les accessoires et consommables associés dans les bâtiments de la Commission européenne et des autres institutions participantes installées à Bruxelles. \nL'objet du marché comprend aussi les services de transport, la reprise à titre gracieux des équipements électroménagers usagés, le service après-vente pendant la période de garantie."
-    ],
-    "title": [
-     "Fourniture d'équipements électroménagers et services associés"
-    ],
-    "esST_checksum": [
-     "CF51A0B3E54B8DAEC1497F2B2AE5FF27D4142818758EA80655F2FB4FF20C4FA3"
-    ],
-    "cftId": [
-     "a8ef9987-2d36-4ff9-aa41-f60041fc04e6-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "a8ef9987-2d36-4ff9-aa41-f60041fc04e6-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Brussels"
-    ],
-    "cftEstimatedTotalProcedureValue": [],
-    "cftContractNoticeLink": [
-     "[\"831202-2026\",\"232/2026\",\"2026-11-30T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095499"
-    ],
-    "caName": [
-     "Fourniture d'équipements électroménagers et services associés"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-11-30T05:01:56.634+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-11-30T05:01:56.634+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a8ef9987-2d36-4ff9-aa41-f60041fc04e6-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a\",\"languageID\":\"FRA\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=a8ef9987-2d36-4ff9-aa41-f60041fc04e6\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"FRA\",\"description\":\"Veuillez consulter les documents de marché.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0009\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-18+01:00\",\"occurrenceTime\":\"14:30:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-15+01:00\",\"endTime\":\"15:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-07+01:00\",\"endTime\":\"2027-01-07+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-OIB/2026/OP/0093\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"39710000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"supplies\",\"name\":\"Fourniture d'équipements électroménagers et services associés\",\"description\":\"Fourniture, sans installation, en renouvellement et en premier équipement, d'équipements électroménagers de type gros blanc y compris les accessoires et consommables associés dans les bâtiments de la Commission européenne et des autres institutions participantes installées à Bruxelles. \\nL'objet du marché comprend aussi les services de transport, la reprise à titre gracieux des équipements électroménagers usagés, le service après-vente pendant la période de garantie.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"FRA\",\"description\":\"Le contrat-cadre est conclu pour une durée initiale de 24 (vingt-quatre)     mois, renouvelable 2 (deux) fois. Veuillez consulter le projet de contrat-cadre dans les documents de marché.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"39711120\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"39711130\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"39711361\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"39713100\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"39713200\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"39711362\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"42513220\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"39711110\",\"itemClassificationCodeListName\":\"cpv\"}]},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"Commission européenne, OIB - Office for Infrastructure and Logistics in Brussels\",\"link\":\"http://ec.europa.eu/info/departments/infrastructure-and-logistics-brussels_en\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-11-30T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": []
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Fourniture d'équipements électroménagers et services associés. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a8ef9987-2d36-4ff9-aa41-f60041fc04e6-CN"
-  },
-  {
-   "apiVersion": "2.159",
-   "reference": "cfa18fa5-0764-439e-8909-dbc4814047f0-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cfa18fa5-0764-439e-8909-dbc4814047f0-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Fourniture de service d'assurance \"tous risques sauf\"  pour le matériel informatique de la Cour de justice de l'UE",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Fourniture de service d'assurance \"tous risques sauf\"  pour le matériel informatique de la Cour de justice de l'UE",
-   "accessRestriction": false,
-   "checksum": "F1068E45507F1A54A0224A7BF0CA9ECD7BDD39ADF5AF0836D1D925D325F73237",
-   "metadata": {
-    "es_SortDate": [
-     "2026-11-30T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352370"
+     "47352552"
     ],
     "cftMaxNumberOfLots": [
      "0"
@@ -698,10 +327,10 @@
      "0"
     ],
     "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53755357d\",\"sortKey\":\"00007\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 6_Offre financière_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e53755357d\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 6 Offre financière\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e5375526cf\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 1 Formulaire identification FR_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e5375526cf\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 1 Formulaire identification FR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537553589\",\"sortKey\":\"00010\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annex 2 Declaration on honnor EN_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537553589\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annex 2 Declaration on honnor EN\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537888776\",\"sortKey\":\"00019\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Tendering specifications_EN_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537888776\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Tendering specifications EN\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53788b6d1\",\"sortKey\":\"00021\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 8 Draft contrat EN_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e53788b6d1\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 8 Draft contrat EN\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537553581\",\"sortKey\":\"00008\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 7_specifications techniquesFR_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537553581\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 7 specifications techniquesFR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537553598\",\"sortKey\":\"00012\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annex 4_Subcontracting EN_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537553598\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annex 4 Subcontracting EN\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e5375526d1\",\"sortKey\":\"00002\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 2 Declaration sur honneur FR_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e5375526d1\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 2 Declaration sur honneur FR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537553577\",\"sortKey\":\"00004\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 4_soustraitantsFR_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537553577\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 4 soustraitantsFR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53755359c\",\"sortKey\":\"00014\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annex 5_2_Commitment letter EN_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e53755359c\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annex 5 2 Commitment letter EN\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53755359e\",\"sortKey\":\"00015\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annex 6_Offre financière EN_FR_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e53755359e\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annex 6 Offre financière EN FR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e5375535ad\",\"sortKey\":\"00016\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annex 7_Technical specifications EN_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e5375535ad\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annex 7 Technical specifications EN\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537553575\",\"sortKey\":\"00003\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 3 procuration FR_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537553575\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 3 procuration FR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53755357b\",\"sortKey\":\"00006\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 5_2_lettre dengagementFR_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e53755357b\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 5 2 lettre dengagementFR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537888740\",\"sortKey\":\"00018\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Cahier des charges_FR_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537888740\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Cahier des charges FR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537553596\",\"sortKey\":\"00011\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annex 3 agreement POA EN_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537553596\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annex 3 agreement POA EN\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53755359a\",\"sortKey\":\"00013\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annex 5_1_commitment letter EN_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e53755359a\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annex 5 1 commitment letter EN\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537553583\",\"sortKey\":\"00009\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 8 Projet de contrat FR_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537553583\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 8 Projet de contrat FR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e537553579\",\"sortKey\":\"00005\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Annexe 5_1_lettre dengagementFR_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e537553579\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Annexe 5 1 lettre dengagementFR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e5378889b4\",\"sortKey\":\"00020\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Invitation_FR_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e5378889b4\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Invitation FR\"},{\"considerChangedUntilDate\":\"2026-12-14T00:00:00\",\"documentPublicationID\":\"090166e53788861b\",\"sortKey\":\"00017\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"CURIA2026OP0029_Invitation_EN_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375516b6\",\"attachmentID\":\"090166e53788861b\",\"publicationDate\":\"2026-11-30T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"FR\",\"documentTitle\":\"CURIA2026OP0029 Invitation EN\"}]}"
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537981134\",\"sortKey\":\"00012\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"12_Technical Annex IV. UPP_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537981134\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"12 Technical Annex IV. UPP\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537693f92\",\"sortKey\":\"00005\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"05_CT 12067_Draft FWC_Lot 2_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537693f92\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"05 CT 12067 Draft FWC Lot 2\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537693ee6\",\"sortKey\":\"00004\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"04_CT 12067_Draft FWC_Lot 1_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537693ee6\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"04 CT 12067 Draft FWC Lot 1\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e5377079d6\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"01_AO_12067 - Invitation to tender_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e5377079d6\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"01 AO 12067 - Invitation to tender\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e53771142c\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"02_AO 12067_Tender specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e53771142c\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"02 AO 12067 Tender specifications\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d6e\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"08_Technical Annex I. Accessibility guidelines 2026_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d6e\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"08 Technical Annex I. Accessibility guidelines 2026\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e53756fe62\",\"sortKey\":\"00003\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"03_AO 12067_Price schedule-Case study_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e53756fe62\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"03 AO 12067 Price schedule-Case study\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d7f\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"10_Technical Annex III. Communication matrix_lot 1_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d7f\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"10 Technical Annex III. Communication matrix lot 1\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d6c\",\"sortKey\":\"00007\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"07_CT 12067_FWC_ Appendix 3 Security baseline_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d6c\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"07 CT 12067 FWC  Appendix 3 Security baseline\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d6a\",\"sortKey\":\"00006\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"06_CT 12067_FWC_Appendix 2 Security requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d6a\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"06 CT 12067 FWC Appendix 2 Security requirements\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d7d\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"09_Technical Annex II. Comments sheet_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d7d\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"09 Technical Annex II. Comments sheet\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537571d81\",\"sortKey\":\"00011\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"11_Technical Annex III. Communication matrix_lot 2_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e534f7a427\",\"attachmentID\":\"090166e537571d81\",\"publicationDate\":\"2026-12-01T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"11 Technical Annex III. Communication matrix lot 2\"}]}"
     ],
     "callIdentifier": [
-     "CURIA/2026/OP/0029"
+     "EC-OP/2026/OP/0020"
     ],
     "cftSubmissionsAllowed": [
      "true"
@@ -712,7 +341,7 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "cfa18fa5-0764-439e-8909-dbc4814047f0-CN"
+     "6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
     ],
     "es_ContentType": [
      "text/plain"
@@ -726,30 +355,32 @@
      "true"
     ],
     "deadlineDate": [
-     "2027-01-15T16:00:59.000+0000"
+     "2027-01-14T10:00:59.000+0000",
+     "2027-01-14T10:00:59.000+0000"
     ],
     "cftCorrigendaList": [],
     "closingDate": [
-     "2027-01-15T16:00:59Z"
+     "2027-01-14T10:00:59Z",
+     "2027-01-14T10:00:59Z"
     ],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cfa18fa5-0764-439e-8909-dbc4814047f0-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
     ],
     "esDA_QueueDate": [
-     "2026-11-30T05:02:01.701+0100"
+     "2026-12-01T05:02:08.631+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "66000000"
+     "79821100"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"66000000\"}"
+     "{\"mainCode\":\"79821100\"}"
     ],
     "startDate": [
-     "2026-11-30T00:00:00.000+0000"
+     "2026-12-01T00:00:00.000+0000"
     ],
     "status": [
      "31094502"
@@ -758,39 +389,40 @@
      "47396220"
     ],
     "updateDate": [
-     "2027-01-20T10:00:00.000+0000"
+     "2027-01-14T15:00:00.000+0000",
+     "2027-01-14T15:00:00.000+0000"
     ],
     "sortStatus": [
      "1"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "L’objet du présent marché vise la prestation de services d’assurance « tous risques sauf » pour le matériel informatique  de la Cour de justice de l’Union européenne ."
+     "Provision of language-editing services related to general publications\nLot 1 – Language-editing services in English\nLot 2 – Language-editing services in EU official languages (except English) and non-EU-official languages"
     ],
     "title": [
-     "Fourniture de service d'assurance \"tous risques sauf\"  pour le matériel informatique de la Cour de justice de l'UE"
+     "Provision of language-editing services related to general publications"
     ],
     "esST_checksum": [
-     "F1068E45507F1A54A0224A7BF0CA9ECD7BDD39ADF5AF0836D1D925D325F73237"
+     "E726F0D9E2770B552D7B6574141442C380999A53582367D104E68964FD9E843F"
     ],
     "cftId": [
-     "cfa18fa5-0764-439e-8909-dbc4814047f0-CN"
+     "6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "cfa18fa5-0764-439e-8909-dbc4814047f0-CN"
+     "6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
      "Europe/Luxembourg"
     ],
     "cftEstimatedTotalProcedureValue": [
-     "120000   EUR"
+     "8000000   EUR"
     ],
     "cftContractNoticeLink": [
-     "[\"831453-2026\",\"232/2026\",\"2026-11-30T00:00:00\"]"
+     "[\"832596-2026\",\"233/2026\",\"2026-12-01T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
@@ -802,38 +434,38 @@
      "31095498"
     ],
     "cftEstimatedOverallContractAmount": [
-     "120000"
+     "8000000"
     ],
     "caName": [
-     "Fourniture de service d'assurance \"tous risques sauf\"  pour le matériel informatique de la Cour de justice de l'UE"
+     "Provision of language-editing services related to general publications"
     ],
     "cftPlannedDate": [],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-11-30T05:02:01.707+0100"
+     "2026-12-01T05:02:08.637+0100"
     ],
     "esDA_IngestDate": [
-     "2026-11-30T05:02:01.707+0100"
+     "2026-12-01T05:02:08.637+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cfa18fa5-0764-439e-8909-dbc4814047f0-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"FRA\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=cfa18fa5-0764-439e-8909-dbc4814047f0\"},\"fundingProgramCode\":\"eu-funds\",\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"FRA\",\"description\":\"Veuillez consulter les documents de marché.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0001\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-20+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-15+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-07+01:00\",\"endTime\":\"2027-01-07+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"CURIA/2026/OP/0029\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"66000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":120000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":24},\"procurementTypeCode\":\"services\",\"name\":\"Fourniture de service d'assurance \\\"tous risques sauf\\\"  pour le matériel informatique de la Cour de justice de l'UE\",\"description\":\"L\\u2019objet du présent marché vise la prestation de services d\\u2019assurance « tous risques sauf » pour le matériel informatique  de la Cour de justice de l\\u2019Union européenne .\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"FRA\",\"description\":\"Le contrat est conclu pour une durée initiale de 12 (douze) mois, renouvelable 1 (un) fois. Veuillez consulter le projet de contrat dans les documents de marché.\"}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=6fc59672-4d10-4cd4-8365-d73ca99b8132\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-OP/2026/OP/0020-LOT-1\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79821100\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":4000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Language-editing services in English\",\"description\":\"Provision of language-editing services related to general publications\\nLot 1 \\u2013 Language-editing services in English\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":true,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-14+01:00\",\"occurrenceTime\":\"15:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-14+01:00\",\"endTime\":\"10:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-06+01:00\",\"endTime\":\"2027-01-06+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=6fc59672-4d10-4cd4-8365-d73ca99b8132\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-OP/2026/OP/0020-LOT-2\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79821100\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":4000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Lot 2 \\u2013 Language-editing services in EU official languages (except English) and non-EU-official languages\",\"description\":\"Lot 2 \\u2013 Language-editing services in EU official languages (except English) and non-EU-official languages\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":true,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-14+01:00\",\"occurrenceTime\":\"15:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-14+01:00\",\"endTime\":\"10:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-06+01:00\",\"endTime\":\"2027-01-06+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0002\"}]}"
     ],
     "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
     "geographicalZone": [],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"Cour de justice de l’Union européenne\",\"link\":\"http://curia.europa.eu\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"European Commission, Publications Office\",\"link\":\"https://op.europa.eu/en/\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
-     "2026-11-30T00:00:00"
+     "2026-12-01T00:00:00"
     ],
     "cftEstimatedOverallContractCurrency": [
      "EUR"
@@ -842,7 +474,369 @@
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Fourniture de service d'assurance \"tous risques sauf\"  pour le matériel informatique de la Cour de justice de l'UE. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cfa18fa5-0764-439e-8909-dbc4814047f0-CN"
+   "citation": "Provision of language-editing services related to general publications. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6fc59672-4d10-4cd4-8365-d73ca99b8132-CN"
+  },
+  {
+   "apiVersion": "2.159",
+   "reference": "72059eab-2229-42cc-a3e0-5119b5da320f-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/72059eab-2229-42cc-a3e0-5119b5da320f-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Cleaning and waste management services in House of Europe, Copenhagen, Denmark",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Cleaning and waste management services in House of Europe, Copenhagen, Denmark",
+   "accessRestriction": false,
+   "checksum": "DC27C81F13421DA83CBD46C7D7B0536E84CD31013D7359B00F5EDB5E8AE901F5",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352316"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8f271\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"5. Annex 9 Service manual for Europa Experience equipment_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8f271\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"5. Annex 9 Service manual for Europa Experience equipment\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8f282\",\"sortKey\":\"00002\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"4. Annex 6 Financial offer form_CPH Cleaning_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8f282\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"4. Annex 6 Financial offer form CPH Cleaning\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8f283\",\"sortKey\":\"00003\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"6. Annex 10 Overview of premises VS_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8f283\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"6. Annex 10 Overview of premises VS\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8f5e3\",\"sortKey\":\"00004\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"3. Annex 2 Declaration-of-honour-tenders_Cleaning services Denmark_EC-COMMCPH2026OP0459_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8f5e3\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"3. Annex 2 Declaration-of-honour-tenders Cleaning services Denmark EC-COMMCPH2026OP0459\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8fcdc\",\"sortKey\":\"00005\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"8. Appendix 2 to FWC Security requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8fcdc\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"8. Appendix 2 to FWC Security requirements\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8fd8c\",\"sortKey\":\"00006\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"7. Draft_Service_FWC_EC-COMMCPH2026OP0459_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8fd8c\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"7. Draft Service FWC EC-COMMCPH2026OP0459\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b9a0c8\",\"sortKey\":\"00007\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2. Tender Specifications_EC-COMM-CPH-2026-OP-000459_Cleaning services_HoE Copenhagen_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b9a0c8\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2. Tender Specifications EC-COMM-CPH-2026-OP-000459 Cleaning services HoE Copenhagen\"}]}"
+    ],
+    "callIdentifier": [
+     "EC-COMM/CPH/2026/OP/0459"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "72059eab-2229-42cc-a3e0-5119b5da320f-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-01-20T17:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-01-20T17:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/72059eab-2229-42cc-a3e0-5119b5da320f-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-01T05:02:12.879+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "90910000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"90910000\"}"
+    ],
+    "startDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-01-21T14:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "Renewal of cleaning services FWC"
+    ],
+    "title": [
+     "Cleaning and waste management services in House of Europe, Copenhagen, Denmark"
+    ],
+    "esST_checksum": [
+     "DC27C81F13421DA83CBD46C7D7B0536E84CD31013D7359B00F5EDB5E8AE901F5"
+    ],
+    "cftId": [
+     "72059eab-2229-42cc-a3e0-5119b5da320f-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "72059eab-2229-42cc-a3e0-5119b5da320f-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Copenhagen"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "600000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"833355-2026\",\"233/2026\",\"2026-12-01T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "600000"
+    ],
+    "caName": [
+     "Cleaning and waste management services in House of Europe, Copenhagen, Denmark"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-01T05:02:12.893+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-01T05:02:12.893+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/72059eab-2229-42cc-a3e0-5119b5da320f-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=72059eab-2229-42cc-a3e0-5119b5da320f\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-COMM/CPH/2026/OP/0459\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"90910000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":600000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Cleaning and waste management services in House of Europe, Copenhagen, Denmark\",\"description\":\"Renewal of cleaning services FWC\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-21+01:00\",\"occurrenceTime\":\"14:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"17:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-12+01:00\",\"endTime\":\"2027-01-12+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Commission, DG COMM - Communication\",\"link\":\"https://ec.europa.eu/info/departments/communication_en\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-01T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Cleaning and waste management services in House of Europe, Copenhagen, Denmark. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/72059eab-2229-42cc-a3e0-5119b5da320f-CN"
+  },
+  {
+   "apiVersion": "2.159",
+   "reference": "f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)",
+   "weight": 0,
+   "groupById": "2",
+   "content": "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)",
+   "accessRestriction": false,
+   "checksum": "6364B105E3767D62209448EA5BFDDAD71AE869AD6A45EA561D619FC7D0645E6F",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352460"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{}"
+    ],
+    "callIdentifier": [
+     "EUSPA/PRG/2027/OP/0004-PIN"
+    ],
+    "cftSubmissionsAllowed": [
+     "false"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [],
+    "cftCorrigendaList": [],
+    "closingDate": [],
+    "es_Combine": [
+     "2"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-01T05:02:00.274+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "38112100",
+     "72222300"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"72222300\"}"
+    ],
+    "startDate": [
+     "2026-12-01T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094501"
+    ],
+    "procedureType": [
+     "47396222"
+    ],
+    "sortStatus": [
+     "2"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The aim of the contract is to evaluate the conditions under which Machine Learning (ML)-based algorithms/platforms can enhance EGNSS service provision, including operations and maintenance, by improving decision-making and planning processes through the development and validation of a Machine Learning (ML) prototype."
+    ],
+    "title": [
+     "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)"
+    ],
+    "esST_checksum": [
+     "6364B105E3767D62209448EA5BFDDAD71AE869AD6A45EA561D619FC7D0645E6F"
+    ],
+    "cftId": [
+     "f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Prague"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "1000000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"833739-2026\",\"233/2026\",\"2026-12-01T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "1000000"
+    ],
+    "caName": [
+     "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)"
+    ],
+    "cftPlannedDate": [
+     "04/05/2027"
+    ],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-01T05:02:00.281+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-01T05:02:00.281+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"72222300\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":36},\"procurementTypeCode\":\"services\",\"name\":\"EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)\",\"description\":\"The aim of the contract is to evaluate the conditions under which Machine Learning (ML)-based algorithms/platforms can enhance EGNSS service provision, including operations and maintenance, by improving decision-making and planning processes through the development and validation of a Machine Learning (ML) prototype.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"38112100\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Union Agency for the Space Programme\",\"link\":\"https://www.euspa.europa.eu/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-01T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
   }
  ]
 }
