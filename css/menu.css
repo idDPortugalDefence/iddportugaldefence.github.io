@@ -138,3 +138,7 @@ a.iddm-ex-a:hover,.iddm-ex-on{color:var(--l)!important}
 .iddm-ex-c .iddm-soon i{font-style:normal;margin-left:8px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(255,255,255,.25);border-radius:40px;padding:2px 8px;vertical-align:2px}
 @media (max-width:960px){.iddm-ex-g{grid-template-columns:1fr 1fr!important;gap:36px 24px}}
 @media (max-width:560px){.iddm-ex-s{padding:56px 0 48px}.iddm-ex-w{padding:0 20px}.iddm-ex-g{grid-template-columns:1fr!important}}
+.fusion-fullwidth:has(.iddm-ex),.fusion-layout-column:has(.iddm-ex),.fusion-column-wrapper:has(.iddm-ex),.fusion-builder-row:has(.iddm-ex){padding-top:0!important;padding-bottom:0!important;margin-top:0!important;margin-bottom:0!important;min-height:0!important}
+body:has(.iddm-ex) #main{padding-bottom:0!important}
+body:has(.iddm-ex) #main .fusion-row,body:has(.iddm-ex) .post-content{margin-bottom:0!important;padding-bottom:0!important}
+.iddm-ex{margin:0!important}
