@@ -140,6 +140,8 @@
 
   var box = document.createElement('div'); box.className = 'iddm-root'; box.innerHTML = html;
   document.body.insertBefore(box, document.body.firstChild);
+  /* Esconder o contentor do Avada onde está o Code Block do menu (evita o espaço branco por cima do 1.º bloco) */
+  [].forEach.call(document.querySelectorAll('script[src*="menu.js"],link[href*="menu.css"]'), function (el) { var c = el.closest('.fusion-fullwidth'); if (c && !c.textContent.trim() && !c.querySelector('img,iframe,video,section')) c.style.display = 'none'; });
   document.documentElement.classList.add('iddm-on');
 
   var hd = box.querySelector('.iddm'), mg = box.querySelector('.iddm-mg'), ov = box.querySelector('[data-ov]'), mb = box.querySelector('[data-mb]'), sr = box.querySelector('[data-sr]');
