@@ -484,3 +484,15 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 
 @media (max-width:700px){.pde-pick,.pde-band .pde-pick{padding:8px 12px;min-height:32px}}
 @media (max-width:700px){.pde-more button{width:100%}}
+#pde-print .cv,#pde-print .cb,#pde-print .pg-dark{background:#1a3a25}
+#pde-print .cat-bg{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+#pde-print .cv-top,#pde-print .cv-mid,#pde-print .cv-stats,#pde-print .cv-bot,#pde-print .cb-foot,#pde-print .pg-dark .pg-in{position:relative;z-index:2}
+#pde-print .cv-mosaic{z-index:1}
+#pde-print .pp-ph{position:relative;overflow:hidden;background-image:none}
+#pde-print .pp-ph.noimg{background:#2c5e3b}
+#pde-print .pp-im,#pde-print .pp-sh{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0}
+#pde-print .pp-ph span,#pde-print .pp-ph b{position:relative;z-index:1}
+#pde-print.wk .cv,#pde-print.wk .cb,#pde-print.wk .pg{height:296.5mm}
+#pde-print.wk .ix-pg{height:296.5mm;padding:16mm 15mm 18mm;box-sizing:border-box}
+#pde-print.wk .cp-list{padding:16mm 15mm 0}
+#pde-print.wk .cp-list .pg-br{padding-top:16mm}
