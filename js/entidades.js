@@ -207,14 +207,15 @@
       .concat(S.set.map(function (x) { return ['Setor', setNome(x)]; })).concat(S.grp ? [['Filtro', 'Grupo idD']] : []).concat(S.dist ? [['Distrito', S.dist]] : []).concat(S.q ? [['Pesquisa', S.q]] : []);
     var cab = partes[0], resto = partes.slice(1), ano = new Date().getFullYear();
     var ic = cab && cab[0] === 'Domínio' ? '<i class="cv-ic">' + svg(DOMS.filter(function (y) { return y.nome === cab[1]; })[0].ic) + '</i>' : '';
-    var h = '<section class="cv"><div class="cv-top"><img src="' + IMG('logo-idd-white.png') + '" alt=""><span>' + hoje() + '</span></div>' +
+    var BG = '<img class="cat-bg" src="' + IMG('cat-fundo.jpg') + '" alt="">';
+    var h = '<section class="cv">' + BG + '<div class="cv-top"><img src="' + IMG('logo-idd-white.png') + '" alt=""><span>' + hoje() + '</span></div>' +
       '<div class="cv-mid"><div class="cv-ey">Catálogo · ' + ano + '</div><h1>Indústria de Defesa <b>portuguesa</b></h1>' +
       '<div class="cv-sel"><span>' + ic + esc(cab ? cab[0] : 'Seleção') + '</span><b>' + esc(cab ? cab[1] : (L.length === 1 ? '1 entidade selecionada' : L.length + ' entidades selecionadas')) + '</b></div>' +
       (resto.length ? '<div class="cv-chips">' + resto.map(function (p) { return '<span><em>' + esc(p[0]) + '</em>' + esc(p[1]) + '</span>'; }).join('') + '</div>' : '') + '</div>' +
       '<img class="cv-mosaic" src="' + IMG('mosaic.webp') + '" alt="">' +
       '<div class="cv-stats"><div><b>' + L.length + '</b><span>' + (L.length === 1 ? 'entidade' : 'entidades') + '</span></div><div><b>' + Object.keys(secs).length + '</b><span>setores de atividade</span></div><div><b>' + Object.keys(dist).length + '</b><span>distritos e regiões</span></div></div>' +
       '<div class="cv-bot"><a href="https://www.iddportugal.pt">iddportugal.pt</a></div></section>';
-    if (OPT.num) h += '<section class="pg pg-dark"><div class="pg-in"><div class="pg-head"><div><div class="pg-ey">Indústria de Defesa portuguesa</div><h2 class="pg-h">Os números da <b>indústria de Defesa</b></h2></div><div class="pg-date"><span>Dados atualizados</span><b>março 2026</b></div></div>' +
+    if (OPT.num) h += '<section class="pg pg-dark">' + BG + '<div class="pg-in"><div class="pg-head"><div><div class="pg-ey">Indústria de Defesa portuguesa</div><h2 class="pg-h">Os números da <b>indústria de Defesa</b></h2></div><div class="pg-date"><span>Dados atualizados</span><b>março 2026</b></div></div>' +
       '<p class="pg-lead">Empresas, universidades e centros de I&amp;D que intervêm em todo o ciclo de vida dos sistemas de defesa, da conceção ao apoio, integrados em cadeias de abastecimento globais.</p>' +
       '<div class="pg-kpis">' + NUM.map(function (k) { return '<div><b>' + k[0] + (k[1] ? '<small>' + k[1] + '</small>' : '') + '</b><h3>' + k[2] + '</h3><p>' + k[3] + '</p></div>'; }).join('') + '</div>' +
       '<div class="pg-doms">' + DOMS.map(function (d) { return '<span>' + d.nome + '</span>'; }).join('') + '</div>' +
@@ -224,7 +225,7 @@
       h += '<section class="pg pg-light"><div class="pg-in"><div class="pg-head"><div><div class="pg-ey">Grupo idD Portugal Defence</div><h2 class="pg-h">O grupo <b>em números</b></h2></div><div class="pg-date"><span>Dados</span><b>2025</b></div></div>' +
         '<div class="pg-nums">' + GRP.map(function (k) { return '<div><b>' + k[0] + (k[1] ? '<small>' + k[1] + '</small>' : '') + '</b><span>' + k[2] + '</span></div>'; }).join('') + '</div>' +
         '<h3 class="pg-sub">Empresas <b>participadas</b></h3><div class="pg-parts">' + P.map(function (e) {
-          return '<div class="pp"><div class="pp-ph' + (e.foto ? '' : ' noimg') + '"' + (e.foto ? ' style="background-image:linear-gradient(0deg,rgba(20,48,30,.95) 0%,rgba(20,48,30,.5) 60%,rgba(20,48,30,.1) 100%),url(\'' + IMG(e.foto) + '\')"' : '') + '><span>' + esc(e.tag) + '</span><b>' + esc(e.curto) + '</b></div>' +
+          return '<div class="pp"><div class="pp-ph' + (e.foto ? '' : ' noimg') + '">' + (e.foto ? '<img class="pp-im" src="' + IMG(e.foto) + '" alt=""><img class="pp-sh" src="' + IMG('cat-sombra.png') + '" alt="">' : '') + '<span>' + esc(e.tag) + '</span><b>' + esc(e.curto) + '</b></div>' +
             '<p>' + esc(e.resumo) + '</p><div class="pp-s"><b>' + pct(e.pctIdD) + '</b><small>idD Portugal Defence</small></div><i><em style="width:' + e.pctIdD + '%"></em></i>' + (e.outros ? '<div class="pp-o">' + esc(e.outros) + '</div>' : '') + '</div>'; }).join('') + '</div>' +
         '<div class="pg-foot dark"><img src="' + IMG('logo-idd.png') + '" alt=""></div></div></section>';
     }
@@ -243,7 +244,7 @@
         '<div class="fx-ft"><div class="fx-sets">' + e.setores.map(function (x) { return '<span>' + esc(setNome(x)) + '</span>'; }).join('') + '</div>' +
           '<div class="fx-mt">' + (loc ? '<span>' + esc(loc) + '</span>' : '') + (e.url ? '<a href="' + esc(e.url) + '">' + esc(host(e.url)) + '</a>' : '') + (e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') + '</div></div></article></div>';
     });
-    var cauda = '<section class="cb"><div class="cb-foot"><img src="' + IMG('logo-idd-white.png') + '" alt=""><div class="cv-ey">Catálogo · ' + ano + '</div><p class="cb-t">Indústria de Defesa <b>portuguesa</b></p>' +
+    var cauda = '<section class="cb">' + BG + '<div class="cb-foot"><img src="' + IMG('logo-idd-white.png') + '" alt=""><div class="cv-ey">Catálogo · ' + ano + '</div><p class="cb-t">Indústria de Defesa <b>portuguesa</b></p>' +
       '<div class="cb-l"><a href="https://www.iddportugal.pt">www.iddportugal.pt</a><a href="mailto:geral@iddportugal.pt">geral@iddportugal.pt</a></div>' +
       '<p class="cb-n">Informação disponibilizada pelas entidades e compilada pela idD Portugal Defence · ' + hoje() + '</p></div></section>';
     var box = document.getElementById('pde-print'); if (!box) { box = document.createElement('div'); box.id = 'pde-print'; document.body.appendChild(box); }
@@ -256,7 +257,9 @@
       paginar(box, IX, queroIx, (OPT.num ? 1 : 0) + (OPT.grp ? 1 : 0));
       var lg = res[0], st = document.getElementById('pde-print-st');
       if (!st) { st = document.createElement('style'); st.id = 'pde-print-st'; document.head.appendChild(st); }
-      st.textContent = '@page{size:A4;margin:16mm 15mm 18mm;' + (lg ? '@bottom-left{content:url("' + lg + '");vertical-align:middle}' : '') + '@bottom-center{content:"Indústria de Defesa portuguesa · catálogo idD · ' + hoje() + '";font:500 6.5pt Montserrat,Arial,sans-serif;color:#8a978d;vertical-align:middle}@bottom-right{content:counter(page);font:600 8pt Montserrat,Arial,sans-serif;color:#5d6b61;vertical-align:middle}}@page pecdk{margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}' + ['cover', 'back', 'dark'].map(function (n) { return '@page ' + n + '{size:A4;margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}'; }).join('');
+      var WK = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) || (/Safari/.test(navigator.userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(navigator.userAgent));
+      box.classList.toggle('wk', WK);
+      st.textContent = WK ? '@page{size:A4;margin:0}' : '@page{size:A4;margin:16mm 15mm 18mm;' + (lg ? '@bottom-left{content:url("' + lg + '");vertical-align:middle}' : '') + '@bottom-center{content:"Indústria de Defesa portuguesa · catálogo idD · ' + hoje() + '";font:500 6.5pt Montserrat,Arial,sans-serif;color:#8a978d;vertical-align:middle}@bottom-right{content:counter(page);font:600 8pt Montserrat,Arial,sans-serif;color:#5d6b61;vertical-align:middle}}@page pecdk{margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}' + ['cover', 'back', 'dark'].map(function (n) { return '@page ' + n + '{size:A4;margin:0;@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}'; }).join('');
       if (lg) { var pre = new Image(); pre.className = 'pec-pre'; pre.src = lg; box.insertBefore(pre, box.firstChild); }
       document.body.classList.add('pde-printing');
       var tit = document.title; document.title = 'Indústria de Defesa · catálogo idD · ' + new Date().toISOString().slice(0, 10);
