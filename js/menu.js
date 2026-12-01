@@ -191,26 +191,26 @@
 
   /* ---------- Pesquisa: páginas novas, entidades, oportunidades, notícias e agenda ---------- */
   var PAL = {
-    'entidades/?grupo=1': 'participadas empresas do grupo arsenal do alfeite extra desmilitarizacao holding',
-    '/a-idd/orgaos-sociais/': 'administracao conselho de administracao presidente fiscal conselho fiscal revisor oficial de contas',
-    '/a-idd/informacao-de-gestao/': 'transparencia relatorio e contas contas plano de atividades orcamento documentos governo societario informacao de gestao',
-    '/recrutamento/': 'emprego vagas carreiras trabalhar candidatura estagio',
-    'entidades/': 'empresas diretorio mapa catalogo industria fornecedores distrito setor dominio academia associacoes centros de investigacao',
-    'entrar-no-setor/': 'licenciamento licenca credenciacao seguranca ncage primeiros passos certificacao aqap dgapdn gns marcas de qualificacao',
-    'legislacao/': 'lei decreto-lei diretiva portaria regulamento contratacao publica exportacao controlo transferencias diplomas',
-    'numeros/': 'estatisticas dados volume de negocios emprego exportacoes estudos factsheet economia de defesa',
-    'oportunidades/#nato': 'nspa ncia concursos procurement nopo act aco declaracao de elegibilidade',
-    'oportunidades/#ue': 'fed fundo europeu de defesa edip eda financiamento candidaturas concursos agencias',
-    'oportunidades/#nacionais': 'diario da republica forcas armadas exercito marinha forca aerea emgfa concursos publicos',
-    'oportunidades/#guias': 'nfdi diana guia procurement como concorrer agencias programas',
-    'noticias/': 'novidades imprensa atividade',
-    'agenda/': 'eventos feiras conferencias missoes pavilhao',
-    'entidades/registo/': 'registar entidade inscrever aparecer atualizar dados formulario'
+    'grupo idd': 'participadas empresas do grupo arsenal do alfeite extra desmilitarizacao holding',
+    'orgaos sociais': 'administracao conselho de administracao presidente fiscal conselho fiscal revisor oficial de contas',
+    'transparencia': 'relatorio e contas contas plano de atividades orcamento documentos governo societario informacao de gestao',
+    'recrutamento': 'emprego vagas carreiras trabalhar candidatura estagio',
+    'entidades': 'empresas diretorio mapa catalogo industria fornecedores distrito setor dominio academia associacoes centros de investigacao',
+    'entrar no setor': 'licenciamento licenca credenciacao seguranca ncage primeiros passos certificacao certificado aqap dgapdn gns marcas de qualificacao',
+    'legislacao': 'lei decreto-lei diretiva portaria regulamento contratacao publica exportacao exportar controlo transferencias diplomas',
+    'numeros e estudos': 'estatisticas dados volume de negocios emprego exportacoes estudos factsheet economia de defesa',
+    'nato': 'nspa ncia concursos procurement nopo act aco declaracao de elegibilidade',
+    'ue': 'uniao europeia fed fundo europeu de defesa edip eda financiamento candidaturas concursos agencias',
+    'nacionais': 'diario da republica forcas armadas exercito marinha forca aerea emgfa concursos publicos',
+    'agencias, programas e guias': 'nato ue nfdi diana guia guias procurement como concorrer agencias programas',
+    'noticias': 'novidades imprensa atividade',
+    'agenda': 'eventos feiras conferencias missoes pavilhao',
+    'registar entidade': 'registar registo entidade inscrever aparecer atualizar dados formulario'
   };
   function paginas() {
     var L = [{ n: 'Página inicial', d: 'idD Portugal Defence', u: '' }, { n: 'Registar entidade', d: 'Registo e atualização de dados da entidade', u: 'entidades/registo/' }];
     M.forEach(function (s) { s.it.forEach(function (x) { if (x.u) L.push({ n: x.n, d: s.t + ' · ' + (x.d || ''), u: x.u }); }); });
-    return L.map(function (x) { return { t: x.n, s: x.d, h: x.u ? url(x.u) : BASE, k: norm(x.n + ' ' + x.d + ' ' + (PAL[x.u] || '')) }; });
+    return L.map(function (x) { return { t: x.n, s: x.d, h: x.u ? url(x.u) : BASE, k: norm(x.n + ' ' + x.d + ' ' + (PAL[norm(x.n)] || '')) }; });
   }
   var DADOS = null, WPC = {};
   function carregaDados() {
@@ -234,7 +234,7 @@
       });
       corre();
     }).catch(function () {});
-    j('entidades.json').then(function (d) { DADOS.ent = (d.lista || []).map(function (e) { return { t: e.curto || e.nome, s: (e.setores || []).join(' · '), h: url('entidades/?ver=' + encodeURIComponent(e.id)), k: norm([e.nome, e.curto, (e.setores || []).join(' ')].join(' ')), k2: norm(e.descricao) }; }); corre(); });
+    j('entidades.json').then(function (d) { DADOS.ent = (d.lista || []).map(function (e) { return { t: e.curto || e.nome, s: (e.setores || []).join(' · '), h: url('entidades/?ver=' + encodeURIComponent(e.id)), k: norm([e.nome, e.curto, (e.setores || []).join(' '), e.pctIdD != null && e.pctIdD !== '' ? 'grupo idd participada participadas' : ''].join(' ')), k2: norm(e.descricao) }; }); corre(); });
     [['oportunidades.json', 'nacionais', 'Nacionais', function (o) { return o.emitente; }, function (o) { return [o.titulo, o.emitente, o.emitenteNome, o.servico, o.cpv, o.ref, o.id]; }],
      ['nato.json', 'nato', 'NATO', function (o) { return o.entidade; }, function (o) { return [o.titulo, o.ref, o.tipo, o.entidade, o.entidadeNome]; }],
      ['ue.json', 'ue', 'UE', function (o) { return o.programa === 'Concurso' ? o.entidade : o.programa; }, function (o) { return [o.titulo, o.concurso, o.id, o.call, o.programa, o.tipoAcao, o.entidade, o.entidadeNome, o.ref]; }]
@@ -244,7 +244,7 @@
   }
   function procura(L, q, max, soData) {
     var w = q.split(' ');
-    var R = L.map(function (x) { var t = norm(x.t), sc = 0; for (var i = 0; i < w.length; i++) { var hit = x.k.indexOf(w[i]) > -1; if (!hit && !(x.k2 && x.k2.indexOf(w[i]) > -1)) return null; sc += t.indexOf(w[i]) === 0 ? 4 : t.indexOf(w[i]) > -1 ? 3 : hit ? 2 : 1; } return { x: x, sc: sc }; }).filter(Boolean);
+    var R = L.map(function (x) { var t = norm(x.t), sc = 0; for (var i = 0; i < w.length; i++) { var hit = x.k.indexOf(w[i]) > -1; if (!hit && !(x.k2 && x.k2.indexOf(w[i]) > -1)) return null; sc += t.indexOf(w[i]) === 0 ? 6 : (' ' + t).indexOf(' ' + w[i]) > -1 ? 5 : (' ' + x.k).indexOf(' ' + w[i]) > -1 ? 3 : hit ? 1 : 0; } return { x: x, sc: sc }; }).filter(Boolean);
     R.sort(function (a, b) { return (soData ? 0 : b.sc - a.sc) || String(a.x.p || '').localeCompare(String(b.x.p || '')); });
     return { n: R.length, L: R.slice(0, max).map(function (r) { return r.x; }) };
   }
