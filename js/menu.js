@@ -158,7 +158,7 @@
     var html = '<section class="iddm-ex-s"><div class="iddm-ex-w"><div class="iddm-ex-hd"><div><span class="iddm-ex-eb">idD Portugal Defence</span><h2>Explore <b>o site</b></h2></div>' +
       '<a class="iddm-ex-lg" href="' + esc(BASE) + '" aria-label="Página inicial"><img src="https://iddportugaldefence.github.io/assets/logo-idd-white.png" alt="idD Portugal Defence" loading="lazy"></a></div>' +
       '<div class="iddm-ex-g" style="grid-template-columns:repeat(' + Math.min(M.length, 4) + ',minmax(0,1fr))">' + cols + '</div></div></section>';
-    [].forEach.call(alvos, function (el) { el.innerHTML = html; });
+    [].forEach.call(alvos, function (el) { el.innerHTML = html; var c = el; while (c && c !== document.body) { if (/fusion-(fullwidth|layout-column|column-wrapper|builder-row)/.test(c.className)) { c.style.paddingTop = '0'; c.style.paddingBottom = '0'; c.style.marginTop = '0'; c.style.marginBottom = '0'; } c = c.parentElement; } var mn = document.getElementById('main'); if (mn) mn.style.paddingBottom = '0'; });
   })();
   document.documentElement.classList.add('iddm-on');
 
