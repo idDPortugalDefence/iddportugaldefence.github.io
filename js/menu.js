@@ -305,6 +305,8 @@
   function falar(on, assunto) {
     if (on) {
       flAnt = document.activeElement; fecha(); menuM(false); if (!sr.hidden) pesquisa(false);
+      /* fecha as janelas das páginas (percursos, entidades, oportunidades) para não ficar uma janela em cima de outra */
+      Array.prototype.forEach.call(document.querySelectorAll('.pdp-dlg:not([hidden]) [data-fx], .pde-dlg:not([hidden]) .pde-dlg-bg, .pdx-dlg:not([hidden]) .pdx-dlg-bg'), function (b) { b.click(); flAnt = null; });
       var src = FALAR + (assunto ? '?assunto=' + encodeURIComponent(assunto) : '');
       if (ifr.getAttribute('data-src') !== src) { fl.classList.remove('iddm-fl-ok'); ifr.setAttribute('data-src', src); ifr.src = src; }
       fl.hidden = false; document.documentElement.classList.add('iddm-fllock');
