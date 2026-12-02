@@ -127,7 +127,7 @@
     '<div class="iddm-ac">' +
     '<button type="button" class="iddm-sb" data-search aria-label="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>' +
     '<span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/">EN</a></span>' +
-    '<a class="iddm-btn" href="' + esc(url('entidades/registo/')) + '">Registar entidade</a>' +
+    '<button type="button" class="iddm-btn" data-falar>Falar com a idD</button>' +
     '<button type="button" class="iddm-bg" data-burger aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>' +
     '</div></div></div>' +
     '<div class="iddm-mg">' + M.filter(function (s) { return s.it.length; }).map(painel).join('') + '</div>' +
@@ -135,7 +135,7 @@
     '</header><div class="iddm-ov" data-ov></div>' +
     '<div class="iddm-mb" data-mb aria-hidden="true"><div class="iddm-mb-in">' +
     M.map(function (s) { if (!s.it.length) return '<div class="iddm-mbs">' + a(s.u, 'iddm-mbt', esc(s.t)) + '</div>'; return '<div class="iddm-mbs"><button type="button" class="iddm-mbt" aria-expanded="false">' + esc(s.t) + '<i></i></button><div class="iddm-mbl"><div>' + s.it.map(item).join('') + '</div></div></div>'; }).join('') +
-    '<div class="iddm-mbf"><a class="iddm-btn" href="' + esc(url('entidades/registo/')) + '">Registar entidade</a><span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/">EN</a></span></div>' +
+    '<div class="iddm-mbf"><button type="button" class="iddm-btn" data-falar>Falar com a idD</button><span class="iddm-lg"><b>PT</b><a href="' + SITE + '/en/">EN</a></span></div>' +
     '</div></div>';
 
   var box = document.createElement('div'); box.className = 'iddm-root'; box.innerHTML = html;
@@ -205,12 +205,13 @@
     'agencias, programas e guias': 'nato ue nfdi diana guia guias procurement como concorrer agencias programas',
     'noticias': 'novidades imprensa atividade',
     'agenda': 'eventos feiras conferencias missoes pavilhao',
+    'falar com a idd': 'contacto contactos contactar pergunta duvida mensagem ajuda apoio email telefone',
     'registar entidade': 'registar registo entidade inscrever aparecer atualizar dados formulario'
   };
   function paginas() {
-    var L = [{ n: 'Página inicial', d: 'idD Portugal Defence', u: '' }, { n: 'Registar entidade', d: 'Registo e atualização de dados da entidade', u: 'entidades/registo/' }];
+    var L = [{ n: 'Página inicial', d: 'idD Portugal Defence', u: '' }, { n: 'Registar entidade', d: 'Registo e atualização de dados da entidade', u: 'entidades/registo/' }, { n: 'Falar com a idD', d: 'Envie uma mensagem à idD', u: '#falar' }];
     M.forEach(function (s) { s.it.forEach(function (x) { if (x.u) L.push({ n: x.n, d: s.t + ' · ' + (x.d || ''), u: x.u }); }); });
-    return L.map(function (x) { return { t: x.n, s: x.d, h: x.u ? url(x.u) : BASE, k: norm(x.n + ' ' + x.d + ' ' + (PAL[norm(x.n)] || '')) }; });
+    return L.map(function (x) { return { t: x.n, s: x.d, h: x.u === '#falar' ? '#falar' : x.u ? url(x.u) : BASE, k: norm(x.n + ' ' + x.d + ' ' + (PAL[norm(x.n)] || '')) }; });
   }
   var DADOS = null, WPC = {};
   function carregaDados() {
@@ -277,6 +278,40 @@
   }
   inp.addEventListener('input', function () { clearTimeout(tw); tw = setTimeout(corre, 200); });
   sr.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); var a1 = rs.querySelector('.iddm-ri'); if (a1) a1.click(); else corre(); });
+
+  /* ---------- Falar com a idD: janela com o formulário (página escondida com WPForms) ---------- */
+  var FALAR = BASE + 'falar-com-a-idd/';
+  var fl = document.createElement('div'); fl.className = 'iddm-fl'; fl.hidden = true;
+  fl.innerHTML = '<div class="iddm-fl-bg" data-flx></div><div class="iddm-fl-d" role="dialog" aria-modal="true" aria-labelledby="iddm-fl-t">' +
+    '<div class="iddm-fl-hd"><span class="iddm-fl-ey">idD Portugal Defence</span><h2 id="iddm-fl-t">Falar com a idD</h2><p>Escolha o assunto e deixe a sua mensagem. Respondemos por e-mail.</p>' +
+    '<button type="button" class="iddm-fl-x" data-flx aria-label="Fechar">×</button></div>' +
+    '<div class="iddm-fl-b"><div class="iddm-fl-ld">A carregar o formulário…</div><iframe title="Formulário Falar com a idD"></iframe></div></div>';
+  document.body.appendChild(fl);
+  var ifr = fl.querySelector('iframe'), flAnt = null;
+  function falar(on, assunto) {
+    if (on) {
+      flAnt = document.activeElement; fecha(); menuM(false); if (!sr.hidden) pesquisa(false);
+      var src = FALAR + (assunto ? '?assunto=' + encodeURIComponent(assunto) : '');
+      if (ifr.getAttribute('data-src') !== src) { fl.classList.remove('iddm-fl-ok'); ifr.setAttribute('data-src', src); ifr.src = src; }
+      fl.hidden = false; document.documentElement.classList.add('iddm-fllock');
+      setTimeout(function () { fl.querySelector('.iddm-fl-x').focus(); }, 30);
+    } else {
+      fl.hidden = true; document.documentElement.classList.remove('iddm-fllock');
+      if (location.hash === '#falar') history.replaceState(null, '', location.pathname + location.search);
+      if (flAnt && flAnt.focus) flAnt.focus();
+    }
+  }
+  ifr.addEventListener('load', function () { fl.classList.add('iddm-fl-ok'); });
+  window.addEventListener('message', function (e) { if (e.origin !== location.origin || !e.data || !e.data.iddFalar) return; ifr.style.height = Math.max(200, e.data.iddFalar) + 'px'; fl.classList.add('iddm-fl-ok'); });
+  fl.addEventListener('click', function (e) { if (e.target.closest('[data-flx]')) falar(false); });
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-falar], a[href$="#falar"]'); if (!t || fl.contains(t)) return;
+    e.preventDefault(); falar(true, t.getAttribute('data-falar') || '');
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !fl.hidden) falar(false); });
+  window.addEventListener('hashchange', function () { if (location.hash === '#falar') falar(true); });
+  if (location.hash === '#falar' || new URLSearchParams(location.search).has('falar')) falar(true, new URLSearchParams(location.search).get('falar') || '');
+
   (function () { var q0 = new URLSearchParams(location.search).get('s'); if (q0) { inp.value = q0; pesquisa(true); setTimeout(corre, 400); } })();
   box.querySelectorAll('[data-search]').forEach(function (b) { b.addEventListener('click', function () { pesquisa(sr.hidden); }); });
 
