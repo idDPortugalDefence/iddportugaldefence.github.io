@@ -31,7 +31,7 @@ if (c['Diário da República']) {
   const d = c['Diário da República'];
   if (d.naOrigem > 0 && d.lidas === 0) add('Diário da República', 'formato', `Diário da República: o RSS tem ${d.naOrigem} anúncios mas não foi possível ler nenhum. O formato do RSS mudou.`);
   else if (d.naOrigem > 5 && d.lidas < d.naOrigem * 0.8) add('Diário da República', 'parcial', `Diário da República: só foi possível ler ${d.lidas} de ${d.naOrigem} anúncios do RSS (${pc(d.lidas, d.naOrigem)}%).`);
-  if (d.defesa >= 2 && d.detalheFalhou > d.defesa / 2) add('Diário da República', 'detalhe', `Diário da República: não foi possível abrir o detalhe de ${d.detalheFalhou} de ${d.defesa} anúncios da Defesa. A página de detalhe do DR pode ter mudado.`);
+  if (d.detalheFalhou >= 1 && d.detalheFalhou >= d.defesa / 2) add('Diário da República', 'detalhe', `Diário da República: não foi possível abrir o detalhe de ${d.detalheFalhou} de ${d.defesa} anúncios da Defesa. A página de detalhe do DR pode ter mudado.`);
 }
 if (c['NSPA']) {
   const d = c['NSPA'];
