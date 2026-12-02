@@ -164,3 +164,22 @@ html.iddm-slock,html.iddm-slock body{overflow:hidden}
 .iddm-sr input::-webkit-search-cancel-button,.iddm-sr input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
 html.pdx-lock .iddm,html.pde-lock .iddm{visibility:hidden}
 .fusion-builder-row:has(.pdx-dlg:not([hidden])),.fusion-builder-row:has(.pde-dlg:not([hidden])),.fusion-fullwidth:has(.pdx-dlg:not([hidden])),.fusion-fullwidth:has(.pde-dlg:not([hidden])){z-index:100001!important}
+
+button.iddm-btn{border:0;cursor:pointer;font-family:inherit;line-height:1}
+.iddm-fl{position:fixed;inset:0;z-index:100005;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Montserrat,Arial,sans-serif}
+.iddm-fl[hidden]{display:none}
+.iddm-fl-bg{position:absolute;inset:0;background:rgba(15,32,21,.62)}
+.iddm-fl-d{position:relative;width:100%;max-width:640px;max-height:calc(100vh - 48px);display:flex;flex-direction:column;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.iddm-fl-hd{position:relative;flex-shrink:0;padding:26px 64px 24px 30px;color:#fff;background:#2c5e3b}
+.iddm-fl-ey{display:block;font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8cc63f;margin-bottom:6px}
+.iddm-fl-hd h2{margin:0;font-family:Montserrat,Arial,sans-serif;font-size:24px;font-weight:700;line-height:1.2;color:#fff}
+.iddm-fl-hd p{margin:8px 0 0;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.82)}
+.iddm-fl-x{position:absolute;top:18px;right:18px;width:40px;height:40px;border-radius:50%;border:2px solid #8cc63f;background:rgba(0,0,0,.18);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.iddm-fl-x:hover{background:#8cc63f;color:#14301e}
+.iddm-fl-b{position:relative;flex:1;min-height:200px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.iddm-fl-b iframe{display:block;width:100%;height:560px;border:0;opacity:0;transition:opacity .25s}
+.iddm-fl-ok .iddm-fl-b iframe{opacity:1}
+.iddm-fl-ld{position:absolute;top:40px;left:0;right:0;text-align:center;font-size:13px;color:#6b7a70}
+.iddm-fl-ok .iddm-fl-ld{display:none}
+html.iddm-fllock,html.iddm-fllock body{overflow:hidden}
+@media (max-width:600px){.iddm-fl{padding:0;align-items:stretch}.iddm-fl-d{max-width:none;max-height:none;height:100%;border-radius:0}.iddm-fl-hd{padding:22px 60px 20px 20px}.iddm-fl-hd h2{font-size:21px}}
