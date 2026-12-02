@@ -304,7 +304,17 @@
       if (flAnt && flAnt.focus) flAnt.focus();
     }
   }
-  ifr.addEventListener('load', function () { fl.classList.add('iddm-fl-ok'); });
+  ['display:block', 'width:100%', 'max-width:100%', 'min-width:0', 'border:0', 'margin:0', 'padding:0'].forEach(function (d) { var k = d.split(':'); ifr.style.setProperty(k[0], k[1], 'important'); });
+  ifr.addEventListener('load', function () {
+    fl.classList.add('iddm-fl-ok');
+    try {
+      var d = ifr.contentDocument; if (!d || d.getElementById('iddm-fl-fix')) return;
+      var st = d.createElement('style'); st.id = 'iddm-fl-fix';
+      st.textContent = 'html,body{width:100%!important;max-width:100%!important;min-width:0!important;overflow-x:hidden!important;margin:0!important}.idf{position:absolute!important;top:0!important;left:0!important;right:0!important;width:auto!important;max-width:100%!important;margin:0!important}.idf *{max-width:100%!important;box-sizing:border-box!important}';
+      d.head.appendChild(st);
+      var w = d.documentElement.scrollWidth, v = ifr.clientWidth; if (w > v + 2) console.warn('Falar com a idD: formulário mais largo do que a janela', w, v);
+    } catch (er) {}
+  });
   window.addEventListener('message', function (e) { if (e.origin !== location.origin || !e.data || !e.data.iddFalar) return; ifr.style.height = Math.max(200, e.data.iddFalar) + 'px'; fl.classList.add('iddm-fl-ok'); });
   fl.addEventListener('click', function (e) { if (e.target.closest('[data-flx]')) falar(false); });
   document.addEventListener('click', function (e) {
