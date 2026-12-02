@@ -2,11 +2,12 @@
   if (document.querySelector('.iddm')) return;
   var GH = 'https://iddportugaldefence.github.io/';
   var SITE = 'https://www.iddportugal.pt';
-  var FILHAS = ['entidades', 'oportunidades', 'registo', 'legislacao', 'entrar-no-setor', 'numeros', 'noticias', 'agenda'];
+  var FILHAS = ['entidades', 'oportunidades', 'registo', 'legislacao', 'entrar-no-setor', 'marcas-de-qualificacao', 'numeros', 'noticias', 'agenda', 'transparencia', 'falar-com-a-idd'];
 
   /* Base das páginas novas: tudo o que vem antes da primeira página "filha" */
   var seg = location.pathname.replace(/\/+$/, '').split('/'), cut = seg.length;
   for (var i = 1; i < seg.length; i++) if (FILHAS.indexOf(seg[i]) > -1) { cut = i; break; }
+  var pd = seg.indexOf('pd-8k3x7q'); if (pd > -1) cut = pd + 1;
   var BASE = window.IDDM_BASE || (seg.slice(0, cut).join('/') + '/');
 
   function url(u) { if (!u) return ''; return /^(https?:|mailto:)/.test(u) ? u : (u.charAt(0) === '/' ? SITE + u : BASE + u); }
