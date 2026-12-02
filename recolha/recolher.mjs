@@ -61,16 +61,29 @@ async function drDireto() {
     const nr = sc.find(c => c.startsWith('nr2Users='));
     if (nr) { const m = decodeURIComponent(nr.split(';')[0].slice(9)).match(/crf=([^;]+)/); if (m) tok = m[1]; }
   } catch (e) {}
+  // Versões da API do site do DR (mudam quando o DR publica uma nova versão do site): lê as atuais, com as antigas como reserva.
+  let modV = 'AFPBEWM7W0l5DYC7iaLqbw', apiV = 'B3l5BYZxaLmWUxGR3tmKGw';
+  const H = { 'User-Agent': UA, Cookie: cookie };
+  try { const v = await (await fetch(base + '/dr/moduleservices/moduleversioninfo?' + Date.now(), { headers: H })).json(); if (v && v.versionToken) modV = v.versionToken; } catch (e) {}
+  try {
+    let q = '';
+    try { const mi = await (await fetch(base + '/dr/moduleservices/moduleinfo?' + modV, { headers: H })).json(); const u = (mi.manifest || {}).urlVersions || {}; q = u['/dr/scripts/dr.Legislacao_Conteudos.Conteudo_Detalhe.mvc.js'] || ''; } catch (e) {}
+    const js = await (await fetch(base + '/dr/scripts/dr.Legislacao_Conteudos.Conteudo_Detalhe.mvc.js' + q, { headers: H })).text();
+    const m = js.match(/Conteudo_Detalhe\/DataActionGetAllConteudoDetalheData",\s*"([^"]{10,40})"/);
+    if (m) apiV = m[1];
+  } catch (e) {}
+  CAPTURA['Diário da República'].versoes = modV + ' / ' + apiV;
   const out = [];
   for (const it of itens) {
     const key = (it.link.match(/\/([^/]+)$/) || [])[1] || '';
-    const corpo = { versionInfo: { moduleVersion: 'AFPBEWM7W0l5DYC7iaLqbw', apiVersion: 'B3l5BYZxaLmWUxGR3tmKGw' }, viewName: 'Legislacao_Conteudos.Conteudo_Detalhe',
+    const corpo = { versionInfo: { moduleVersion: modV, apiVersion: apiV }, viewName: 'Legislacao_Conteudos.Conteudo_Detalhe',
       screenData: { variables: { ParteIdAux: '0', Pesquisa: '', Comes: '', Tipo: 'anuncio-procedimento', _tipoInDataFetchStatus: 1, Key: key, _keyInDataFetchStatus: 1, ParteId: '', _parteIdInDataFetchStatus: 1 } }, clientVariables: {} };
     try {
       const d = await fetch(base + '/dr/screenservices/dr/Legislacao_Conteudos/Conteudo_Detalhe/DataActionGetAllConteudoDetalheData', {
         method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/json; charset=UTF-8', Accept: 'application/json', 'x-csrftoken': tok, 'outsystems-locale': 'pt-PT', Cookie: cookie }, body: JSON.stringify(corpo) });
-      if (!d.ok) { CAPTURA['Diário da República'].detalheFalhou++; continue; }
-      const c = ((await d.json()).data || {}).DetalheConteudo || {};
+      if (!d.ok) { CAPTURA['Diário da República'].detalheFalhou++; CAPTURA['Diário da República'].erro = 'HTTP ' + d.status; continue; }
+      const dj = await d.json(); const c = (dj.data || {}).DetalheConteudo || {};
+      if (!c.Texto) CAPTURA['Diário da República'].erro = JSON.stringify(dj.exception || dj.versionInfo || {}).slice(0, 200);
       if (!c.Texto) { CAPTURA['Diário da República'].detalheFalhou++; continue; }
       out.push({ link: it.link, entidade: c.Emissor || '', designacao_contrato: c.Sumario || '', detalhes_completos: c.Texto, pdf: c.URL_PDF || '' });
     } catch (e) { CAPTURA['Diário da República'].detalheFalhou++; }
