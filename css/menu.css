@@ -183,3 +183,6 @@ button.iddm-btn{border:0;cursor:pointer;font-family:inherit;line-height:1}
 .iddm-fl-ok .iddm-fl-ld{display:none}
 html.iddm-fllock,html.iddm-fllock body{overflow:hidden}
 @media (max-width:600px){.iddm-fl{padding:0;align-items:stretch}.iddm-fl-d{max-width:none;max-height:none;height:100%;border-radius:0}.iddm-fl-hd{padding:22px 60px 20px 20px}.iddm-fl-hd h2{font-size:21px}}
+.iddm-fl-d,.iddm-fl-b{min-width:0;box-sizing:border-box}
+.iddm-fl-b iframe{width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;padding:0!important;position:static!important}
+.iddm-fl-b .fluid-width-video-wrapper{padding:0!important;width:100%!important}
