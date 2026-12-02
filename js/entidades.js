@@ -255,6 +255,8 @@
     var box = document.getElementById('pde-print'); if (!box) { box = document.createElement('div'); box.id = 'pde-print'; document.body.appendChild(box); }
     var queroIx = OPT.idx && L.length > 1;
     box.innerHTML = h + '<div data-ixslot></div><section class="cp-list">' + itens.join('') + '</section>' + cauda;
+    box.style.cssText = 'display:block;position:absolute;left:-30000px;top:0;width:180mm;visibility:hidden'; void box.offsetHeight;
+    var fontes = document.fonts ? Promise.all(['300', '400', '500', '600', '700', '800'].map(function (w) { return document.fonts.load(w + ' 12px Montserrat').catch(function () {}); })).then(function () { return document.fonts.ready; }) : null;
     var imgs = Array.prototype.slice.call(box.querySelectorAll('img')), bgs = [];
     Array.prototype.forEach.call(box.querySelectorAll('[style*="background-image"]'), function (el) { var m = el.getAttribute('style').match(/url\('([^']+)'\)/); if (m) bgs.push(m[1]); });
     var espera = imgs.map(function (im) { return im.complete ? 1 : new Promise(function (r) { im.onload = im.onerror = r; }); }).concat(bgs.map(function (u) { return new Promise(function (r) { var i2 = new Image(); i2.onload = i2.onerror = r; i2.src = u; }); }));
@@ -263,7 +265,7 @@
     ov.style.display = 'flex'; pinta();
     espera = espera.map(function (x) { return Promise.resolve(x).then(function () { feitos++; pinta(); }); });
     var limite = new Promise(function (r) { setTimeout(r, 12000); });
-    Promise.all([rodape(), document.fonts && document.fonts.ready, Promise.race([Promise.all(espera), limite])]).then(function (res) {
+    Promise.all([rodape(), fontes, Promise.race([Promise.all(espera), limite])]).then(function (res) {
       ov.style.display = 'none';
       paginar(box, IX, queroIx, (OPT.num ? 1 : 0) + (OPT.grp ? 1 : 0));
       var lg = res[0], st = document.getElementById('pde-print-st');
@@ -280,7 +282,7 @@
     });
   }
   function paginar(box, IX, queroIx, extra) {
-    var MM = 96 / 25.4, H = (297 - 16 - 18) * MM - 16;
+    var MM = 96 / 25.4, H = (297 - 16 - 18) * MM * 0.95 - 16;
     box.style.cssText = 'display:block;position:absolute;left:-30000px;top:0;width:180mm;visibility:hidden';
     var alt = function (el) { var c = getComputedStyle(el); return el.getBoundingClientRect().height + parseFloat(c.marginTop) + parseFloat(c.marginBottom); };
     var us = Array.prototype.slice.call(box.querySelectorAll('.cp-list > .fx-u')), pag = [], cur = 0, p = 0;
