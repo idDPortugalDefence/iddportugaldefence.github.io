@@ -46,6 +46,7 @@
       it: [
         { n: 'Entidades', d: 'Empresas, I&D, academia e associações, com mapa', u: 'entidades/', ic: 'fabrica' },
         { n: 'Entrar no setor', d: 'Licenciamento, credenciação e primeiros passos', u: 'entrar-no-setor/', ic: 'seta' },
+        { n: 'Marcas de Qualificação', d: 'Exército e Marinha: candidatura e produtos qualificados', u: 'marcas-de-qualificacao/', ic: 'seta' },
         { n: 'Legislação', d: 'Enquadramento legal e fontes oficiais', u: 'legislacao/', ic: 'lei' },
         { n: 'Números e estudos', d: 'A indústria em dados', u: 'numeros/', ic: 'grafico' }
       ],
@@ -205,6 +206,7 @@
     'agencias, programas e guias': 'nato ue nfdi diana guia guias procurement como concorrer agencias programas',
     'noticias': 'novidades imprensa atividade',
     'agenda': 'eventos feiras conferencias missoes pavilhao',
+    'marcas de qualificacao': 'army tested combat proven navy tested navy mission proved selo selos qualificacao qualificado produtos qualificados exercito marinha ramos',
     'falar com a idd': 'contacto contactos contactar pergunta duvida mensagem ajuda apoio email telefone',
     'registar entidade': 'registar registo entidade inscrever aparecer atualizar dados formulario'
   };
