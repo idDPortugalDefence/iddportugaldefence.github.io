@@ -184,7 +184,7 @@
     var k = S.tab, F = FONTES[k];
     $('[data-como]').innerHTML = '<button type="button" class="pdx-como-h" data-comot aria-expanded="' + !COMOF + '"><span><b>Como participar</b><small>' + esc(F.nome) + ' · ' + esc(F.sub) + '</small></span><i>' + (COMOF ? 'Mostrar' : 'Esconder') + '</i></button>' +
       (COMOF ? '' : '<ol class="pdx-como-l">' + COMO[k].map(function (t, i) { return '<li><span>' + (i + 1) + '</span>' + esc(t) + '</li>'; }).join('') + '</ol>' +
-        (k === 'nato' ? '<a class="pdx-como-a" href="' + GUIA_NATO + '" target="_blank" rel="noopener">Guia da idD de participação em concursos NATO ↗</a>' : ''));
+        (k === 'nato' ? '<a class="pdx-como-a" href="' + GUIA_NATO + '" target="_blank" rel="noopener">Guia da idD de participação em concursos NATO ↗</a>' : '') + (k === 'nacionais' ? '<a class="pdx-como-a" href="' + location.pathname.replace(/oportunidades\/?$/, '') + 'marcas-de-qualificacao/">Tem produtos para o Exército ou a Marinha? Conheça as Marcas de Qualificação →</a>' : ''));
   }
   function render() {
     renderComo();
