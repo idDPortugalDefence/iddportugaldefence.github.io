@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T02:19:49.730Z",
+ "gerado": "2026-12-02T05:15:51.546Z",
  "tipoUsado": "0",
  "total": 1428,
  "entidades": {
@@ -28,6 +28,8 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 7,
+  "Europäische Kommission, Gemeinsame Forschungsstelle (JRC)": 25,
   "Fusion for Energy(F4E)": 5,
   "European Commission, DG COMM - Communication": 30,
   "European Union Agency for the Space Programme": 18,
@@ -35,7 +37,7 @@
   "Europäische Kommission, DG COMM - Communication": 8,
   "European Union Agency for Asylum": 16,
   "European Commission, Publications Office": 3,
-  "European Commission, INTPA - International Partnerships": 14,
+  "European Commission, INTPA - International Partnerships": 12,
   "Commission européenne, OIB - Office for Infrastructure and Logistics in Brussels": 13,
   "Cour de justice de l’Union européenne": 12,
   "European Parliament, SG - Directorate-General for Parliamentary Research Services": 1,
@@ -49,7 +51,6 @@
   "Commissione europea, OIB - Office for Infrastructure and Logistics in Brussels": 8,
   "European Commission, DG DEFIS - Defence Industry and Space": 3,
   "European Centre for Disease Prevention and Control": 10,
-  "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 6,
   "European Union Drugs Agency": 2,
   "European Union Intellectual Property Office": 15,
   "European External Action Service (EEAS)": 12,
@@ -59,7 +60,6 @@
   "European Fisheries Control Agency (EFCA)": 2,
   "European Commission, FPI - Service for Foreign Policy Instruments": 6,
   "European Commission, ENEST - Enlargement and Eastern Neighbourhood": 2,
-  "Europäische Kommission, Gemeinsame Forschungsstelle (JRC)": 24,
   "European Border and Coast Guard Agency (FRONTEX)": 30,
   "European Union Agency for Cybersecurity (ENISA)": 2,
   "European Union Agency for Law Enforcement Cooperation": 2,
@@ -292,6 +292,357 @@
  "exemplos": [
   {
    "apiVersion": "2.159",
+   "reference": "81a86407-8937-495a-9684-5d92aad7a65d-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/81a86407-8937-495a-9684-5d92aad7a65d-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES",
+   "weight": 0,
+   "groupById": "1",
+   "content": "TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES",
+   "accessRestriction": false,
+   "checksum": "CE5423D4DA66E90ED6DCE3CB3F892E6B6719F60285817760F9985E45834ADE31",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-02T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352526"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-16T00:00:00\",\"documentPublicationID\":\"090166e537cc7ece\",\"sortKey\":\"00006\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"06. Annex IV-statements-ipr-EC-EMPL2026OP0012_VT2026016_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537cbd57b\",\"attachmentID\":\"090166e537cc7ece\",\"publicationDate\":\"2026-12-02T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"06. Annex IV-statements-ipr-EC-EMPL2026OP0012 VT2026016\"},{\"considerChangedUntilDate\":\"2026-12-16T00:00:00\",\"documentPublicationID\":\"090166e537cc7ecf\",\"sortKey\":\"00007\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"07. Appendix-2-Security-EC-EMPL2026OP0012_VT2026016_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537cbd57b\",\"attachmentID\":\"090166e537cc7ecf\",\"publicationDate\":\"2026-12-02T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"07. Appendix-2-Security-EC-EMPL2026OP0012 VT2026016\"},{\"considerChangedUntilDate\":\"2026-12-16T00:00:00\",\"documentPublicationID\":\"090166e537cd0591\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to tender (request for offer)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"01. Invitation_to_tender_VT2026016 Large Scale Impact Assess_EC-EMPL2026OP0012 (1)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537ccfce5\",\"attachmentID\":\"090166e537cd0591\",\"publicationDate\":\"2026-12-02T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"NS\",\"documentTitle\":\"01. Invitation to tender VT2026016 Large Scale Impact Assess EC-EMPL2026OP0012 (1)\"},{\"considerChangedUntilDate\":\"2026-12-16T00:00:00\",\"documentPublicationID\":\"090166e537cf2406\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"02. Tender Specifications_VT2026016 Large Scale Impact Assess_EC-EMPL2026OP0012_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537cf24c0\",\"attachmentID\":\"090166e537cf2406\",\"publicationDate\":\"2026-12-02T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"02. Tender Specifications VT2026016 Large Scale Impact Assess EC-EMPL2026OP0012\"},{\"considerChangedUntilDate\":\"2026-12-16T00:00:00\",\"documentPublicationID\":\"090166e537cc7ecc\",\"sortKey\":\"00004\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"04. Draft_Contract_EC-EMPL2026OP0012_VT2026016_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537cbd57b\",\"attachmentID\":\"090166e537cc7ecc\",\"publicationDate\":\"2026-12-02T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"04. Draft Contract EC-EMPL2026OP0012 VT2026016\"},{\"considerChangedUntilDate\":\"2026-12-16T00:00:00\",\"documentPublicationID\":\"090166e537cc7ecd\",\"sortKey\":\"00005\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"05. Annex III-vat-EC-EMPL2026OP0012_VT2026016_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537cbd57b\",\"attachmentID\":\"090166e537cc7ecd\",\"publicationDate\":\"2026-12-02T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"05. Annex III-vat-EC-EMPL2026OP0012 VT2026016\"},{\"considerChangedUntilDate\":\"2026-12-16T00:00:00\",\"documentPublicationID\":\"090166e5375fbd96\",\"sortKey\":\"00003\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"03. DoH-tenders_VT2026016 Large Scale Impact Assess_EC-EMPL2026OP0012_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5375ef3e5\",\"attachmentID\":\"090166e5375fbd96\",\"publicationDate\":\"2026-12-02T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"03. DoH-tenders VT2026016 Large Scale Impact Assess EC-EMPL2026OP0012\"}]}"
+    ],
+    "callIdentifier": [
+     "EC-EMPL/2026/OP/0012"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "81a86407-8937-495a-9684-5d92aad7a65d-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-01-18T16:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-01-18T16:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/81a86407-8937-495a-9684-5d92aad7a65d-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-02T05:01:20.217+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "79315000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"79315000\"}"
+    ],
+    "startDate": [
+     "2026-12-02T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-01-22T10:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The general objective of this contract is to produce robust, large-scale, and policy-relevant evidence on the social and economic impact of EaSI and InvestEU financial instruments at the level of final beneficiaries (individuals supported through microfinance and social enterprises supported through dedicated financing) across all participating EU Member States.\n\nThe contractor shall design, implement, and deliver a comprehensive large-scale impact assessment covering the EaSI financial instruments (2014-2020) and the InvestEU Social Investment and Skills Window (2021-2027)."
+    ],
+    "title": [
+     "TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES"
+    ],
+    "esST_checksum": [
+     "CE5423D4DA66E90ED6DCE3CB3F892E6B6719F60285817760F9985E45834ADE31"
+    ],
+    "cftId": [
+     "81a86407-8937-495a-9684-5d92aad7a65d-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "81a86407-8937-495a-9684-5d92aad7a65d-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Brussels"
+    ],
+    "cftEstimatedTotalProcedureValue": [],
+    "cftContractNoticeLink": [
+     "[\"838891-2026\",\"234/2026\",\"2026-12-02T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "caName": [
+     "TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-02T05:01:20.229+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-02T05:01:20.229+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/81a86407-8937-495a-9684-5d92aad7a65d-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"9\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=81a86407-8937-495a-9684-5d92aad7a65d\"},\"fundingProgramCode\":\"eu-funds\",\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-22+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-18+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-08+01:00\",\"endTime\":\"2027-01-08+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-EMPL/2026/OP/0012\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79315000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":12},\"procurementTypeCode\":\"services\",\"name\":\"TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES\",\"description\":\"The general objective of this contract is to produce robust, large-scale, and policy-relevant evidence on the social and economic impact of EaSI and InvestEU financial instruments at the level of final beneficiaries (individuals supported through microfinance and social enterprises supported through dedicated financing) across all participating EU Member States.\\n\\nThe contractor shall design, implement, and deliver a comprehensive large-scale impact assessment covering the EaSI financial instruments (2014-2020) and the InvestEU Social Investment and Skills Window (2021-2027).\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Commission, DG EMPL - Employment, Social Affairs and Inclusion\",\"link\":\"http://ec.europa.eu/info/departments/employment-social-affairs-and-inclusion_en\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-02T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": []
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/81a86407-8937-495a-9684-5d92aad7a65d-CN"
+  },
+  {
+   "apiVersion": "2.159",
+   "reference": "648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M:  isoliert und erdbebensicher",
+   "weight": 0,
+   "groupById": "2",
+   "content": "Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M:  isoliert und erdbebensicher",
+   "accessRestriction": false,
+   "checksum": "4A9003DC61C70D98875857309508AF9CBD2FA18E28B8FAB18A007783DC070E91",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-02T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352548"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095501"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{}"
+    ],
+    "callIdentifier": [
+     "EC-JRC/KRU/2027/OP/0005-PIN"
+    ],
+    "cftSubmissionsAllowed": [
+     "false"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [],
+    "cftCorrigendaList": [],
+    "closingDate": [],
+    "es_Combine": [
+     "2"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-02T05:01:26.999+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "51700000",
+     "44000000",
+     "44111520",
+     "45324000",
+     "45223210"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"45223210\"}"
+    ],
+    "startDate": [
+     "2026-12-02T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094501"
+    ],
+    "procedureType": [
+     "47396222"
+    ],
+    "sortStatus": [
+     "2"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "In den Verteilergängen von Flügel M wird eine schwere Stahlunterkonstruktion an der Rohdecke abgehängt. Sie dient als Tragkonstruktion für eine Brandschutzunterdecke, die gesondert ausgeschrieben und zu einem späteren Zeitpunkt montiert wird. Die Stahlunterkonstruktion muss die geltenden funktionalen Sicherheitsanforderungen erfüllen, insbesondere die Anforderungen an den Feuerwiderstand und die Erdbebensicherheit. Diese Ausschreibung umfasst auch die Bekleidung der Stahlunterkonstruktion mit Gipsbrandschutzplatten, damit die Stahlunterkonstruktion den geforderten Feuerwiderstand erreicht."
+    ],
+    "title": [
+     "Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M:  isoliert und erdbebensicher"
+    ],
+    "esST_checksum": [
+     "4A9003DC61C70D98875857309508AF9CBD2FA18E28B8FAB18A007783DC070E91"
+    ],
+    "cftId": [
+     "648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Berlin"
+    ],
+    "cftEstimatedTotalProcedureValue": [],
+    "cftContractNoticeLink": [
+     "[\"837162-2026\",\"234/2026\",\"2026-12-02T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095501"
+    ],
+    "caName": [
+     "Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M:  isoliert und erdbebensicher"
+    ],
+    "cftPlannedDate": [
+     "26/01/2027"
+    ],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-02T05:01:27.007+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-02T05:01:27.007+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"45223210\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":36},\"procurementTypeCode\":\"works\",\"name\":\"Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M:  isoliert und erdbebensicher\",\"description\":\"In den Verteilergängen von Flügel M wird eine schwere Stahlunterkonstruktion an der Rohdecke abgehängt. Sie dient als Tragkonstruktion für eine Brandschutzunterdecke, die gesondert ausgeschrieben und zu einem späteren Zeitpunkt montiert wird. Die Stahlunterkonstruktion muss die geltenden funktionalen Sicherheitsanforderungen erfüllen, insbesondere die Anforderungen an den Feuerwiderstand und die Erdbebensicherheit. Diese Ausschreibung umfasst auch die Bekleidung der Stahlunterkonstruktion mit Gipsbrandschutzplatten, damit die Stahlunterkonstruktion den geforderten Feuerwiderstand erreicht.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"44000000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"44111520\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"45324000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"51700000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"Europäische Kommission, Gemeinsame Forschungsstelle (JRC)\",\"link\":\"https://ec.europa.eu/jrc/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-02T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": []
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M:  isoliert und erdbebensicher. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN"
+  },
+  {
+   "apiVersion": "2.159",
    "reference": "887a61b-ab73-40c0-b863-5185c95c19a5F4Een",
    "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
    "contentType": "text/plain",
@@ -407,368 +758,6 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Supply of the Injector for IFMIF - DONES . Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-  },
-  {
-   "apiVersion": "2.159",
-   "reference": "72059eab-2229-42cc-a3e0-5119b5da320f-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/72059eab-2229-42cc-a3e0-5119b5da320f-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Cleaning and waste management services in House of Europe, Copenhagen, Denmark",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Cleaning and waste management services in House of Europe, Copenhagen, Denmark",
-   "accessRestriction": false,
-   "checksum": "DC27C81F13421DA83CBD46C7D7B0536E84CD31013D7359B00F5EDB5E8AE901F5",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352316"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8f271\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"5. Annex 9 Service manual for Europa Experience equipment_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8f271\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"5. Annex 9 Service manual for Europa Experience equipment\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8f282\",\"sortKey\":\"00002\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"4. Annex 6 Financial offer form_CPH Cleaning_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8f282\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"4. Annex 6 Financial offer form CPH Cleaning\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8f283\",\"sortKey\":\"00003\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"6. Annex 10 Overview of premises VS_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8f283\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"6. Annex 10 Overview of premises VS\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8f5e3\",\"sortKey\":\"00004\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"3. Annex 2 Declaration-of-honour-tenders_Cleaning services Denmark_EC-COMMCPH2026OP0459_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8f5e3\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"3. Annex 2 Declaration-of-honour-tenders Cleaning services Denmark EC-COMMCPH2026OP0459\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8fcdc\",\"sortKey\":\"00005\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"8. Appendix 2 to FWC Security requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8fcdc\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"8. Appendix 2 to FWC Security requirements\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b8fd8c\",\"sortKey\":\"00006\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"7. Draft_Service_FWC_EC-COMMCPH2026OP0459_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b8fd8c\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"7. Draft Service FWC EC-COMMCPH2026OP0459\"},{\"considerChangedUntilDate\":\"2026-12-15T00:00:00\",\"documentPublicationID\":\"090166e537b9a0c8\",\"sortKey\":\"00007\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2. Tender Specifications_EC-COMM-CPH-2026-OP-000459_Cleaning services_HoE Copenhagen_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537b8eb8e\",\"attachmentID\":\"090166e537b9a0c8\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-01T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2. Tender Specifications EC-COMM-CPH-2026-OP-000459 Cleaning services HoE Copenhagen\"}]}"
-    ],
-    "callIdentifier": [
-     "EC-COMM/CPH/2026/OP/0459"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "72059eab-2229-42cc-a3e0-5119b5da320f-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-01-20T17:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-01-20T17:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/72059eab-2229-42cc-a3e0-5119b5da320f-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-01T05:02:12.879+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "90910000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"90910000\"}"
-    ],
-    "startDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-01-21T14:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Renewal of cleaning services FWC"
-    ],
-    "title": [
-     "Cleaning and waste management services in House of Europe, Copenhagen, Denmark"
-    ],
-    "esST_checksum": [
-     "DC27C81F13421DA83CBD46C7D7B0536E84CD31013D7359B00F5EDB5E8AE901F5"
-    ],
-    "cftId": [
-     "72059eab-2229-42cc-a3e0-5119b5da320f-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "72059eab-2229-42cc-a3e0-5119b5da320f-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Copenhagen"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "600000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"833355-2026\",\"233/2026\",\"2026-12-01T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "600000"
-    ],
-    "caName": [
-     "Cleaning and waste management services in House of Europe, Copenhagen, Denmark"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-01T05:02:12.893+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-01T05:02:12.893+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/72059eab-2229-42cc-a3e0-5119b5da320f-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=72059eab-2229-42cc-a3e0-5119b5da320f\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-COMM/CPH/2026/OP/0459\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"90910000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":600000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Cleaning and waste management services in House of Europe, Copenhagen, Denmark\",\"description\":\"Renewal of cleaning services FWC\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-21+01:00\",\"occurrenceTime\":\"14:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"17:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-12+01:00\",\"endTime\":\"2027-01-12+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, DG COMM - Communication\",\"link\":\"https://ec.europa.eu/info/departments/communication_en\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-01T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Cleaning and waste management services in House of Europe, Copenhagen, Denmark. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/72059eab-2229-42cc-a3e0-5119b5da320f-CN"
-  },
-  {
-   "apiVersion": "2.159",
-   "reference": "f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)",
-   "weight": 0,
-   "groupById": "2",
-   "content": "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)",
-   "accessRestriction": false,
-   "checksum": "6364B105E3767D62209448EA5BFDDAD71AE869AD6A45EA561D619FC7D0645E6F",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352460"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{}"
-    ],
-    "callIdentifier": [
-     "EUSPA/PRG/2027/OP/0004-PIN"
-    ],
-    "cftSubmissionsAllowed": [
-     "false"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "2"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-01T05:02:00.274+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "38112100",
-     "72222300"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"72222300\"}"
-    ],
-    "startDate": [
-     "2026-12-01T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "procedureType": [
-     "47396222"
-    ],
-    "sortStatus": [
-     "2"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "The aim of the contract is to evaluate the conditions under which Machine Learning (ML)-based algorithms/platforms can enhance EGNSS service provision, including operations and maintenance, by improving decision-making and planning processes through the development and validation of a Machine Learning (ML) prototype."
-    ],
-    "title": [
-     "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)"
-    ],
-    "esST_checksum": [
-     "6364B105E3767D62209448EA5BFDDAD71AE869AD6A45EA561D619FC7D0645E6F"
-    ],
-    "cftId": [
-     "f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Prague"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "1000000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"833739-2026\",\"233/2026\",\"2026-12-01T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "1000000"
-    ],
-    "caName": [
-     "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)"
-    ],
-    "cftPlannedDate": [
-     "04/05/2027"
-    ],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-01T05:02:00.281+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-01T05:02:00.281+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"72222300\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":36},\"procurementTypeCode\":\"services\",\"name\":\"EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS)\",\"description\":\"The aim of the contract is to evaluate the conditions under which Machine Learning (ML)-based algorithms/platforms can enhance EGNSS service provision, including operations and maintenance, by improving decision-making and planning processes through the development and validation of a Machine Learning (ML) prototype.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"38112100\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Union Agency for the Space Programme\",\"link\":\"https://www.euspa.europa.eu/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-01T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "EUSPA/OP/37/26 - Machine Learning prototype for EGNOS and Galileo Operations and Service Provision (COMPASS). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f9f8a0f2-a665-4438-9c54-62e98d9b756f-PIN"
   }
  ]
 }
