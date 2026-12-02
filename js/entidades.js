@@ -242,7 +242,7 @@
       IX.push({ e: e, letra: letra, nova: nova, loc: e.concelho || e.distrito || '', doms: dnomes(e).join(', ') });
       var d = e.descricao || e.resumo;
       var doms = DOMS.map(function (dd) { var on = e.dominios.indexOf(dd.id) > -1; return '<span class="fx-dt' + (on ? ' on' : '') + '">' + svg(dd.ic) + '<em>' + DCUR[dd.id] + '</em></span>'; }).join('');
-      return '<div class="fx-u">' + div + '<article class="fx' + ((d || '').length < 1300 ? ' fx-short' : '') + '">' +
+      return '<div class="fx-u">' + div + '<article id="fx-' + e.id + '" class="fx' + ((d || '').length < 1300 ? ' fx-short' : '') + '">' +
         '<div class="fx-hd"><div class="fx-lg">' + (e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<b>' + esc(inic(e.curto)) + '</b>') + '</div>' +
           '<div class="fx-ttl"><span>' + esc(e.tag) + (part(e) ? ' <em>Grupo idD · ' + pct(e.pctIdD) + '</em>' : '') + '</span><h2>' + esc(e.nome) + '</h2></div><div class="fx-dts">' + doms + '</div></div>' +
         '<p class="fx-p' + (d ? '' : ' nd') + '">' + esc(d || 'Descrição não disponível.') + '</p>' +
@@ -296,7 +296,7 @@
     var slot = box.querySelector('[data-ixslot]');
     if (!queroIx) { slot.remove(); box.style.cssText = ''; return; }
     var item = function (x, n) {
-      return (x.nova ? '<div class="ix-l"><span>' + x.letra + (x.cont ? ' <small>(cont.)</small>' : '') + '</span></div>' : '') + '<a class="ix-r" href="#"><span class="ix-n"><b>' + esc(x.e.nome) + '</b><small>' + esc([x.loc, x.doms].filter(Boolean).join(' · ')) + '</small></span><i></i><em>' + (n == null ? '000' : n) + '</em></a>';
+      return (x.nova ? '<div class="ix-l"><span>' + x.letra + (x.cont ? ' <small>(cont.)</small>' : '') + '</span></div>' : '') + '<a class="ix-r" href="#fx-' + x.e.id + '"><span class="ix-n"><b>' + esc(x.e.nome) + '</b><small>' + esc([x.loc, x.doms].filter(Boolean).join(' · ')) + '</small></span><i></i><em>' + (n == null ? '000' : n) + '</em></a>';
     };
     var cab = '<header class="ix-hd"><span class="ix-ey">Índice</span><h2>Entidades <b>neste catálogo</b></h2><p>' + IX.length + ' entidades por ordem alfabética, com o número da página de cada ficha.</p></header>';
     var RL = 7, RR = 8.6, HP = 259, pgs = [[[]]], col = 0, c = 0, cap = HP - 34;
