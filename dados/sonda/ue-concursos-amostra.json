@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T13:19:01.906Z",
+ "gerado": "2026-12-02T16:27:53.822Z",
  "tipoUsado": "0",
  "total": 1426,
  "entidades": {
@@ -30,6 +30,7 @@
   "138": 35,
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 7,
   "Europäische Kommission, Gemeinsame Forschungsstelle (JRC)": 25,
+  "European Centre for Disease Prevention and Control": 11,
   "Fusion for Energy(F4E)": 5,
   "European Commission, DG COMM - Communication": 30,
   "European Union Agency for the Space Programme": 18,
@@ -50,7 +51,6 @@
   "European Commission, DG AGRI - Agriculture and Rural Development": 2,
   "Commissione europea, OIB - Office for Infrastructure and Logistics in Brussels": 8,
   "European Commission, DG DEFIS - Defence Industry and Space": 3,
-  "European Centre for Disease Prevention and Control": 10,
   "European Union Drugs Agency": 2,
   "European Union Intellectual Property Office": 15,
   "European External Action Service (EEAS)": 12,
@@ -82,7 +82,6 @@
   "European Commission, DG REGIO - Regional and Urban Policy": 8,
   "European Commission, PMO - Office for the Administration and Payment of Individual Entitlements": 3,
   "European Union Agency For Law Enforcement Training": 4,
-  "Translation Centre for the Bodies of the European Union": 2,
   "Clean Hydrogen Joint Undertaking": 1,
   "European Chemicals Agency": 6,
   "European High-Performance Computing Joint Undertaking": 3,
@@ -132,6 +131,7 @@
   "Government of North MacedoniaMinistry of Finance, Central Financing and Contracting Department (CFCD": 2,
   "Europos Komisija, DG COMM - Communication": 4,
   "European Parliament, ITEC - Directorate-General for Innovation and Technological Support": 1,
+  "Translation Centre for the Bodies of the European Union": 1,
   "Community Plant Variety Office": 1,
   "Government of Montenegro, Ministry of Public Works": 1,
   "Európska komisia, DG COMM - Communication": 3,
@@ -291,7 +291,7 @@
  },
  "exemplos": [
   {
-   "apiVersion": "2.159",
+   "apiVersion": "2.160",
    "reference": "81a86407-8937-495a-9684-5d92aad7a65d-CN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/81a86407-8937-495a-9684-5d92aad7a65d-CN",
    "contentType": "text/plain",
@@ -467,7 +467,7 @@
    "citation": "TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/81a86407-8937-495a-9684-5d92aad7a65d-CN"
   },
   {
-   "apiVersion": "2.159",
+   "apiVersion": "2.160",
    "reference": "648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN",
    "contentType": "text/plain",
@@ -642,122 +642,184 @@
    "citation": "Stahlunterkonstruktion für eine Brandschutzunterdecke im Flügel M:  isoliert und erdbebensicher. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/648b2da0-3d58-41ae-9fbe-d91520cbc656-PIN"
   },
   {
-   "apiVersion": "2.159",
-   "reference": "887a61b-ab73-40c0-b863-5185c95c19a5F4Een",
-   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "apiVersion": "2.160",
+   "reference": "2f5111c9-21bd-41ea-a03b-74f0794272da-EXA",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2f5111c9-21bd-41ea-a03b-74f0794272da-EXA",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Supply of the Injector for IFMIF - DONES",
+   "summary": "Development and delivery of Hostile Environment Awareness Training (HEAT) for ECDC",
    "weight": 0,
-   "groupById": "1",
-   "content": "Supply of the Injector for IFMIF - DONES",
+   "groupById": "2",
+   "content": "Development and delivery of Hostile Environment Awareness Training (HEAT) for ECDC",
    "accessRestriction": false,
-   "checksum": "B183C8B5BAC0960FBD5883032F3B39EF7A6E39758767E7AAD77477AA70D77F7C",
+   "checksum": "9426FDC0E8922206A6A57C6A19B5CC89E0E64D35D3E26B369CA632622D09329A",
    "metadata": {
-    "procedureType": [
-     "NEGOTIATED_COMPETITIVE"
-    ],
     "es_SortDate": [
-     "2026-12-01T01:00:00.000+0000"
+     "2026-12-02T00:00:00.000+0000"
     ],
-    "sortStatus": [
-     "1"
+    "cftPartyLegalEntityId": [
+     "47352438"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
     ],
     "contractType": [
-     "31095499"
+     "31095498"
     ],
-    "description": [
-     "This contract is intended for the Design, Manufacturing, Delivery, Installation and Commissioning of an Injector for IFMIF DONES. "
-    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
     "language": [
      "en"
-    ],
-    "title": [
-     "Supply of the Injector for IFMIF - DONES "
     ],
     "type": [
      "0"
     ],
-    "esST_checksum": [
-     "B183C8B5BAC0960FBD5883032F3B39EF7A6E39758767E7AAD77477AA70D77F7C"
-    ],
-    "cftId": [
-     "887a61b-ab73-40c0-b863-5185c95c19a5"
-    ],
-    "esST_FileName": [
-     "file.txt"
+    "cftDocuments": [
+     "{}"
     ],
     "callIdentifier": [
-     "F4E-OPE-2073"
+     "ECDC/2027/MVP/0004-EXA"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
     ],
     "DATASOURCE": [
      "SEDIA"
     ],
-    "REFERENCE": [
-     "887a61b-ab73-40c0-b863-5185c95c19a5F4Een"
-    ],
-    "additionalCpvs": [
-     "[]"
-    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
     "identifier": [
-     "887a61b-ab73-40c0-b863-5185c95c19a5"
-    ],
-    "caName": [
-     "Fusion for Energy(F4E)"
+     "2f5111c9-21bd-41ea-a03b-74f0794272da-EXA"
     ],
     "es_ContentType": [
      "text/plain"
     ],
-    "esDA_FirstIngestDate": [
-     "2026-12-01T12:00:38.673+0100"
-    ],
+    "geographicalZones": [],
     "programmePeriod": [
      "2014 - 2020",
      "2021 - 2027"
     ],
-    "deadlineDate": [
-     "2027-01-20T16:00:00.000+0000"
+    "cftSubscriptionsAllowed": [
+     "true"
     ],
-    "esDA_IngestDate": [
-     "2026-12-01T12:00:38.673+0100"
-    ],
-    "closingDate": [
-     "2027-01-20T16:00:00Z"
-    ],
-    "url": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
+    "deadlineDate": [],
+    "cftCorrigendaList": [],
+    "closingDate": [],
     "es_Combine": [
-     "1"
+     "2"
     ],
     "esST_URL": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "lots": [
-     "[]"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2f5111c9-21bd-41ea-a03b-74f0794272da-EXA"
     ],
     "esDA_QueueDate": [
-     "2026-12-01T12:00:38.659+0100"
+     "2026-12-02T15:28:16.191+0100"
     ],
+    "programmeDivisionProspect": [],
     "mainCpv": [
-     "31643100"
+     "80550000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"31643100\",\"supplementaryCode\":[]}"
+     "{\"mainCode\":\"80550000\"}"
     ],
     "startDate": [
-     "2026-12-01T01:00:00.000+0000"
+     "2026-12-02T00:00:00.000+0000"
     ],
     "status": [
-     "31094502"
+     "31094501"
+    ],
+    "procedureType": [
+     "47396214"
+    ],
+    "sortStatus": [
+     "2"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "RMS/271264 The European Centre for Disease Prevention and Control (ECDC) intends to establish a contract for the provision of Hostile Environment Awareness Training (HEAT) for a maximum duration of four years.\n\nThe procurement responds to a recurring operational need to prepare ECDC staff who may be required to travel or deploy to hostile, fragile or high-risk environments in the context of ECDC activities, including outbreak response, preparedness and response activities, global health cooperation and other missions outside the EU/EEA. The objective is to ensure that relevant staff acquire the knowledge, practical skills and behaviours required to assess and manage personal security risks and operate safely in challenging environments.\n\nThe contractor will be required to provide residential, scenario-based HEAT courses, delivered in English at a suitable training facility within the EU/EEA. Training must comply with the European Security and Defence College (ESDC) HEAT curriculum applicable at the time of delivery and combine theoretical instruction with realistic, practical exercises.\n\nThe curriculum is expected to cover areas such as personal and situational security awareness, travel and journey risk management, field communications, first aid and tactical field care, checkpoints, civil unrest, hostile or violent incidents, conduct after capture, stress management and emergency response. Training should use an experiential adult-learning approach, including practical exercises, simulations, scenarios, structured debriefing and feedback.\n\nThe contract should allow ECDC sufficient flexibility to meet both forecast and unforeseen operational needs. Services may therefore include:\n- individual places for ECDC staff on scheduled open or mixed-cohort HEAT courses;\n- places for small groups of ECDC participants, including participation in mixed cohorts where appropriate;\n- dedicated HEAT courses for ECDC groups, where justified by demand; and\n- HEAT refresher training."
+    ],
+    "title": [
+     "Development and delivery of Hostile Environment Awareness Training (HEAT) for ECDC"
+    ],
+    "esST_checksum": [
+     "9426FDC0E8922206A6A57C6A19B5CC89E0E64D35D3E26B369CA632622D09329A"
+    ],
+    "cftId": [
+     "2f5111c9-21bd-41ea-a03b-74f0794272da-EXA"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "2f5111c9-21bd-41ea-a03b-74f0794272da-EXA"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Stockholm"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "138270   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[null,null]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "138270"
+    ],
+    "caName": [
+     "Development and delivery of Hostile Environment Awareness Training (HEAT) for ECDC"
+    ],
+    "cftPlannedDate": [
+     "2027-01-15+01:00 Europe/Stockholm"
+    ],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-02T15:19:44.134+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-02T15:28:16.199+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2f5111c9-21bd-41ea-a03b-74f0794272da-EXA"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"postAwardProcess\":{},\"tenderRecipientParty\":{},\"fundingProgramCode\":\"eu-funds\",\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80550000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":138270},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Development and delivery of Hostile Environment Awareness Training (HEAT) for ECDC\",\"description\":\"RMS/271264 The European Centre for Disease Prevention and Control (ECDC) intends to establish a contract for the provision of Hostile Environment Awareness Training (HEAT) for a maximum duration of four years.\\n\\nThe procurement responds to a recurring operational need to prepare ECDC staff who may be required to travel or deploy to hostile, fragile or high-risk environments in the context of ECDC activities, including outbreak response, preparedness and response activities, global health cooperation and other missions outside the EU/EEA. The objective is to ensure that relevant staff acquire the knowledge, practical skills and behaviours required to assess and manage personal security risks and operate safely in challenging environments.\\n\\nThe contractor will be required to provide residential, scenario-based HEAT courses, delivered in English at a suitable training facility within the EU/EEA. Training must comply with the European Security and Defence College (ESDC) HEAT curriculum applicable at the time of delivery and combine theoretical instruction with realistic, practical exercises.\\n\\nThe curriculum is expected to cover areas such as personal and situational security awareness, travel and journey risk management, field communications, first aid and tactical field care, checkpoints, civil unrest, hostile or violent incidents, conduct after capture, stress management and emergency response. Training should use an experiential adult-learning approach, including practical exercises, simulations, scenarios, structured debriefing and feedback.\\n\\nThe contract should allow ECDC sufficient flexibility to meet both forecast and unforeseen operational needs. Services may therefore include:\\n- individual places for ECDC staff on scheduled open or mixed-cohort HEAT courses;\\n- places for small groups of ECDC participants, including participation in mixed cohorts where appropriate;\\n- dedicated HEAT courses for ECDC groups, where justified by demand; and\\n- HEAT refresher training.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"PAR-0001\",\"benefittingZones\":[]}]}"
+    ],
+    "cftEXARegistrationDeadline": [
+     "2026-12-31T23:59:59+01:00 Europe/Stockholm"
+    ],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Centre for Disease Prevention and Control\",\"link\":\"https://www.ecdc.europa.eu/en\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-02+01:00 Europe/Brussels"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
     ]
    },
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Supply of the Injector for IFMIF - DONES . Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+   "citation": "Development and delivery of Hostile Environment Awareness Training (HEAT) for ECDC. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2f5111c9-21bd-41ea-a03b-74f0794272da-EXA"
   }
  ]
 }
