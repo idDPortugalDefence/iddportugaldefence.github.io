@@ -349,6 +349,7 @@
     var j = res[0], IM = res[1] || {};
     (j.lista || []).forEach(function (e) { var x = IM[e.id]; if (!x) return; if (!e.logo && x.l) e.logo = x.l; if (!e.foto && x.c) e.foto = x.c; });
     S.lista = (j.lista || []).sort(function (a, b) { return a.curto.localeCompare(b.curto, 'pt'); });
+    var kn = document.querySelector('.pde-hd-k div'); if (kn && kn.querySelector('b')) { kn.querySelector('b').textContent = S.lista.length.toLocaleString('pt-PT'); var ks = kn.querySelector('small'); if (ks) ks.textContent = 'da indústria de Defesa, nesta página'; }
     if (dq) DOMS.forEach(function (d) { if (d.id === dq || norm(d.nome) === norm(dq)) S.dom = [d.id]; });
     render();
     var vq = new URLSearchParams(location.search).get('ver');
