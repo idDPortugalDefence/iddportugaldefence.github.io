@@ -146,6 +146,11 @@
   function cartaoRegisto() {
     return '<a class="pde-c-reg" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/"><span class="pde-c-reg-p">+</span><b>Registe a sua entidade</b><small>Empresas, associações e centros de I&amp;D que trabalham para a Defesa.</small></a>';
   }
+  function fixo(t, fn) {
+    var w = t.closest('.pde-map-wrap'); if (!w) { fn(); return; }
+    var a = w.getBoundingClientRect().top; fn();
+    var d = w.getBoundingClientRect().top - a; if (Math.abs(d) > 1) window.scrollTo({ top: window.scrollY + d, behavior: 'instant' });
+  }
   function render() {
     renderDoms(); renderSets(); renderMap(); renderPanel();
     var L = filtradas();
@@ -311,7 +316,7 @@
     if (t.closest('[data-setclr]')) { S.set = []; S.lim = 0; render(); return; }
     var us = t.closest('[data-unset]'); if (us) { S.set = S.set.filter(function (x) { return x !== us.getAttribute('data-unset'); }); S.lim = 0; render(); return; }
     var u = t.closest('[data-undom]'); if (u) { S.dom = S.dom.filter(function (x) { return x !== u.getAttribute('data-undom'); }); render(); return; }
-    var di = t.closest('[data-dist]'); if (di) { var k = di.getAttribute('data-dist'); S.dist = k && S.dist !== k ? k : null; S.lim = 0; render(); return; }
+    var di = t.closest('[data-dist]'); if (di) { var k = di.getAttribute('data-dist'); S.dist = k && S.dist !== k ? k : null; S.lim = 0; fixo(t, render); return; }
     if (t.closest('[data-ungrp]')) { S.grp = false; S.lim = 0; render(); try { history.replaceState(null, '', location.pathname + location.hash); } catch (x) {} return; }
     if (t.closest('[data-clear]')) { S.grp = false; S.dom = []; S.set = []; S.dist = null; S.q = ''; $('[data-q]').value = ''; render(); return; }
     var pk = t.closest('[data-pick]'); if (pk) { var pid = pk.getAttribute('data-pick'); if (SEL[pid]) delete SEL[pid]; else SEL[pid] = 1; guarda(); render(); return; }
