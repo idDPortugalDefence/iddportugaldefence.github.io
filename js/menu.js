@@ -285,7 +285,7 @@
   fl.innerHTML = '<div class="iddm-fl-bg" data-flx></div><div class="iddm-fl-d" role="dialog" aria-modal="true" aria-labelledby="iddm-fl-t">' +
     '<div class="iddm-fl-hd"><span class="iddm-fl-ey">idD Portugal Defence</span><h2 id="iddm-fl-t">Falar com a idD</h2><p>Escolha o assunto e deixe a sua mensagem. Respondemos por e-mail.</p>' +
     '<button type="button" class="iddm-fl-x" data-flx aria-label="Fechar">×</button></div>' +
-    '<div class="iddm-fl-b"><div class="iddm-fl-ld">A carregar o formulário…</div><iframe title="Formulário Falar com a idD"></iframe></div></div>';
+    '<div class="iddm-fl-b"><div class="iddm-fl-ld">A carregar o formulário…</div><iframe class="fitvidsignore" title="Formulário Falar com a idD" scrolling="no"></iframe></div></div>';
   document.body.appendChild(fl);
   var ifr = fl.querySelector('iframe'), flAnt = null;
   function falar(on, assunto) {
