@@ -291,6 +291,17 @@
     '<div class="iddm-fl-b"><div class="iddm-fl-ld">A carregar o formulário…</div><iframe class="fitvidsignore" title="Formulário Falar com a idD" scrolling="no"></iframe></div></div>';
   document.body.appendChild(fl);
   var ifr = fl.querySelector('iframe'), flAnt = null;
+  /* e-mails geral@ abrem o formulário, com o assunto que faz sentido em cada página */
+  function assuntoDe(t) {
+    var p = location.pathname;
+    if (t.closest('[data-bd="procurar"]')) return 'Procurar empresas';
+    if (/\/registo\//.test(p)) return 'Registo';
+    if (/\/oportunidades\//.test(p)) return 'Oportunidades';
+    if (/\/(entrar-no-setor|legislacao|marcas-de-qualificacao)\//.test(p)) return 'Entrar no setor';
+    if (/\/agenda\//.test(p)) return 'Eventos';
+    if (/\/entidades\//.test(p)) return 'Procurar empresas';
+    return '';
+  }
   function falar(on, assunto) {
     if (on) {
       flAnt = document.activeElement; fecha(); menuM(false); if (!sr.hidden) pesquisa(false);
@@ -318,8 +329,8 @@
   window.addEventListener('message', function (e) { if (e.origin !== location.origin || !e.data || !e.data.iddFalar) return; ifr.style.height = Math.max(200, e.data.iddFalar) + 'px'; fl.classList.add('iddm-fl-ok'); });
   fl.addEventListener('click', function (e) { if (e.target.closest('[data-flx]')) falar(false); });
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-falar], a[href$="#falar"]'); if (!t || fl.contains(t)) return;
-    e.preventDefault(); falar(true, t.getAttribute('data-falar') || '');
+    var t = e.target.closest('[data-falar], a[href$="#falar"], a[href^="mailto:geral@iddportugal.pt"]'); if (!t || fl.contains(t) || t.closest('.wpforms-container')) return;
+    e.preventDefault(); falar(true, t.hasAttribute('data-falar') ? t.getAttribute('data-falar') : /^mailto:/i.test(t.getAttribute('href')) ? assuntoDe(t) : '');
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !fl.hidden) falar(false); });
   window.addEventListener('hashchange', function () { if (location.hash === '#falar') falar(true); });
