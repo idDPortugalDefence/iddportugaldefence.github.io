@@ -258,7 +258,13 @@
     var imgs = Array.prototype.slice.call(box.querySelectorAll('img')), bgs = [];
     Array.prototype.forEach.call(box.querySelectorAll('[style*="background-image"]'), function (el) { var m = el.getAttribute('style').match(/url\('([^']+)'\)/); if (m) bgs.push(m[1]); });
     var espera = imgs.map(function (im) { return im.complete ? 1 : new Promise(function (r) { im.onload = im.onerror = r; }); }).concat(bgs.map(function (u) { return new Promise(function (r) { var i2 = new Image(); i2.onload = i2.onerror = r; i2.src = u; }); }));
-    Promise.all([rodape(), document.fonts && document.fonts.ready].concat(espera)).then(function (res) {
+    var ov = document.getElementById('pde-prep'); if (!ov) { ov = document.createElement('div'); ov.id = 'pde-prep'; ov.setAttribute('role', 'status'); ov.style.cssText = 'position:fixed;inset:0;z-index:100002;display:flex;align-items:center;justify-content:center;background:rgba(20,48,30,.55);font:600 15px Montserrat,Arial,sans-serif;color:#1d4229'; document.body.appendChild(ov); }
+    var tot = espera.length, feitos = 0, pinta = function () { ov.innerHTML = '<div style="background:#fff;border-radius:10px;padding:26px 34px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.25);min-width:260px">A preparar o catálogo…<div style="margin-top:12px;height:6px;border-radius:3px;background:#e6ece7;overflow:hidden"><i style="display:block;height:100%;width:' + Math.round(100 * feitos / Math.max(tot, 1)) + '%;background:#8cc63f;transition:width .2s"></i></div><small style="display:block;margin-top:10px;font-weight:500;font-size:12px;color:#6b7a70">' + L.length + (L.length === 1 ? ' entidade' : ' entidades') + '</small></div>'; };
+    ov.style.display = 'flex'; pinta();
+    espera = espera.map(function (x) { return Promise.resolve(x).then(function () { feitos++; pinta(); }); });
+    var limite = new Promise(function (r) { setTimeout(r, 12000); });
+    Promise.all([rodape(), document.fonts && document.fonts.ready, Promise.race([Promise.all(espera), limite])]).then(function (res) {
+      ov.style.display = 'none';
       paginar(box, IX, queroIx, (OPT.num ? 1 : 0) + (OPT.grp ? 1 : 0));
       var lg = res[0], st = document.getElementById('pde-print-st');
       if (!st) { st = document.createElement('style'); st.id = 'pde-print-st'; document.head.appendChild(st); }
@@ -278,8 +284,9 @@
     box.style.cssText = 'display:block;position:absolute;left:-30000px;top:0;width:180mm;visibility:hidden';
     var alt = function (el) { var c = getComputedStyle(el); return el.getBoundingClientRect().height + parseFloat(c.marginTop) + parseFloat(c.marginBottom); };
     var us = Array.prototype.slice.call(box.querySelectorAll('.cp-list > .fx-u')), pag = [], cur = 0, p = 0;
+    var hs = us.map(alt);
     us.forEach(function (u, i) {
-      var h = alt(u);
+      var h = hs[i];
       if (cur > 0 && cur + h > H) { p++; cur = 0; u.classList.add('pg-br'); }
       if (h > H) { p += Math.floor(h / H); cur = h % H; } else cur += h;
       pag[i] = p;
