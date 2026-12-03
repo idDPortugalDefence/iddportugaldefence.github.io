@@ -67,7 +67,7 @@ K = {
 D = {
     'mar': r'naval|maritim|marinha|navio|embarcac|estaleiro|shipyard|subaquat|submarin|underwater|oceano|portuar|sonar|\busv|\bauv|\brov\b|costeir|offshore',
     'aer': r'aeronaut|aeronave|aeroespacial|aerospace|aviao|aviacao|aviation|\baereo|aerea|helicoptero|\buav|drone|avionic|forca aerea|air force|aerodinam',
-    'esp': r'espaco|espacial|satelit|satellite|space|orbit|lancador|constelac|cubesat|observacao da terra|earth observation|ground segment|segmento terrestre',
+    'esp': r'(?<!aero)espaco|(?<!aero)espacial|satelit|satellite|(?<!aero)space|orbit|lancador|constelac|cubesat|observacao da terra|earth observation|ground segment|segmento terrestre',
     'ter': r'terrestre|viatura|veicul|blindad|exercito|army|combatente|soldado|infantaria|artilharia|\bugv|fardament|capacete|colete|\bmunic|armamento ligeiro',
     'cib': r'ciberseguranca|ciber-seguranca|cyber|ciberdefesa|ciberespaco|criptograf|encryption|seguranca da informacao|seguranca informatica|\bsoc\b|pentest|ameacas digitais|threat intelligence',
 }
