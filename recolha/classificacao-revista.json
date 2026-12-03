@@ -1903,21 +1903,31 @@
    ]
   },
   "41": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
    ]
   },
   "56": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
    ]
   },
   "81": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Ambiente e desmilitarização",
+    "Infraestruturas e engenharia civil"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -1967,7 +1977,11 @@
    "notas": []
   },
   "159": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Materiais avançados e compósitos"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -1981,21 +1995,30 @@
    "notas": []
   },
   "188": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
    ]
   },
   "197": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
    ]
   },
   "200": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2040,21 +2063,32 @@
    ]
   },
   "229": {
-   "fonte": "descricao",
-   "dominios": [
-    "ter"
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Metalomecânica e fabrico",
+    "Logística, abastecimento e alimentação"
    ],
-   "notas": []
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
   },
   "230": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
    ]
   },
   "231": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2068,7 +2102,10 @@
    "notas": []
   },
   "243": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2087,7 +2124,11 @@
    ]
   },
   "251": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2132,7 +2173,10 @@
    ]
   },
   "287": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2153,7 +2197,10 @@
    ]
   },
   "294": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2167,7 +2214,11 @@
    ]
   },
   "297": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Eletrónica e sistemas embebidos"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2227,7 +2278,10 @@
    "notas": []
   },
   "367": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2248,21 +2302,32 @@
    ]
   },
   "394": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Engenharia, consultoria e certificação"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
    ]
   },
   "399": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
    ]
   },
   "402": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Software e sistemas de informação"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2290,7 +2355,11 @@
    ]
   },
   "430": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Infraestruturas e engenharia civil"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2304,7 +2373,11 @@
    "notas": []
   },
   "442": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Metalomecânica e fabrico"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2318,7 +2391,10 @@
    ]
   },
   "465": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Inteligência artificial e dados"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2354,7 +2430,11 @@
    "notas": []
   },
   "292": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Engenharia, consultoria e certificação"
+   ],
    "dominios": [],
    "notas": [
     "transversal"
@@ -2378,11 +2458,1806 @@
    ]
   },
   "345": {
-   "fonte": "descricao",
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "0": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "1": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "3": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "4": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente",
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "5": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "8": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Logística, abastecimento e alimentação",
+    "Proteção e equipamento do combatente",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "9": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "ter",
+    "mar"
+   ],
+   "notas": []
+  },
+  "14": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Eletrónica e sistemas embebidos",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "16": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Ambiente e desmilitarização"
+   ],
+   "dominios": [
+    "ter",
+    "mar"
+   ],
+   "notas": []
+  },
+  "17": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "21": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "25": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "31": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "33": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações"
+   ],
+   "dominios": [
+    "ter",
+    "esp"
+   ],
+   "notas": []
+  },
+  "35": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Ambiente e desmilitarização",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "37": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "40": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "50": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Comando, controlo e comunicações",
+    "Sistemas não tripulados e robótica"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "52": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "53": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Manutenção, reparação e modernização"
+   ],
    "dominios": [
     "ter",
     "mar",
     "aer"
+   ],
+   "notas": []
+  },
+  "54": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Sistemas não tripulados e robótica"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "55": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "57": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Energia e propulsão"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "62": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Ambiente e desmilitarização"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "63": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "65": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "67": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "68": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "71": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "72": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "73": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter",
+    "mar",
+    "aer"
+   ],
+   "notas": []
+  },
+  "75": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "76": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Saúde, NBQR e fator humano"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "77": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Saúde, NBQR e fator humano"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "78": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "79": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Ambiente e desmilitarização",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "80": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Energia e propulsão",
+    "Ambiente e desmilitarização",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "82": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "mar",
+    "aer"
+   ],
+   "notas": []
+  },
+  "86": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Energia e propulsão"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "87": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "mar",
+    "cib"
+   ],
+   "notas": []
+  },
+  "88": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "ter",
+    "aer"
+   ],
+   "notas": []
+  },
+  "92": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "94": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Inteligência artificial e dados",
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "97": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "109": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "110": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "114": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "120": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "121": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "123": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Inteligência artificial e dados",
+    "Software e sistemas de informação",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "124": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "125": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "126": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "128": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Logística, abastecimento e alimentação",
+    "Engenharia, consultoria e certificação",
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "130": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "132": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "137": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "139": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "140": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "142": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "145": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "147": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "150": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "157": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "158": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "160": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "165": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "169": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "170": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Simulação, treino e formação"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "173": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "180": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Ambiente e desmilitarização",
+    "Armamento, munições e explosivos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "181": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "187": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente",
+    "Saúde, NBQR e fator humano"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "189": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "191": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "193": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "194": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "196": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "198": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "201": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [
+    "ter",
+    "aer"
+   ],
+   "notas": []
+  },
+  "205": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "210": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "216": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [
+    "aer",
+    "esp"
+   ],
+   "notas": []
+  },
+  "219": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "221": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "224": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "235": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "236": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Energia e propulsão"
+   ],
+   "dominios": [
+    "mar",
+    "aer"
+   ],
+   "notas": []
+  },
+  "242": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Simulação, treino e formação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "245": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "268": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "271": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "272": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos",
+    "Comando, controlo e comunicações",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "ter",
+    "mar",
+    "aer",
+    "esp",
+    "cib"
+   ],
+   "notas": []
+  },
+  "274": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "277": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "280": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Armamento, munições e explosivos",
+    "Sistemas não tripulados e robótica"
+   ],
+   "dominios": [
+    "ter",
+    "mar"
+   ],
+   "notas": []
+  },
+  "281": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Comando, controlo e comunicações"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "286": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "mar",
+    "esp"
+   ],
+   "notas": []
+  },
+  "288": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "289": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "296": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "298": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "304": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "309": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Infraestruturas e engenharia civil",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "311": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "313": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "esp",
+    "cib"
+   ],
+   "notas": []
+  },
+  "314": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "319": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "320": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "323": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "324": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "327": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "329": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "331": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "335": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "337": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Energia e propulsão"
+   ],
+   "dominios": [
+    "esp",
+    "aer"
+   ],
+   "notas": []
+  },
+  "338": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "341": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "342": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "343": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "346": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "ter",
+    "mar",
+    "aer"
+   ],
+   "notas": []
+  },
+  "353": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "355": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "361": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Infraestruturas e engenharia civil",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "365": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Logística, abastecimento e alimentação",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "368": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Manutenção, reparação e modernização",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "369": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "370": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "372": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "375": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "377": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "380": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [
+    "ter",
+    "mar",
+    "aer",
+    "esp",
+    "cib"
+   ],
+   "notas": []
+  },
+  "390": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "392": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "396": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "398": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "404": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Manutenção, reparação e modernização",
+    "Sistemas não tripulados e robótica"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "415": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "mar",
+    "esp"
+   ],
+   "notas": []
+  },
+  "418": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "422": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "426": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "429": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "431": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Energia e propulsão",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "433": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "434": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "435": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "mar",
+    "aer"
+   ],
+   "notas": []
+  },
+  "437": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "438": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Software e sistemas de informação",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "ter",
+    "mar",
+    "aer",
+    "esp",
+    "cib"
+   ],
+   "notas": []
+  },
+  "439": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "440": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Inteligência artificial e dados",
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "443": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "444": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "445": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "446": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "ter",
+    "mar",
+    "aer"
+   ],
+   "notas": []
+  },
+  "449": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "450": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "452": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "454": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "457": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "458": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "460": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "461": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "466": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "469": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Comando, controlo e comunicações"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "470": {
+   "fonte": "revisão manual 3 dez",
+   "setores": [
+    "Plataformas e veículos",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "mar"
    ],
    "notas": []
   }
@@ -2434,7 +4309,12 @@
   "213": "pub",
   "222": "pub",
   "249": "pub",
-  "267": "pub"
+  "267": "pub",
+  "108": "ens",
+  "18": "pub",
+  "51": "assoc",
+  "225": "pub",
+  "172": "assoc"
  },
  "nota_tipos": "Tipo de entidade: assoc = Associação ou cluster; ens = Ensino e investigação (universidades, escolas militares, laboratórios e centros tecnológicos); pub = Entidade pública. As restantes são empresas. Entidades que não são empresas ficam sem setores."
 }
