@@ -1,22 +1,24 @@
 {
- "verificado": "2026-12-03T12:30:31.773Z",
- "tudoBem": true,
- "problemas": [],
+ "verificado": "2026-12-03T15:41:21.102Z",
+ "tudoBem": false,
+ "problemas": [
+  "NCIA: não é atualizada há 14 horas. O computador pode estar desligado ou a tarefa agendada parou."
+ ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 17,
-   "atualizado": "2026-12-03T12:30:00.979Z",
+   "atualizado": "2026-12-03T15:40:37.254Z",
    "captura": {
-    "naOrigem": 14,
-    "lidas": 14,
+    "naOrigem": 15,
+    "lidas": 15,
     "defesa": 0,
     "detalheFalhou": 0
    },
    "ok": true
   },
   "NSPA": {
-   "oportunidades": 280,
-   "atualizado": "2026-12-03T12:30:00.979Z",
+   "oportunidades": 282,
+   "atualizado": "2026-12-03T15:40:37.254Z",
    "captura": {
     "naOrigem": 2000,
     "lidas": 2000,
@@ -27,8 +29,8 @@
    "ok": true
   },
   "NATO": {
-   "oportunidades": 363,
-   "atualizado": "2026-12-03T12:30:00.979Z",
+   "oportunidades": 365,
+   "atualizado": "2026-12-03T15:40:37.254Z",
    "captura": {
     "naOrigem": 476,
     "lidas": 475,
@@ -38,7 +40,7 @@
   },
   "UE": {
    "oportunidades": 58,
-   "atualizado": "2026-12-03T12:30:00.979Z",
+   "atualizado": "2026-12-03T15:40:37.254Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -48,7 +50,7 @@
   },
   "UE concursos": {
    "oportunidades": 17,
-   "atualizado": "2026-12-03T12:30:00.979Z",
+   "atualizado": "2026-12-03T15:40:37.254Z",
    "captura": {
     "naOrigem": 1429,
     "semEntidade": 0,
@@ -60,7 +62,7 @@
    "oportunidades": 44,
    "atualizado": "2026-12-03T01:12:05.490Z",
    "captura": null,
-   "ok": true
+   "ok": false
   }
  },
  "historico": {
@@ -128,6 +130,7 @@
    18,
    18,
    17,
+   17,
    17
   ],
   "NSPA": [
@@ -194,7 +197,8 @@
    284,
    284,
    285,
-   280
+   280,
+   282
   ],
   "NATO": [
    372,
@@ -260,7 +264,8 @@
    366,
    367,
    368,
-   363
+   363,
+   365
   ],
   "UE": [
    46,
@@ -303,6 +308,7 @@
    56,
    56,
    56,
+   58,
    58,
    58,
    58,
@@ -392,6 +398,7 @@
    17,
    17,
    17,
+   17,
    17
   ],
   "NCIA": [
@@ -458,9 +465,12 @@
    44,
    44,
    44,
+   44,
    44
   ]
  },
- "seguidos": {},
+ "seguidos": {
+  "NCIA:antigo": 1
+ },
  "avisados": {}
 }
