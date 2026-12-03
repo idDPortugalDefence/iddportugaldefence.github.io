@@ -2335,6 +2335,56 @@
     "Sensores, vigilância e reconhecimento (ISR)",
     "Inteligência artificial e dados"
    ]
+  },
+  "69": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": [],
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ]
+  },
+  "162": {
+   "fonte": "descricao",
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "292": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "307": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "364": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ],
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ]
+  },
+  "345": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter",
+    "mar",
+    "aer"
+   ],
+   "notas": []
   }
  }
 }
