@@ -2553,9 +2553,11 @@
    "notas": []
   },
   "16": {
-   "fonte": "revisão manual 3 dez",
+   "fonte": "site, revisão 3 dez",
    "setores": [
-    "Ambiente"
+    "Ambiente",
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
    ],
    "dominios": [
     "ter",
