@@ -834,14 +834,14 @@
    ]
   },
   "32": {
-   "fonte": "site",
+   "fonte": "texto enviado pelo João",
    "setores": [
-    "Engenharia, consultoria e certificação"
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
    ],
    "dominios": [],
    "notas": [
-    "transversal",
-    "conhecimento"
+    "transversal"
    ]
   },
   "36": {
