@@ -4,7 +4,7 @@
   "13": {
    "fonte": "site",
    "setores": [
-    "Ambiente e desmilitarização"
+    "Ambiente"
    ],
    "dominios": [
     "ter"
@@ -59,7 +59,7 @@
   "34": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente",
+    "Proteção e equipamento de combate",
     "Manutenção, reparação e modernização"
    ],
    "dominios": [
@@ -83,7 +83,7 @@
    "fonte": "site",
    "setores": [
     "Logística, abastecimento e alimentação",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [
     "ter"
@@ -93,7 +93,7 @@
   "44": {
    "fonte": "site",
    "setores": [
-    "Ambiente e desmilitarização",
+    "Ambiente",
     "Engenharia, consultoria e certificação"
    ],
    "dominios": [],
@@ -105,7 +105,7 @@
    "fonte": "site",
    "setores": [
     "Software e sistemas de informação",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -117,7 +117,7 @@
   "48": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente",
+    "Proteção e equipamento de combate",
     "Simulação, treino e formação",
     "Logística, abastecimento e alimentação"
    ],
@@ -130,8 +130,8 @@
   "2": {
    "fonte": "site",
    "setores": [
-    "Saúde, NBQR e fator humano",
-    "Eletrónica e sistemas embebidos"
+    "Saúde e equipamento médico",
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -141,7 +141,7 @@
   "51": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -164,7 +164,7 @@
    "fonte": "site",
    "setores": [
     "Manutenção, reparação e modernização",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [
     "aer",
@@ -175,7 +175,7 @@
   "70": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -219,7 +219,7 @@
   "89": {
    "fonte": "site",
    "setores": [
-    "Armamento, munições e explosivos"
+    "Armamento, munições e desmilitarização"
    ],
    "dominios": [
     "ter"
@@ -263,8 +263,8 @@
   "95": {
    "fonte": "site",
    "setores": [
-    "Saúde, NBQR e fator humano",
-    "Eletrónica e sistemas embebidos",
+    "Saúde e equipamento médico",
+    "Eletrónica e componentes",
     "Inteligência artificial e dados"
    ],
    "dominios": [],
@@ -276,7 +276,7 @@
    "fonte": "site",
    "setores": [
     "Comando, controlo e comunicações",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -388,7 +388,7 @@
    "fonte": "site",
    "setores": [
     "Engenharia, consultoria e certificação",
-    "Saúde, NBQR e fator humano"
+    "Saúde e equipamento médico"
    ],
    "dominios": [],
    "notas": [
@@ -398,7 +398,7 @@
   "129": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente",
+    "Proteção e equipamento de combate",
     "Metalomecânica e fabrico"
    ],
    "dominios": [
@@ -441,7 +441,7 @@
   "149": {
    "fonte": "site",
    "setores": [
-    "Ambiente e desmilitarização"
+    "Ambiente"
    ],
    "dominios": [
     "ter",
@@ -453,7 +453,7 @@
    "fonte": "site",
    "setores": [
     "Software e sistemas de informação",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -463,7 +463,7 @@
   "155": {
    "fonte": "site",
    "setores": [
-    "Energia e propulsão",
+    "Energia",
     "Infraestruturas e engenharia civil"
    ],
    "dominios": [],
@@ -474,7 +474,7 @@
   "156": {
    "fonte": "site",
    "setores": [
-    "Ambiente e desmilitarização"
+    "Ambiente"
    ],
    "dominios": [],
    "notas": [
@@ -484,7 +484,7 @@
   "164": {
    "fonte": "site",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Sistemas não tripulados e robótica",
     "Manutenção, reparação e modernização"
    ],
@@ -507,7 +507,7 @@
   "167": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -518,7 +518,7 @@
    "fonte": "site",
    "setores": [
     "Infraestruturas e engenharia civil",
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -539,8 +539,8 @@
   "175": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente",
-    "Saúde, NBQR e fator humano",
+    "Proteção e equipamento de combate",
+    "Saúde e equipamento médico",
     "Logística, abastecimento e alimentação"
    ],
    "dominios": [
@@ -551,7 +551,7 @@
   "179": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -561,8 +561,8 @@
   "186": {
    "fonte": "site",
    "setores": [
-    "Saúde, NBQR e fator humano",
-    "Proteção e equipamento do combatente"
+    "Saúde e equipamento médico",
+    "Proteção e equipamento de combate"
    ],
    "dominios": [],
    "notas": [
@@ -593,7 +593,7 @@
   "202": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter",
@@ -607,7 +607,7 @@
    "fonte": "site",
    "setores": [
     "Infraestruturas e engenharia civil",
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -628,7 +628,7 @@
    "fonte": "site",
    "setores": [
     "Software e sistemas de informação",
-    "Saúde, NBQR e fator humano"
+    "Saúde e equipamento médico"
    ],
    "dominios": [
     "cib"
@@ -660,7 +660,7 @@
   "214": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -681,7 +681,7 @@
   "217": {
    "fonte": "site",
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -743,7 +743,7 @@
   "241": {
    "fonte": "site",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Sensores, vigilância e reconhecimento (ISR)",
     "Materiais avançados e compósitos"
    ],
@@ -756,7 +756,7 @@
   "250": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -909,8 +909,8 @@
   "153": {
    "fonte": "site",
    "setores": [
-    "Energia e propulsão",
-    "Eletrónica e sistemas embebidos"
+    "Energia",
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -933,7 +933,7 @@
   "178": {
    "fonte": "site",
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -958,7 +958,7 @@
    "fonte": "site",
    "setores": [
     "Simulação, treino e formação",
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "mar"
@@ -970,7 +970,7 @@
   "206": {
    "fonte": "site",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Engenharia, consultoria e certificação"
    ],
    "dominios": [],
@@ -995,7 +995,7 @@
    "fonte": "site",
    "setores": [
     "Materiais avançados e compósitos",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -1088,7 +1088,7 @@
   "299": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -1218,8 +1218,8 @@
   "349": {
    "fonte": "site",
    "setores": [
-    "Saúde, NBQR e fator humano",
-    "Eletrónica e sistemas embebidos"
+    "Saúde e equipamento médico",
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -1310,7 +1310,7 @@
   "366": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -1395,7 +1395,7 @@
   "401": {
    "fonte": "site",
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -1417,7 +1417,7 @@
   "408": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "aer"
@@ -1562,7 +1562,7 @@
   "472": {
    "fonte": "site",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Comando, controlo e comunicações"
    ],
    "dominios": [
@@ -1654,7 +1654,7 @@
   "312": {
    "fonte": "site",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Sensores, vigilância e reconhecimento (ISR)"
    ],
    "dominios": [],
@@ -1696,7 +1696,7 @@
    "fonte": "site",
    "setores": [
     "Materiais avançados e compósitos",
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -1706,7 +1706,7 @@
   "358": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [],
    "notas": [
@@ -1726,8 +1726,8 @@
   "381": {
    "fonte": "site",
    "setores": [
-    "Saúde, NBQR e fator humano",
-    "Eletrónica e sistemas embebidos"
+    "Saúde e equipamento médico",
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -1756,7 +1756,7 @@
   "400": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -1766,8 +1766,8 @@
   "403": {
    "fonte": "site",
    "setores": [
-    "Eletrónica e sistemas embebidos",
-    "Energia e propulsão"
+    "Eletrónica e componentes",
+    "Energia"
    ],
    "dominios": [
     "esp"
@@ -1778,7 +1778,7 @@
    "fonte": "site",
    "setores": [
     "Materiais avançados e compósitos",
-    "Saúde, NBQR e fator humano"
+    "Saúde e equipamento médico"
    ],
    "dominios": [],
    "notas": [
@@ -1800,7 +1800,7 @@
    "fonte": "site",
    "setores": [
     "Infraestruturas e engenharia civil",
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -1808,10 +1808,9 @@
    ]
   },
   "428": {
-   "fonte": "site",
+   "fonte": "revisão manual 3 dez",
    "setores": [
-    "Saúde, NBQR e fator humano",
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "mar"
@@ -1822,7 +1821,7 @@
    "fonte": "site",
    "setores": [
     "Comando, controlo e comunicações",
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -1842,7 +1841,7 @@
   "448": {
    "fonte": "site",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -1861,10 +1860,9 @@
    ]
   },
   "459": {
-   "fonte": "site",
+   "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente",
-    "Saúde, NBQR e fator humano"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [],
    "notas": [
@@ -1925,7 +1923,7 @@
   "81": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Ambiente e desmilitarização",
+    "Ambiente",
     "Infraestruturas e engenharia civil"
    ],
    "dominios": [],
@@ -2007,7 +2005,7 @@
   "197": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -2031,7 +2029,7 @@
    ],
    "notas": [],
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ]
   },
   "213": {
@@ -2217,7 +2215,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Software e sistemas de informação",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -2325,7 +2323,7 @@
   "402": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Software e sistemas de informação"
    ],
    "dominios": [],
@@ -2500,7 +2498,7 @@
   "4": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente",
+    "Proteção e equipamento de combate",
     "Materiais avançados e compósitos"
    ],
    "dominios": [
@@ -2523,7 +2521,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Logística, abastecimento e alimentação",
-    "Proteção e equipamento do combatente",
+    "Proteção e equipamento de combate",
     "Engenharia, consultoria e certificação"
    ],
    "dominios": [
@@ -2546,7 +2544,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Metalomecânica e fabrico",
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Engenharia, consultoria e certificação"
    ],
    "dominios": [
@@ -2557,7 +2555,7 @@
   "16": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Ambiente e desmilitarização"
+    "Ambiente"
    ],
    "dominios": [
     "ter",
@@ -2568,7 +2566,7 @@
   "17": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -2621,7 +2619,7 @@
   "35": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Ambiente e desmilitarização",
+    "Ambiente",
     "Logística, abastecimento e alimentação"
    ],
    "dominios": [],
@@ -2713,7 +2711,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Metalomecânica e fabrico",
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [
     "mar"
@@ -2723,7 +2721,7 @@
   "62": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Ambiente e desmilitarização"
+    "Ambiente"
    ],
    "dominios": [],
    "notas": [
@@ -2777,7 +2775,7 @@
   "71": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -2799,7 +2797,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Materiais avançados e compósitos",
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter",
@@ -2822,7 +2820,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Materiais avançados e compósitos",
-    "Saúde, NBQR e fator humano"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [],
    "notas": [
@@ -2832,7 +2830,7 @@
   "77": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Saúde, NBQR e fator humano"
+    "Saúde e equipamento médico"
    ],
    "dominios": [],
    "notas": [
@@ -2853,7 +2851,7 @@
   "79": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Ambiente e desmilitarização",
+    "Ambiente",
     "Engenharia, consultoria e certificação"
    ],
    "dominios": [
@@ -2864,8 +2862,8 @@
   "80": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Energia e propulsão",
-    "Ambiente e desmilitarização",
+    "Energia",
+    "Ambiente",
     "Engenharia, consultoria e certificação"
    ],
    "dominios": [
@@ -2887,7 +2885,7 @@
   "86": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [
     "ter"
@@ -2909,7 +2907,7 @@
   "88": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Metalomecânica e fabrico"
    ],
    "dominios": [
@@ -3035,7 +3033,7 @@
   "126": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Engenharia, consultoria e certificação"
    ],
    "dominios": [],
@@ -3048,7 +3046,7 @@
    "setores": [
     "Logística, abastecimento e alimentação",
     "Engenharia, consultoria e certificação",
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -3104,7 +3102,7 @@
   "140": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Metalomecânica e fabrico"
    ],
    "dominios": [],
@@ -3115,7 +3113,7 @@
   "142": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "mar"
@@ -3230,8 +3228,7 @@
   "180": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Ambiente e desmilitarização",
-    "Armamento, munições e explosivos"
+    "Armamento, munições e desmilitarização"
    ],
    "dominios": [
     "ter"
@@ -3251,8 +3248,7 @@
   "187": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente",
-    "Saúde, NBQR e fator humano"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -3346,7 +3342,7 @@
   "210": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -3378,7 +3374,7 @@
   "221": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -3409,7 +3405,7 @@
   "236": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [
     "mar",
@@ -3441,7 +3437,7 @@
   "268": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -3451,7 +3447,7 @@
   "271": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -3497,7 +3493,7 @@
   "280": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Armamento, munições e explosivos",
+    "Armamento, munições e desmilitarização",
     "Sistemas não tripulados e robótica"
    ],
    "dominios": [
@@ -3509,7 +3505,7 @@
   "281": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Sensores, vigilância e reconhecimento (ISR)",
     "Comando, controlo e comunicações"
    ],
@@ -3555,7 +3551,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Sensores, vigilância e reconhecimento (ISR)",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [
     "ter"
@@ -3566,7 +3562,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Engenharia, consultoria e certificação",
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -3674,7 +3670,7 @@
   "327": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -3694,7 +3690,7 @@
   "331": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -3715,7 +3711,7 @@
   "337": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [
     "esp",
@@ -3757,7 +3753,7 @@
   "343": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente",
+    "Proteção e equipamento de combate",
     "Logística, abastecimento e alimentação"
    ],
    "dominios": [
@@ -3792,7 +3788,7 @@
   "355": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Energia e propulsão"
+    "Energia"
    ],
    "dominios": [],
    "notas": [
@@ -3891,7 +3887,7 @@
    "setores": [
     "Comando, controlo e comunicações",
     "Sensores, vigilância e reconhecimento (ISR)",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [
     "ter",
@@ -3938,7 +3934,7 @@
    "fonte": "revisão manual 3 dez",
    "setores": [
     "Software e sistemas de informação",
-    "Eletrónica e sistemas embebidos"
+    "Eletrónica e componentes"
    ],
    "dominios": [],
    "notas": [
@@ -4014,7 +4010,7 @@
   "431": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Energia e propulsão",
+    "Energia",
     "Engenharia, consultoria e certificação"
    ],
    "dominios": [
@@ -4105,7 +4101,7 @@
   "443": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -4148,7 +4144,7 @@
   "449": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Proteção e equipamento do combatente"
+    "Proteção e equipamento de combate"
    ],
    "dominios": [
     "ter"
@@ -4179,7 +4175,7 @@
   "454": {
    "fonte": "revisão manual 3 dez",
    "setores": [
-    "Eletrónica e sistemas embebidos",
+    "Eletrónica e componentes",
     "Software e sistemas de informação",
     "Inteligência artificial e dados"
    ],
