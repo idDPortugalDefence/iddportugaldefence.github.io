@@ -1042,16 +1042,14 @@
    ]
   },
   "262": {
-   "fonte": "site",
+   "fonte": "descrição da Smart Defence (João), 3 dez",
    "setores": [
-    "Comando, controlo e comunicações",
-    "Engenharia, consultoria e certificação"
+    "Logística, abastecimento e alimentação"
    ],
-   "dominios": [],
-   "notas": [
-    "transversal",
-    "baixa"
-   ]
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
   },
   "266": {
    "fonte": "site",
