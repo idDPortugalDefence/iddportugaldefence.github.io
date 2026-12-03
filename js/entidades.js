@@ -6,6 +6,9 @@
   mount.setAttribute('data-init', '1');
   var BASE = mount.getAttribute('data-base') || 'https://iddportugaldefence.github.io/';
   var MP = window.MAPPT;
+  var FICH = mount.getAttribute('data-dados') || 'entidades.json';
+  var SEMDOM = mount.getAttribute('data-dominios') === 'nao';
+  var SETE = mount.getAttribute('data-setores') === 'e';
 
   var DOMS = [
     { id: 'mar', nome: 'Marítimo', ic: '<path d="M3 17c2 1.6 4 1.6 6 0s4-1.6 6 0 4 1.6 6 0"/><path d="M5 14l1.5-5h11L19 14"/><path d="M9 9V5h5l1.5 4"/>' },
@@ -49,7 +52,7 @@
 
   function filtradas(semDist) {
     return S.lista.filter(function (e) {
-      return (!S.soSel || SEL[e.id]) && (!S.grp || part(e)) && (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) && (!S.set.length || S.set.some(function (x) { return e.setores.indexOf(x) > -1; })) &&
+      return (!S.soSel || SEL[e.id]) && (!S.grp || part(e)) && (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) && (!S.set.length || (SETE ? S.set.every(function (x) { return e.setores.indexOf(x) > -1; }) : S.set.some(function (x) { return e.setores.indexOf(x) > -1; }))) &&
         (semDist || !S.dist || e.distrito === S.dist) &&
         (!S.q || norm([e.nome, e.curto, e.tag, e.setores.join(' '), e.concelho, e.distrito, e.resumo].join(' ')).indexOf(norm(S.q)) > -1);
     });
@@ -57,6 +60,7 @@
 
   /* ---------- domínios ---------- */
   function renderDoms() {
+    if (SEMDOM) { var bx = $('[data-doms]'); bx.innerHTML = ''; bx.hidden = true; return; }
     $('[data-doms]').innerHTML = DOMS.map(function (d) {
       var c = S.lista.filter(function (e) { return e.dominios.indexOf(d.id) > -1; }).length, on = S.dom.indexOf(d.id) > -1;
       return '<button type="button" class="pde-dom' + (on ? ' pde-on' : '') + '" data-dom="' + d.id + '" aria-pressed="' + on + '"><span class="pde-ic">' + svg(d.ic) + '</span><b>' + d.nome + '</b><span>' + n(c) + '</span></button>';
@@ -67,13 +71,14 @@
   function setNome(x) { return SETN[x] || x; }
   function renderSets() {
     var box = $('[data-sets]'); if (!box) return;
-    var base = S.lista.filter(function (e) { return !S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; }); });
+    var base = S.lista.filter(function (e) { return (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) && (!SETE || S.set.every(function (x) { return e.setores.indexOf(x) > -1; })); });
     var c = {}; base.forEach(function (e) { e.setores.forEach(function (x) { c[x] = (c[x] || 0) + 1; }); });
-    var all = Object.keys(c).concat(S.set.filter(function (x) { return !c[x]; })).sort(function (a, b) { return setNome(a).localeCompare(setNome(b), 'pt'); });
+    var uni = {}; if (SETE) S.lista.forEach(function (e) { e.setores.forEach(function (x) { uni[x] = 1; }); });
+    var all = Object.keys(SETE ? uni : c).concat(S.set.filter(function (x) { return !c[x]; })).sort(function (a, b) { if (SETE && (a === 'Por classificar' || b === 'Por classificar')) return a === 'Por classificar' ? 1 : -1; return setNome(a).localeCompare(setNome(b), 'pt'); });
     if (all.length < 2) { box.hidden = true; return; } box.hidden = false;
-    var lim = S.setAll ? all.length : 12, mostra = all.filter(function (x, i) { return i < lim || S.set.indexOf(x) > -1; });
+    var lim = (S.setAll || SETE) ? all.length : 12, mostra = all.filter(function (x, i) { return i < lim || S.set.indexOf(x) > -1; });
     box.innerHTML = '<span class="pde-sets-t">Setores de atividade' + (S.set.length ? ' <em>' + S.set.length + ' selecionado' + (S.set.length > 1 ? 's' : '') + '</em>' : '') + '</span><div class="pde-sets-l">' +
-      mostra.map(function (x) { var on = S.set.indexOf(x) > -1; return '<button type="button" class="pde-st' + (on ? ' pde-on' : '') + '" data-set="' + esc(x) + '" aria-pressed="' + on + '">' + esc(setNome(x)) + '<span>' + (c[x] || 0) + '</span></button>'; }).join('') +
+      mostra.map(function (x) { var on = S.set.indexOf(x) > -1; return '<button type="button" class="pde-st' + (on ? ' pde-on' : '') + (SETE && !on && !c[x] ? ' pde-st-z' : '') + '" data-set="' + esc(x) + '" aria-pressed="' + on + '"' + (SETE && !on && !c[x] ? ' disabled' : '') + '>' + esc(setNome(x)) + '<span>' + (c[x] || 0) + '</span></button>'; }).join('') +
       (all.length > 12 ? '<button type="button" class="pde-st-m" data-setall>' + (S.setAll ? 'Ver menos' : 'Ver todos (' + all.length + ')') + '</button>' : '') +
       (S.set.length ? '<button type="button" class="pde-st-m" data-setclr>Limpar setores</button>' : '') + '</div>';
   }
@@ -346,10 +351,11 @@
   var dq = new URLSearchParams(location.search).get('dominio');
   S.grp = new URLSearchParams(location.search).has('grupo') || /^#grupo$/.test(location.hash);
   var pImg = window.PDE_IMG ? Promise.resolve(window.PDE_IMG) : fetch(BASE + 'dados/imagens.js', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { var i = t.indexOf('{'), k = t.lastIndexOf('}'); return i > -1 ? JSON.parse(t.slice(i, k + 1)) : {}; }).catch(function () { return {}; });
-  var pDados = window.PDE_DADOS ? Promise.resolve(window.PDE_DADOS) : fetch(BASE + 'dados/entidades.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
+  var pDados = window.PDE_DADOS ? Promise.resolve(window.PDE_DADOS) : fetch(BASE + 'dados/' + FICH, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
   Promise.all([pDados, pImg]).then(function (res) {
     var j = res[0], IM = res[1] || {};
     (j.lista || []).forEach(function (e) { var x = IM[e.id]; if (!x) return; if (!e.logo && x.l) e.logo = x.l; if (!e.foto && x.c) e.foto = x.c; });
+    if (SEMDOM) (j.lista || []).forEach(function (e) { e.dominios = []; });
     S.lista = (j.lista || []).sort(function (a, b) { return a.curto.localeCompare(b.curto, 'pt'); });
     var kn = document.querySelector('.pde-hd-k div'); if (kn && kn.querySelector('b')) { kn.querySelector('b').textContent = S.lista.length.toLocaleString('pt-PT'); var ks = kn.querySelector('small'); if (ks) ks.textContent = 'da indústria de Defesa, nesta página'; }
     if (dq) DOMS.forEach(function (d) { if (d.id === dq || norm(d.nome) === norm(dq)) S.dom = [d.id]; });

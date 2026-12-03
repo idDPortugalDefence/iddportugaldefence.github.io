@@ -500,3 +500,6 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 #pde-print.wk .pg-in{padding:14mm 12mm 10mm}
 #pde-print.wk .cp-list{padding:6mm 6mm 0}
 #pde-print.wk .cp-list .pg-br{padding-top:6mm}
+
+.pde-st.pde-st-z{opacity:.4;cursor:default}
+.pde-st.pde-st-z:hover{border-color:inherit;background:inherit}
