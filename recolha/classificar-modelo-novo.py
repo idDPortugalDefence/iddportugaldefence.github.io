@@ -114,7 +114,10 @@ def classificar(e):
 d = json.load(open(SRC))
 import os
 REVF = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'classificacao-revista.json')
-REV = json.load(open(REVF))['lista'] if os.path.exists(REVF) else {}
+REVJ = json.load(open(REVF)) if os.path.exists(REVF) else {}
+REV = REVJ.get('lista', {})
+TIPOS = REVJ.get('tipos', {})
+TNOME = {'assoc': 'Associação ou cluster', 'ens': 'Ensino e investigação', 'pub': 'Entidade pública'}
 out = []
 for e in d['lista']:
     x = dict(e)
@@ -125,6 +128,11 @@ for e in d['lista']:
         x['dominios'] = [k for k in ['ter', 'mar', 'aer', 'esp', 'cib'] if k in r['dominios']]
     if not x['setores']: x['setores'] = ['Por classificar']
     x['tag'] = x['setores'][0]
+    tp = TIPOS.get(str(e['id']))
+    if tp:
+        x['tipo'] = tp
+        x['setores'] = []
+        x['tag'] = TNOME[tp]
     out.append(x)
 nd = {k: v for k, v in d.items() if k != 'lista'}
 nd['nota'] = 'Modelo novo em teste: domínios e 19 setores propostos automaticamente a partir da descrição e dos setores antigos. Para revisão.'
@@ -134,6 +142,6 @@ json.dump(nd, open(DST, 'w'), ensure_ascii=False, separators=(',', ':'))
 cs = collections.Counter(s for e in out for s in e['setores'])
 cd = collections.Counter(x for e in out for x in e['dominios'])
 print('entidades', len(out))
-print('sem setor', sum(1 for e in out if not e['setores']), '| sem domínio', sum(1 for e in out if not e['dominios']))
+print('tipos', dict(collections.Counter(e.get('tipo', 'empresa') for e in out)), '| por classificar', sum(1 for e in out if e['setores'] == ['Por classificar']), '| sem domínio', sum(1 for e in out if not e['dominios']))
 print('domínios', dict(cd))
 for s in SETORES: print(f'{cs[s]:4d}  {s}')
