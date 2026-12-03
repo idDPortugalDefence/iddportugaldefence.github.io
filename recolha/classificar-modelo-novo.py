@@ -112,10 +112,17 @@ def classificar(e):
     return setores, [d for d in ordem if d in doms]
 
 d = json.load(open(SRC))
+import os
+REVF = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'classificacao-revista.json')
+REV = json.load(open(REVF))['lista'] if os.path.exists(REVF) else {}
 out = []
 for e in d['lista']:
     x = dict(e)
     x['setores'], x['dominios'] = classificar(e)
+    r = REV.get(str(e['id']))
+    if r:
+        if 'setores' in r: x['setores'] = r['setores'][:3]
+        x['dominios'] = [k for k in ['ter', 'mar', 'aer', 'esp', 'cib'] if k in r['dominios']]
     if not x['setores']: x['setores'] = ['Por classificar']
     x['tag'] = x['setores'][0]
     out.append(x)

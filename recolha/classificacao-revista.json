@@ -1,0 +1,2340 @@
+{
+ "nota": "Revisão manual: sites visitados (entidades sem descrição) e domínios sugeridos a partir das descrições. transversal = fornecedor sem domínio próprio; baixa = confiança baixa; conhecimento = site não acessível, classificado por conhecimento geral.",
+ "lista": {
+  "13": {
+   "fonte": "site",
+   "setores": [
+    "Ambiente e desmilitarização"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "15": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "20": {
+   "fonte": "site",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [
+    "ter",
+    "mar"
+   ],
+   "notas": []
+  },
+  "24": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "30": {
+   "fonte": "site",
+   "setores": [
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "34": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "38": {
+   "fonte": "site",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "43": {
+   "fonte": "site",
+   "setores": [
+    "Logística, abastecimento e alimentação",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "44": {
+   "fonte": "site",
+   "setores": [
+    "Ambiente e desmilitarização",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "47": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "associação",
+    "baixa"
+   ]
+  },
+  "48": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente",
+    "Simulação, treino e formação",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "ter",
+    "aer"
+   ],
+   "notas": []
+  },
+  "2": {
+   "fonte": "site",
+   "setores": [
+    "Saúde, NBQR e fator humano",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "51": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": [
+    "associação"
+   ]
+  },
+  "64": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "66": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [
+    "aer",
+    "mar"
+   ],
+   "notas": []
+  },
+  "70": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "74": {
+   "fonte": "site",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "83": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "85": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "89": {
+   "fonte": "site",
+   "setores": [
+    "Armamento, munições e explosivos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "90": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "91": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "93": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "95": {
+   "fonte": "site",
+   "setores": [
+    "Saúde, NBQR e fator humano",
+    "Eletrónica e sistemas embebidos",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "98": {
+   "fonte": "site",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "101": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "102": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "106": {
+   "fonte": "site",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "111": {
+   "fonte": "site",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "112": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "113": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "investigação"
+   ]
+  },
+  "116": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "119": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "122": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "127": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Saúde, NBQR e fator humano"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "129": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "133": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "136": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "141": {
+   "fonte": "site",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "149": {
+   "fonte": "site",
+   "setores": [
+    "Ambiente e desmilitarização"
+   ],
+   "dominios": [
+    "ter",
+    "mar"
+   ],
+   "notas": []
+  },
+  "151": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "155": {
+   "fonte": "site",
+   "setores": [
+    "Energia e propulsão",
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "156": {
+   "fonte": "site",
+   "setores": [
+    "Ambiente e desmilitarização"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "164": {
+   "fonte": "site",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Sistemas não tripulados e robótica",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "166": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "167": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "171": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil",
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "172": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "associação"
+   ]
+  },
+  "175": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente",
+    "Saúde, NBQR e fator humano",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "179": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "186": {
+   "fonte": "site",
+   "setores": [
+    "Saúde, NBQR e fator humano",
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "190": {
+   "fonte": "site",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "192": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "202": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter",
+    "mar"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "204": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil",
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "207": {
+   "fonte": "site",
+   "setores": [
+    "Simulação, treino e formação"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "208": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Saúde, NBQR e fator humano"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "209": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "212": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "esp",
+    "mar"
+   ],
+   "notas": []
+  },
+  "214": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "215": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "217": {
+   "fonte": "site",
+   "setores": [
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "220": {
+   "fonte": "site",
+   "setores": [],
+   "dominios": [],
+   "notas": [
+    "por classificar"
+   ]
+  },
+  "226": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "227": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "232": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "238": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "241": {
+   "fonte": "site",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "investigação"
+   ]
+  },
+  "250": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "252": {
+   "fonte": "site",
+   "setores": [],
+   "dominios": [],
+   "notas": [
+    "por classificar"
+   ]
+  },
+  "257": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "investigação"
+   ]
+  },
+  "290": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "22": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "aer",
+    "esp"
+   ],
+   "notas": [
+    "associação",
+    "conhecimento"
+   ]
+  },
+  "23": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "associação",
+    "conhecimento"
+   ]
+  },
+  "26": {
+   "fonte": "site",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "associação",
+    "conhecimento"
+   ]
+  },
+  "32": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "36": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "associação",
+    "conhecimento"
+   ]
+  },
+  "46": {
+   "fonte": "site",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa",
+    "conhecimento"
+   ]
+  },
+  "59": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "associação",
+    "conhecimento"
+   ]
+  },
+  "134": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "144": {
+   "fonte": "site",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "153": {
+   "fonte": "site",
+   "setores": [
+    "Energia e propulsão",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "161": {
+   "fonte": "site",
+   "setores": [
+    "Simulação, treino e formação"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "178": {
+   "fonte": "site",
+   "setores": [
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "184": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "investigação",
+    "conhecimento"
+   ]
+  },
+  "185": {
+   "fonte": "site",
+   "setores": [
+    "Simulação, treino e formação",
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "206": {
+   "fonte": "site",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "211": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "244": {
+   "fonte": "site",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "investigação",
+    "conhecimento"
+   ]
+  },
+  "249": {
+   "fonte": "site",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "253": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "256": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "investigação",
+    "conhecimento"
+   ]
+  },
+  "262": {
+   "fonte": "site",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "266": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "269": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "275": {
+   "fonte": "site",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "299": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "301": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "308": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "310": {
+   "fonte": "site",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "317": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "321": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "322": {
+   "fonte": "site",
+   "setores": [
+    "Inteligência artificial e dados",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "330": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "334": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "associação",
+    "conhecimento"
+   ]
+  },
+  "344": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "347": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "349": {
+   "fonte": "site",
+   "setores": [
+    "Saúde, NBQR e fator humano",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "350": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "351": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "354": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "357": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "359": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "360": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "362": {
+   "fonte": "site",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "366": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "371": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização",
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "382": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "cib"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "384": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "388": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "393": {
+   "fonte": "site",
+   "setores": [
+    "Simulação, treino e formação",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "395": {
+   "fonte": "site",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "401": {
+   "fonte": "site",
+   "setores": [
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "405": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "408": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "410": {
+   "fonte": "site",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": [
+    "baixa"
+   ]
+  },
+  "413": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "414": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "417": {
+   "fonte": "site",
+   "setores": [
+    "Sistemas não tripulados e robótica",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [
+    "esp",
+    "aer"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "423": {
+   "fonte": "site",
+   "setores": [
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "424": {
+   "fonte": "site",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "427": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "447": {
+   "fonte": "site",
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "462": {
+   "fonte": "site",
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "463": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "468": {
+   "fonte": "site",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Software e sistemas de informação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "conhecimento"
+   ]
+  },
+  "472": {
+   "fonte": "site",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Comando, controlo e comunicações"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": [
+    "conhecimento"
+   ]
+  },
+  "339": {
+   "fonte": "site",
+   "setores": [
+    "Software e sistemas de informação",
+    "Inteligência artificial e dados"
+   ],
+   "dominios": [
+    "mar",
+    "cib"
+   ],
+   "notas": []
+  },
+  "419": {
+   "fonte": "site",
+   "setores": [],
+   "dominios": [],
+   "notas": [
+    "por classificar"
+   ]
+  },
+  "49": {
+   "fonte": "site",
+   "setores": [],
+   "dominios": [],
+   "notas": [
+    "por classificar"
+   ]
+  },
+  "259": {
+   "fonte": "site",
+   "setores": [],
+   "dominios": [],
+   "notas": [
+    "por classificar"
+   ]
+  },
+  "265": {
+   "fonte": "site",
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "279": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil",
+    "Engenharia, consultoria e certificação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "282": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "302": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Logística, abastecimento e alimentação"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "312": {
+   "fonte": "site",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Sensores, vigilância e reconhecimento (ISR)"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "326": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "328": {
+   "fonte": "site",
+   "setores": [],
+   "dominios": [],
+   "notas": [
+    "por classificar"
+   ]
+  },
+  "332": {
+   "fonte": "site",
+   "setores": [
+    "Logística, abastecimento e alimentação",
+    "Manutenção, reparação e modernização"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "352": {
+   "fonte": "site",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "358": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "376": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [
+    "aer"
+   ],
+   "notas": []
+  },
+  "381": {
+   "fonte": "site",
+   "setores": [
+    "Saúde, NBQR e fator humano",
+    "Eletrónica e sistemas embebidos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "383": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal",
+    "baixa"
+   ]
+  },
+  "386": {
+   "fonte": "site",
+   "setores": [],
+   "dominios": [],
+   "notas": [
+    "por classificar"
+   ]
+  },
+  "400": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "403": {
+   "fonte": "site",
+   "setores": [
+    "Eletrónica e sistemas embebidos",
+    "Energia e propulsão"
+   ],
+   "dominios": [
+    "esp"
+   ],
+   "notas": []
+  },
+  "409": {
+   "fonte": "site",
+   "setores": [
+    "Materiais avançados e compósitos",
+    "Saúde, NBQR e fator humano"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "420": {
+   "fonte": "site",
+   "setores": [
+    "Plataformas e veículos"
+   ],
+   "dominios": [
+    "ter",
+    "mar"
+   ],
+   "notas": []
+  },
+  "425": {
+   "fonte": "site",
+   "setores": [
+    "Infraestruturas e engenharia civil",
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "428": {
+   "fonte": "site",
+   "setores": [
+    "Saúde, NBQR e fator humano",
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "436": {
+   "fonte": "site",
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Energia e propulsão"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "441": {
+   "fonte": "site",
+   "setores": [
+    "Materiais avançados e compósitos"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "448": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente"
+   ],
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "455": {
+   "fonte": "site",
+   "setores": [
+    "Metalomecânica e fabrico",
+    "Infraestruturas e engenharia civil"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "459": {
+   "fonte": "site",
+   "setores": [
+    "Proteção e equipamento do combatente",
+    "Saúde, NBQR e fator humano"
+   ],
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "12": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "18": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "28": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "39": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": [],
+   "setores": [
+    "Logística, abastecimento e alimentação"
+   ]
+  },
+  "41": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "56": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "81": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "99": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "103": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "107": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "108": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "117": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "154": {
+   "fonte": "descricao",
+   "dominios": [
+    "mar",
+    "ter"
+   ],
+   "notas": []
+  },
+  "159": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "168": {
+   "fonte": "descricao",
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "188": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "197": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "200": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "203": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": [],
+   "setores": [
+    "Energia e propulsão"
+   ]
+  },
+  "213": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "218": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "225": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "228": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "229": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "230": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "231": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "239": {
+   "fonte": "descricao",
+   "dominios": [
+    "cib"
+   ],
+   "notas": []
+  },
+  "243": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "247": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter",
+    "mar"
+   ],
+   "notas": [],
+   "setores": [
+    "Comando, controlo e comunicações",
+    "Sistemas não tripulados e robótica"
+   ]
+  },
+  "251": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "258": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "273": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "276": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "278": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "283": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ],
+   "setores": [
+    "Engenharia, consultoria e certificação"
+   ]
+  },
+  "287": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "291": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "293": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "294": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "295": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "297": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "300": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ],
+   "setores": [
+    "Engenharia, consultoria e certificação",
+    "Simulação, treino e formação"
+   ]
+  },
+  "303": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "315": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "318": {
+   "fonte": "descricao",
+   "dominios": [
+    "mar"
+   ],
+   "notas": []
+  },
+  "333": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "348": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "356": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "367": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "374": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "385": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "394": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "399": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "402": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "406": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "407": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "411": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "430": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "432": {
+   "fonte": "descricao",
+   "dominios": [
+    "ter"
+   ],
+   "notas": []
+  },
+  "442": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "456": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "465": {
+   "fonte": "descricao",
+   "dominios": [],
+   "notas": [
+    "transversal"
+   ]
+  },
+  "471": {
+   "fonte": "descricao",
+   "dominios": [
+    "esp",
+    "aer"
+   ],
+   "notas": [],
+   "setores": [
+    "Sensores, vigilância e reconhecimento (ISR)",
+    "Inteligência artificial e dados"
+   ]
+  }
+ }
+}
