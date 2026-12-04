@@ -177,7 +177,8 @@
   mount.innerHTML =
     '<div class="pdx-tabs" role="tablist">' + ORDEM.map(function (k) { var F = FONTES[k]; return '<button type="button" role="tab" class="pdx-tab" data-tab="' + k + '" style="--c:' + F.cor + '"><b>' + F.nome + '</b><small>' + F.sub + '</small><i data-cnt="' + k + '">…</i></button>'; }).join('') + '</div>' +
     '<div class="pdx-como" data-como></div>' +
-    '<div class="pdx-bar"><div class="pdx-chips" data-chips></div><div class="pdx-tools"><label class="pdx-q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Pesquisar por palavra, referência, CPV…" data-q aria-label="Pesquisar"></label><select data-sort aria-label="Ordenar"></select></div></div>' +
+    '<div class="pdx-stk-ph" data-stkph></div><div class="pdx-stk" data-stk><div class="pdx-mt" role="tablist">' + ORDEM.map(function (k) { var F = FONTES[k]; return '<button type="button" class="pdx-mtb" data-tab="' + k + '" style="--c:' + F.cor + '">' + F.nome + ' <i data-cnt="' + k + '">…</i></button>'; }).join('') + '</div>' +
+    '<div class="pdx-bar"><div class="pdx-chips" data-chips></div><div class="pdx-tools"><label class="pdx-q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Pesquisar por palavra, referência, CPV…" data-q aria-label="Pesquisar"></label><select data-sort aria-label="Ordenar"></select></div></div></div>' +
     '<div class="pdx-info"><span><span data-res></span><button type="button" class="pdx-lnk" data-pickall></button></span><span data-upd></span></div>' +
     '<div class="pdx-list" data-list></div>' +
     '<div class="pdx-more"><button type="button" class="pdx-btn pdx-btn-o" data-more hidden>Mostrar mais</button></div>' +
@@ -271,8 +272,8 @@
   /* ---------- eventos ---------- */
   mount.addEventListener('click', function (e) {
     if (e.target.closest('[data-comot]')) { COMOF = !COMOF; try { localStorage.setItem(CK, COMOF ? 'fechado' : 'aberto'); } catch (er) {} renderComo(); return; }
-    var t = e.target.closest('[data-tab]'); if (t) { S.tab = t.getAttribute('data-tab'); if (history.replaceState) history.replaceState(null, '', '#' + S.tab); render(); return; }
-    var c = e.target.closest('[data-ent]'); if (c) { var f = S.f[S.tab]; f.ent = c.getAttribute('data-ent'); f.n = POR_PAG; render(); return; }
+    var t = e.target.closest('[data-tab]'); if (t) { S.tab = t.getAttribute('data-tab'); if (history.replaceState) history.replaceState(null, '', '#' + S.tab); render(); aoTopo(); return; }
+    var c = e.target.closest('[data-ent]'); if (c) { var f = S.f[S.tab]; f.ent = c.getAttribute('data-ent'); f.n = POR_PAG; render(); aoTopo(); return; }
     var pk = e.target.closest('[data-pick]'); if (pk) { alterna(ATUAL[+pk.getAttribute('data-pick')]); render(); return; }
     var dp = e.target.closest('[data-dpick]'); if (dp) { var oo = ATUAL[+dp.getAttribute('data-dpick')]; alterna(oo); dp.textContent = SEL[chave(S.tab, oo)] ? '✓ Selecionada' : '+ Selecionar'; render(); return; }
     if (e.target.closest('[data-pickall]')) { ATUAL.forEach(function (x) { SEL[chave(S.tab, x)] = 1; }); guardaSel(); render(); return; }
@@ -364,14 +365,33 @@
   }
 
   /* ---------- dados ---------- */
+  /* ---------- barra dos filtros presa no topo ---------- */
+  var STK = $('[data-stk]'), PH = $('[data-stkph]'), FIX = false;
+  function menuH() { var m = document.querySelector('.iddm'); if (!m || m.classList.contains('iddm-hide')) return 0; var b = m.querySelector('.iddm-bar') || m; var r = b.getBoundingClientRect(); return Math.max(0, Math.round(r.bottom)); }
+  function presa() {
+    var dlg = $('[data-dlg]'); if (dlg && !dlg.hidden) return;
+    var off = menuH(), r = PH.getBoundingClientRect(), lr = $('[data-list]').getBoundingClientRect();
+    var h = FIX ? STK.offsetHeight : 0;
+    var on = r.top < off && lr.bottom > off + (h || 120) + 60;
+    if (on !== FIX) {
+      FIX = on;
+      if (on) { PH.style.height = STK.offsetHeight + 'px'; STK.classList.add('pdx-fix'); }
+      else { STK.classList.remove('pdx-fix'); PH.style.height = ''; STK.style.left = STK.style.width = STK.style.top = ''; }
+    }
+    if (FIX) { var w = mount.getBoundingClientRect(); STK.style.left = w.left + 'px'; STK.style.width = w.width + 'px'; STK.style.top = off + 'px'; }
+  }
+  function aoTopo() { if (!FIX) return; var y = PH.getBoundingClientRect().top + window.pageYOffset - menuH() - 8; window.scrollTo(0, y); }
+  var rq = 0; function agenda() { if (!rq) rq = requestAnimationFrame(function () { rq = 0; presa(); }); }
+  window.addEventListener('scroll', agenda, { passive: true }); window.addEventListener('resize', agenda);
+  var mm = document.querySelector('.iddm'); if (mm && window.MutationObserver) new MutationObserver(agenda).observe(mm, { attributes: true, attributeFilter: ['class'] }); if (mm) mm.addEventListener('transitionend', agenda);
   render();
   ORDEM.forEach(function (k) {
     fetch(BASE + FONTES[k].fich, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
       S.dados[k] = j.lista || []; S.gerado[k] = j.gerado;
-      var el = mount.querySelector('[data-cnt="' + k + '"]'); if (el) el.textContent = S.dados[k].filter(aberta).length;
+      Array.prototype.forEach.call(mount.querySelectorAll('[data-cnt="' + k + '"]'), function (el) { el.textContent = S.dados[k].filter(aberta).length; });
       if (k === S.tab) render();
       if (VER && k === VER[0]) { var vi = -1; ATUAL.forEach(function (o, i) { if (vi < 0 && String(o.id) === VER[1]) vi = i; }); VER = null; mount.scrollIntoView({ block: 'start' }); if (vi > -1) abrir(vi); }
-    }).catch(function () { S.dados[k] = false; var el = mount.querySelector('[data-cnt="' + k + '"]'); if (el) el.textContent = '–'; if (k === S.tab) render(); });
+    }).catch(function () { S.dados[k] = false; Array.prototype.forEach.call(mount.querySelectorAll('[data-cnt="' + k + '"]'), function (el) { el.textContent = '–'; }); if (k === S.tab) render(); });
   });
   if (FONTES[h0]) setTimeout(function () { mount.scrollIntoView({ block: 'start' }); }, 300);
 })();

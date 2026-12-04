@@ -350,6 +350,7 @@ html.pdx-lock,html.pdx-lock body{overflow:hidden}
 .pdx-r .pdx-val{grid-column:2;text-align:left;padding:0;display:flex;gap:8px;align-items:baseline}
 .pdx-r .pdx-val b{font-size:16px;margin:0}
 .pdx-se b{font-size:24px}
+.pdx-se i{font-size:11px;padding:4px 1px}
 .pdx-r .pdx-pick{bottom:14px;right:16px}
 .pdx-r .pdx-ref{display:none}
 }
@@ -393,3 +394,24 @@ html.pdx-lock,html.pdx-lock body{overflow:hidden}
 .pdx-selbar-t small{font-size:13px;color:rgba(255,255,255,.75)}
 .pdx-sb-l,.pdx-sb-p{font-size:14px;letter-spacing:0;text-transform:none;border-radius:40px;padding:9px 16px}
 @media (max-width:700px){.pdx-selbar{width:auto;margin-left:0;border-radius:12px}}
+
+/* ---------- filtros presos no topo ao descer (4 dez 2026) ---------- */
+.pdx-mt{display:none}
+.pdx-stk.pdx-fix{position:fixed;z-index:60;padding:10px 0 12px;background:#f5f7f3;box-shadow:0 14px 24px -18px rgba(20,48,30,.35);transition:top .3s ease}
+.pdx-stk.pdx-fix:before{content:"";position:absolute;top:0;bottom:0;left:-100vw;right:-100vw;background:#f5f7f3;z-index:-1;box-shadow:0 1px 0 var(--line)}
+.pdx-fix .pdx-mt{display:flex;gap:6px;margin-bottom:10px}
+.pdx-mtb{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;font-family:inherit;font-size:14px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:40px;cursor:pointer}
+.pdx-mtb i{font-style:normal;font-size:12.5px;font-weight:700;color:var(--c);background:#f1f4ef;border-radius:20px;padding:1px 8px}
+.pdx-mtb:hover{border-color:var(--c)}
+.pdx-mtb.pdx-on{background:var(--c);border-color:var(--c);color:#fff}
+.pdx-mtb.pdx-on i{background:rgba(255,255,255,.2);color:#fff}
+.pdx-fix .pdx-bar{margin-top:0;padding:10px 14px}
+.pdx-fix .pdx-chip{padding:6px 12px}
+.pdx-fix .pdx-q input,.pdx-fix .pdx-tools select{height:38px}
+@media (max-width:700px){
+.pdx-stk.pdx-fix{padding:8px 0 10px}
+.pdx-fix .pdx-mt{margin-bottom:8px}
+.pdx-mtb{flex:1;justify-content:center;padding:7px 8px;font-size:13px}
+.pdx-fix .pdx-bar{padding:0;border:0;background:none}
+.pdx-fix .pdx-chips,.pdx-fix .pdx-tools select{display:none}
+}
