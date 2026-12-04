@@ -561,3 +561,13 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 .pde-hd p.pde-hd-nc{display:flex;gap:12px;align-items:flex-start;max-width:62ch;margin:26px 0 0!important;padding:14px 18px!important;border-left:3px solid #8cc63f;border-radius:0 6px 6px 0;background:rgba(255,255,255,.06);font-size:14px!important;line-height:1.6!important;color:rgba(255,255,255,.82)!important}
 .pde-hd-nc svg{width:20px;height:20px;flex-shrink:0;margin-top:1px;fill:none;stroke:#8cc63f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .pde-hd-nc b{color:#fff}
+/* Catálogo PDF: fichas separadas por uma linha, sem caixa (4 dez 2026) */
+#pde-print .fx{margin:0;padding:6mm 0 6.5mm;border:0;border-bottom:.3mm solid #d9e1d6;border-radius:0;background:none}
+#pde-print .fx-hd{padding-bottom:0;margin-bottom:3.5mm;border-bottom:0}
+#pde-print .fx-lg{border-color:#eef1ec}
+#pde-print .fx-ttl span{font-size:7.6px;font-weight:700;letter-spacing:.02em;text-transform:none;color:#5a8f22}
+#pde-print .fx-ttl span em{letter-spacing:0}
+#pde-print .fx-ttl h2{font-size:14.5px;line-height:1.2}
+#pde-print .fx-p{font-size:9px;line-height:1.62}
+#pde-print .fx-sets span{font-size:7px;letter-spacing:0;text-transform:none;background:none;border:1px solid #dfe6db}
+#pde-print .fx-dt em{font-size:5.6px;letter-spacing:0;text-transform:none}
