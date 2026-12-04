@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T09:22:03.375Z",
+ "gerado": "2026-12-04T11:08:58.073Z",
  "tipoUsado": "0",
  "total": 1434,
  "entidades": {
@@ -28,6 +28,7 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "Fusion for Energy(F4E)": 6,
   "European Commission, DG SANTE - Health and Food Safety": 5,
   "European Commission, DG JRC - Joint Research Centre": 100,
   "European Training Foundation (ETF)": 6,
@@ -38,7 +39,6 @@
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 7,
   "Europäische Kommission, Gemeinsame Forschungsstelle (JRC)": 25,
   "European Centre for Disease Prevention and Control": 11,
-  "Fusion for Energy(F4E)": 5,
   "European Commission, DG COMM - Communication": 30,
   "Europäische Kommission, DG COMM - Communication": 8,
   "European Union Agency for Asylum": 16,
@@ -52,13 +52,13 @@
   "European Banking Authority": 8,
   "European Commission, DG CNECT - Communications Networks, Content and Technology": 9,
   "European Parliament, SG - Directorate-General for Infrastructure and Logistics": 6,
-  "European Commission, DG AGRI - Agriculture and Rural Development": 2,
   "Commissione europea, OIB - Office for Infrastructure and Logistics in Brussels": 8,
   "European Commission, DG DEFIS - Defence Industry and Space": 3,
   "European Union Drugs Agency": 2,
   "European Union Intellectual Property Office": 15,
   "European External Action Service (EEAS)": 12,
   "European Cybersecurity Industrial, Technology and Research Competence Centre": 1,
+  "European Commission, DG AGRI - Agriculture and Rural Development": 1,
   "European Defence Agency": 6,
   "European Fisheries Control Agency (EFCA)": 2,
   "European Commission, FPI - Service for Foreign Policy Instruments": 6,
@@ -69,9 +69,9 @@
   "European Union Agency for Cybersecurity (ENISA)": 2,
   "European Foundation for the Improvement of Living and Working Conditions": 3,
   "European Commission, DG JUST - Justice and Consumers": 3,
-  "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 3,
   "European Commission, DG ENV - Environment": 7,
   "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 5,
+  "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 3,
   "European Commission, DG MOVE - Mobility and Transport": 4,
   "European Commission, DG CLIMA - Climate Action": 1,
   "Comisión Europea, DG COMM - Communication": 1,
@@ -290,6 +290,124 @@
   "FRONTEX | European Border and Coast Guard Agency (FRONTEX)": 1
  },
  "exemplos": [
+  {
+   "apiVersion": "2.160",
+   "reference": "ff585bd1-10f2-4468-a5e9-f48116c5dba5F4Een",
+   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Supply of the RF Power System for IFMIF-DONES",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Supply of the RF Power System for IFMIF-DONES",
+   "accessRestriction": false,
+   "checksum": "23D98793D77FC4296DC3FD1ECD3EA211B4AD1338B06DC4CF5D6CFF5FC87532A2",
+   "metadata": {
+    "procedureType": [
+     "NEGOTIATED_COMPETITIVE"
+    ],
+    "es_SortDate": [
+     "2026-12-04T01:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "description": [
+     "The scope of this contract is the supply of the IFMIF-DONES RF Power System (RFPS) and associated support services. The RFPS comprises the complete RF power delivery system required to operate the accelerator RF cavities, including the RF Power Amplification Systems, RF combining and transmission equipment, protection and auxiliary systems, Low-Level RF (LLRF), Local Instrumentation and Control Systems (LICS), and the associated interfaces and supporting equipment. The RFPS baseline comprises 56 RF Units distributed across the RFQ, MEBT and Cryomodule RF Blocks, with power configurations ranging from 20 kW to 200 kW Continuous Wave (CW)."
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Supply of the RF Power System for IFMIF-DONES"
+    ],
+    "type": [
+     "0"
+    ],
+    "esST_checksum": [
+     "23D98793D77FC4296DC3FD1ECD3EA211B4AD1338B06DC4CF5D6CFF5FC87532A2"
+    ],
+    "cftId": [
+     "ff585bd1-10f2-4468-a5e9-f48116c5dba5"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "callIdentifier": [
+     "F4E-OPE-2075"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "REFERENCE": [
+     "ff585bd1-10f2-4468-a5e9-f48116c5dba5F4Een"
+    ],
+    "additionalCpvs": [
+     "[]"
+    ],
+    "identifier": [
+     "ff585bd1-10f2-4468-a5e9-f48116c5dba5"
+    ],
+    "caName": [
+     "Fusion for Energy(F4E)"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-12-04T12:00:22.912+0100"
+    ],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-01-27T16:00:00.000+0000"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-04T12:00:22.912+0100"
+    ],
+    "closingDate": [
+     "2027-01-27T16:00:00Z"
+    ],
+    "url": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "lots": [
+     "[]"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-04T12:00:22.906+0100"
+    ],
+    "mainCpv": [
+     "31600000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"31600000\",\"supplementaryCode\":[]}"
+    ],
+    "startDate": [
+     "2026-12-04T01:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Supply of the RF Power System for IFMIF-DONES. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+  },
   {
    "apiVersion": "2.160",
    "reference": "73ff5b11-2288-49de-b36a-657d122975c4-PIN",
@@ -645,189 +763,6 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Technical modifications and maintenance of an existing automatic High-Pressure Water Mist Fire Suppression system at the JRC-Geel site. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5af347f8-7557-40cf-b65a-baccbf489282-PIN"
-  },
-  {
-   "apiVersion": "2.160",
-   "reference": "eb528563-439f-4dc0-a390-6726361bd683-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/eb528563-439f-4dc0-a390-6726361bd683-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Strategic communication services",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Strategic communication services",
-   "accessRestriction": false,
-   "checksum": "F80F8677E5497E7E892CAF7E9E73A3C55311E9D6182F945AA24BAE99C636C805",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-04T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352386"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e61e1e\",\"sortKey\":\"00003\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_A_Contact_details_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e61e1e\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex A Contact details\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62847\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_B3_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e62847\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex B3\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e61e1f\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_B1_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e61e1f\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex B1\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62846\",\"sortKey\":\"00005\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_B2_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e62846\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex B2\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62848\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_C_Declaration_Exclusion_Selection_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e62848\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex C Declaration Exclusion Selection\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62849\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_D_professional_technical_capacity_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e62849\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex D professional technical capacity\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284a\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_E_Financial_solvency_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex E Financial solvency\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284b\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_F_Decl_Minimum-req_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284b\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex F Decl Minimum-req\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284c\",\"sortKey\":\"00011\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_G_Scenario_financial_proposal_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284c\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex G Scenario financial proposal\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284d\",\"sortKey\":\"00013\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Appendix_I_ETF_brand_guidelines_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284d\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Appendix I ETF brand guidelines\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284e\",\"sortKey\":\"00014\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Appendix_II_EIGE_brand_guidelines_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284e\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Appendix II EIGE brand guidelines\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284f\",\"sortKey\":\"00012\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Draft_contract_Strategic_communication_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284f\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Draft contract Strategic communication\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62853\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Tender_Specifications_Strategic_Communication_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537f73523\",\"attachmentID\":\"090166e537f735da\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Tender Specifications Strategic Communication\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e92141\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Invitation_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e90119\",\"attachmentID\":\"090166e537e92141\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Invitation\",\"languageCode\":\"EN\"}]}"
-    ],
-    "callIdentifier": [
-     "ETF/2026/OP/0010"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "eb528563-439f-4dc0-a390-6726361bd683-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-02-11T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-02-11T16:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/eb528563-439f-4dc0-a390-6726361bd683-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-04T05:02:18.974+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "79000000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"79000000\"}"
-    ],
-    "startDate": [
-     "2026-12-04T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-02-12T10:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "The European Training Foundation (ETF) and the European Institute for Gender Equality (EIGE) are seeking support in designing and implementing communication strategies and campaigns to support their corporate and activity-level objectives. The contractor will provide advice, direction, specialist capacity and evaluation across the areas listed below:\n- Strategy, audience and messages\n- Campaign design and direction\n- Digital presence and discoverability\n- Measurement, evaluation and learning\n- Capacity building, internal communication and risk\n- Artificial intelligence in communication practice"
-    ],
-    "title": [
-     "Strategic communication services"
-    ],
-    "esST_checksum": [
-     "F80F8677E5497E7E892CAF7E9E73A3C55311E9D6182F945AA24BAE99C636C805"
-    ],
-    "cftId": [
-     "eb528563-439f-4dc0-a390-6726361bd683-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "eb528563-439f-4dc0-a390-6726361bd683-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Rome"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "1600000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"846010-2026\",\"236/2026\",\"2026-12-04T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "1600000"
-    ],
-    "caName": [
-     "Strategic communication services"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-04T05:02:19.001+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-04T05:02:19.001+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/eb528563-439f-4dc0-a390-6726361bd683-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=eb528563-439f-4dc0-a390-6726361bd683\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0003\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"ETF/2026/OP/0010\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1600000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Strategic communication services\",\"description\":\"The European Training Foundation (ETF) and the European Institute for Gender Equality (EIGE) are seeking support in designing and implementing communication strategies and campaigns to support their corporate and activity-level objectives. The contractor will provide advice, direction, specialist capacity and evaluation across the areas listed below:\\n- Strategy, audience and messages\\n- Campaign design and direction\\n- Digital presence and discoverability\\n- Measurement, evaluation and learning\\n- Capacity building, internal communication and risk\\n- Artificial intelligence in communication practice\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-12+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-11+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-03+01:00\",\"endTime\":\"2027-02-03+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Training Foundation (ETF)\",\"link\":\"https://www.etf.europa.eu/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-04T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Strategic communication services. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/eb528563-439f-4dc0-a390-6726361bd683-CN"
   }
  ]
 }
