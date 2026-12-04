@@ -337,7 +337,7 @@ html.pdx-lock,html.pdx-lock body{overflow:hidden}
 .pdx-r .pdx-val b{font-size:18px}
 .pdx-r .pdx-pick{top:auto;bottom:18px;right:20px}
 .pdx-se{display:block;text-align:center;border:1px solid #cfdccb;border-radius:6px;overflow:hidden;background:#fff}
-.pdx-se em{display:block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--g);background:#eef3ea;padding:4px 0}
+.pdx-se em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--g);background:#eef3ea;padding:4px 0}
 .pdx-se b{display:block;font-size:28px;font-weight:800;line-height:1;padding:8px 0 2px;color:var(--ink)}
 .pdx-se b.pdx-se-t{font-size:15px;padding:10px 0 2px}
 .pdx-se>span{display:block;font-size:12.5px;color:var(--mut);padding-bottom:6px}
@@ -350,7 +350,7 @@ html.pdx-lock,html.pdx-lock body{overflow:hidden}
 .pdx-r .pdx-val{grid-column:2;text-align:left;padding:0;display:flex;gap:8px;align-items:baseline}
 .pdx-r .pdx-val b{font-size:16px;margin:0}
 .pdx-se b{font-size:24px}
-.pdx-se i{font-size:11px;padding:4px 1px}
+.pdx-se i{font-size:12px;padding:4px 2px;line-height:1.3}
 .pdx-r .pdx-pick{bottom:14px;right:16px}
 .pdx-r .pdx-ref{display:none}
 }
