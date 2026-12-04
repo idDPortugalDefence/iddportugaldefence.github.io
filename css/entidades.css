@@ -557,3 +557,7 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 .pde-db-s .pde-upd{margin-top:0;padding-top:14px;font-size:14px}
 @media (max-width:800px){.pde-db{grid-template-columns:1fr;gap:24px;padding:24px 20px}.pde-dh{padding:26px 20px;min-height:200px}.pde-dh h2{font-size:22px}}
 .pde-panel .pde-back{align-self:flex-start}
+.pde-hd-btn{font-size:16px!important;letter-spacing:0!important;text-transform:none!important;border-radius:4px!important}
+.pde-hd p.pde-hd-nc{display:flex;gap:12px;align-items:flex-start;max-width:62ch;margin:26px 0 0!important;padding:14px 18px!important;border-left:3px solid #8cc63f;border-radius:0 6px 6px 0;background:rgba(255,255,255,.06);font-size:14px!important;line-height:1.6!important;color:rgba(255,255,255,.82)!important}
+.pde-hd-nc svg{width:20px;height:20px;flex-shrink:0;margin-top:1px;fill:none;stroke:#8cc63f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pde-hd-nc b{color:#fff}
