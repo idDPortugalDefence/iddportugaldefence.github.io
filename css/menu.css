@@ -186,3 +186,5 @@ html.iddm-fllock,html.iddm-fllock body{overflow:hidden}
 .iddm-fl-d,.iddm-fl-b{min-width:0;box-sizing:border-box}
 .iddm-fl-b iframe{width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;padding:0!important;position:static!important}
 .iddm-fl-b .fluid-width-video-wrapper{padding:0!important;width:100%!important}
+.iddm .iddm-rs .iddm-w,.iddm.iddm-sm .iddm-rs .iddm-w{height:auto}
+.iddm .iddm-sr form.iddm-w,.iddm.iddm-sm .iddm-sr form.iddm-w{height:80px}
