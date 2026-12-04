@@ -282,3 +282,44 @@ html.pdx-lock,html.pdx-lock body{overflow:hidden}
   #pdx-print.wk .pdc-cv-in,#pdx-print.wk .pdc-cb-in{padding:14mm 14mm 12mm}
   #pdx-print.wk .pdc-cv-mid{margin-top:30mm}
 }
+
+/* ---------- legibilidade (4 dez 2026) ---------- */
+.pdx-tab small{font-size:13px}
+.pdx-tab i{font-size:13px;padding:4px 11px}
+.pdx-chip{font-size:14px}
+.pdx-q input,.pdx-tools select{font-size:15px}
+.pdx-info{font-size:14px}
+.pdx-lnk{font-size:14px}
+.pdx-op-b{padding:22px 24px}
+.pdx-tag{font-size:12px;letter-spacing:.02em;text-transform:none}
+.pdx-new,.pdx-nt{font-size:12px;letter-spacing:0;text-transform:none;border-radius:20px;padding:2px 9px}
+.pdx-ref{font-size:12.5px}
+.pdx-t{font-size:17px;margin:12px 0 8px}
+.pdx-meta{font-size:14px;gap:6px 16px}
+.pdx-val small,.pdx-dg small,.pdx-obj span{font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:600}
+.pdx-val b{font-size:17px}
+.pdx-dl b{font-size:14px}
+.pdx-dl small{font-size:13px}
+.pdx-pick{font-size:12.5px;padding:6px 13px}
+.pdx-btn{font-size:14px;letter-spacing:0;text-transform:none}
+.pdx-sb-l,.pdx-sb-p{font-size:13px;letter-spacing:0;text-transform:none}
+.pdx-selbar-t small{font-size:13px}
+.pdx-dh .pdx-tag{font-size:13px}
+.pdx-dh p{font-size:15px}
+.pdx-obj p{font-size:15px}
+.pdx-kv{font-size:15px}
+.pdx-nf label{font-size:13px;letter-spacing:0;text-transform:none}
+.pdx-nf label small{font-size:13px}
+.pdx-nota{font-size:13px}
+.pdx-aviso{font-size:13px}
+.pdx-como-h{padding:18px 22px}
+.pdx-como-h b{font-size:16px}
+.pdx-como-h small{font-size:13px}
+.pdx-como-h i{font-size:13px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid #d5ddd2;border-radius:40px;white-space:nowrap}
+.pdx-como-h i:after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+.pdx-como-h[aria-expanded="true"] i:after{transform:rotate(-135deg) translate(-2px,0)}
+.pdx-como-h:hover i{border-color:var(--c)}
+.pdx-como-l{gap:24px;padding:6px 22px 20px}
+.pdx-como-l li{font-size:14.5px;line-height:1.65}
+.pdx-como-a{font-size:14px;margin:0 22px 20px}
+@media (max-width:640px){.pdx-como-h small{display:none}}
