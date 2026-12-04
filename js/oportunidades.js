@@ -31,6 +31,17 @@
     var t = n <= 0 ? 'Termina hoje' : n === 1 ? 'Termina amanhã' : 'Faltam ' + n + ' dias';
     return '<span class="pdx-dl' + cls + '"><b>' + t + '</b><small>' + esc(quando(o.prazo)) + '</small></span>';
   }
+  function selo(o, hora) {
+    if (!o.prazo) return '<span class="pdx-se"><em>Prazo</em><b class="pdx-se-t">no anúncio</b><i>ver fonte</i></span>';
+    var d = new Date(o.prazo), ma = MES[d.getMonth()].slice(0, 3) + ' ' + d.getFullYear();
+    if (o.dps || (o.programa === 'Concurso' && /\bDPS\b|dynamic purchasing/i.test(o.titulo || ''))) return '<span class="pdx-se"><em>Sempre aberto</em><b class="pdx-se-t">até</b><span>' + ma + '</span><i>pedido a qualquer altura</i></span>';
+    var n = dias(o.prazo), cls = n <= 3 ? ' pdx-hot' : n <= 7 ? ' pdx-warm' : '';
+    var t = n <= 0 ? 'termina hoje' : n === 1 ? 'termina amanhã' : 'faltam ' + n + ' dias';
+    var h = hora && String(o.prazo).slice(-8) !== '23:59:00' ? '<small>até às ' + tfmt(o.prazo) + '</small>' : '';
+    return '<span class="pdx-se' + cls + '"><em>Prazo</em><b>' + d.getDate() + '</b><span>' + ma + '</span>' + h + '<i>' + t + '</i></span>';
+  }
+  function pubD(k, o) { return k === 'nacionais' ? o.enviado : k === 'nato' ? o.nopo : o.abertura; }
+  function grupo(t, h) { return h ? '<div class="pdx-gp"><h3>' + esc(t) + '</h3><div class="pdx-gp-g">' + h + '</div></div>' : ''; }
   function row(l, v) { return v ? '<div class="pdx-kv"><span>' + esc(l) + '</span><b>' + v + '</b></div>' : ''; }
   function match(q, campos) { if (!q) return true; var h = norm(campos.join(' ')); return norm(q).split(/\s+/).every(function (w) { return h.indexOf(w) > -1; }); }
 
@@ -58,7 +69,10 @@
             row('Tipo de procedimento', esc(o.tipoProc)) + row('Tipo de contrato', esc(o.tipoContr)) + row('CPV', esc(o.cpv)) + row('Lotes', o.lotes ? String(o.lotes) : '') +
             row('Local de execução', esc([o.localidade, o.concelho, o.distrito].filter(function (x, i, a) { return x && a.indexOf(x) === i; }).join(', ') || 'Vários locais')) +
             row('Prazo de execução', esc(String(o.execucao || '').toLowerCase())) + row('Plataforma eletrónica', esc(o.plataforma)) + row('Fundos UE', o.fundosUE ? 'Sim' : ''),
-          botao: 'Ver anúncio no Diário da República', nota: '' };
+          botao: 'Ver anúncio no Diário da República', nota: '',
+          chips: [o.tipoProc, o.tipoContr, o.concelho || o.distrito, o.fundosUE ? 'Fundos UE' : ''], valSub: o.execucao ? 'Prazo de execução: ' + String(o.execucao).toLowerCase() : '', pubSub: o.plataforma ? 'Plataforma ' + o.plataforma : '',
+          grupos: grupo('O que se pede', row('CPV', esc(o.cpv)) + row('Local de execução', esc([o.localidade, o.concelho, o.distrito].filter(function (x, i, a) { return x && a.indexOf(x) === i; }).join(', ') || 'Vários locais')) + row('Lotes', o.lotes ? String(o.lotes) : '')) +
+            grupo('Identificação', row('Anúncio', 'n.º ' + esc(o.id)) + row('Referência interna', esc(o.ref)) + row('Serviço', esc(o.servico))) };
       }
     },
     nato: {
@@ -81,6 +95,9 @@
             row('Lançamento previsto da solicitação', esc(dfmt(o.lancamento))) + row(o.prazoFBO ? 'Data indicada na oportunidade' : 'Fecho previsto da solicitação', esc(o.prazo ? quando(o.prazo) : '')) +
             row('Adjudicação prevista', esc(dfmt(o.adjudicacao))),
           botao: 'Ver no ' + plat,
+          chips: [NTIPO[o.tipo] || o.tipo], pubSub: '', valL2: o.valor == null ? 'Entidade' : '', val2: o.valor == null ? o.entidade : '',
+          grupos: grupo('Calendário', row('Lançamento previsto da solicitação', esc(dfmt(o.lancamento))) + row('Data indicada na oportunidade', o.prazoFBO && o.prazo ? esc(quando(o.prazo)) : '') + row('Adjudicação prevista', esc(dfmt(o.adjudicacao)))) +
+            grupo('Identificação', row('Referência', esc(o.ref)) + row('Tipo', esc(o.tipo + (NTIPO[o.tipo] ? ' · ' + NTIPO[o.tipo] : ''))) + row('Entidade', esc(o.entidadeNome))),
           nota: 'A participação em concursos NATO está sujeita às regras de cada entidade, incluindo o registo na plataforma e a declaração de elegibilidade pelas autoridades nacionais. A idD pode ajudar neste processo.' };
       }
     },
@@ -103,6 +120,9 @@
           obj: o.objetivo ? o.objetivo + (o.objetivo.length >= 600 ? '…' : '') : '',
           linhas: row('Referência', esc(o.ref)) + row('Modalidade', (o.dps || /\bDPS\b|dynamic purchasing/i.test(o.titulo || '')) ? 'Sistema de aquisição dinâmico: as empresas podem pedir a admissão a qualquer momento até ao fim do prazo' : '') + row('Entidade', esc(UENOME[o.entidade] || o.entidade)) + row('Tipo de procedimento', esc(PROC[o.procedimento] || (/^\d+$/.test(o.procedimento || '') ? '' : o.procedimento))) + row('CPV', esc(o.cpv)) + row('Publicação', esc(dfmt(o.abertura))) +
             row('Plataforma de submissão', o.plataforma && !/funding-tenders/.test(o.plataforma) ? '<a href="' + esc(o.plataforma) + '" target="_blank" rel="noopener">' + esc((o.plataforma.match(/^https?:\/\/([^/]+)/) || [])[1] || o.plataforma) + '</a>' : ''),
+          chips: [o.estado === 'previsto' ? 'Previsto' : ''], valL2: PROC[o.procedimento] ? 'Procedimento' : 'Entidade', val2: PROC[o.procedimento] || o.entidade,
+          grupos: grupo('Identificação', row('Referência', esc(o.ref)) + row('Entidade', esc(UENOME[o.entidade] || o.entidade)) + row('CPV', esc(o.cpv))) +
+            grupo('Submissão', row('Modalidade', (o.dps || /\bDPS\b|dynamic purchasing/i.test(o.titulo || '')) ? 'Sistema de aquisição dinâmico: as empresas podem pedir a admissão a qualquer momento até ao fim do prazo' : '') + row('Plataforma de submissão', o.plataforma && !/funding-tenders/.test(o.plataforma) ? '<a href="' + esc(o.plataforma) + '" target="_blank" rel="noopener">' + esc((o.plataforma.match(/^https?:\/\/([^/]+)/) || [])[1] || o.plataforma) + '</a>' : '')),
           botao: 'Ver no portal Funding & Tenders', nota: 'Os concursos das agências e serviços da UE estão abertos a empresas estabelecidas na UE, isoladas ou em agrupamento. A documentação e a submissão estão indicadas no anúncio.' };
         var hoje = new Date().toISOString().slice(0, 10);
         return { tag: (o.programa === 'FED' ? 'Fundo Europeu de Defesa' : 'EDIP · Programa para a Indústria de Defesa') + (o.usi ? ' · Ucrânia (USI)' : ''), titulo: o.titulo, texto: o.concurso,
@@ -110,7 +130,10 @@
           obj: o.objetivo ? o.objetivo + (o.objetivo.length >= 600 ? '…' : '') : '',
           linhas: row('Código do tópico', esc(o.id)) + row('Concurso', esc(o.call)) + row('Tipo de ação', esc(o.tipoAcao)) + row('Abertura', esc(dfmt(o.abertura))) +
             row(o.multi ? 'Datas de candidatura' : 'Prazo de candidatura', esc((o.prazos || []).map(function (d) { return dfmt(d + 'T12:00:00') + (d < hoje ? ' (passou)' : ''); }).join(' · '))),
-          botao: 'Ver no portal Funding & Tenders', nota: '' };
+          botao: 'Ver no portal Funding & Tenders', nota: '',
+          chips: [o.tipoAcao ? o.tipoAcao.replace(/^EDF\s*/, '') : '', o.multi ? 'Várias datas de candidatura' : '', o.estado === 'previsto' ? 'Previsto' : ''], valSub: o.call || '',
+          grupos: grupo('Identificação', row('Código do tópico', esc(o.id)) + row('Concurso', esc(o.call)) + row('Tipo de ação', esc(o.tipoAcao))) +
+            grupo('Datas', row(o.multi ? 'Datas de candidatura' : 'Prazo de candidatura', esc((o.prazos || []).map(function (d) { return dfmt(d + 'T12:00:00') + (d < hoje ? ' (passou)' : ''); }).join(' · ')))) };
       }
     }
   };
@@ -167,11 +190,14 @@
   function cartao(k, o, i) {
     var c = FONTES[k].cartao(o);
     var on = SEL[chave(k, o)];
-    return '<article class="pdx-op' + (on ? ' pdx-picked' : '') + '" style="--c:' + FONTES[k].cor + '"><button type="button" class="pdx-pick' + (on ? ' pdx-on' : '') + '" data-pick="' + i + '" aria-pressed="' + !!on + '">' + (on ? '✓ Selecionada' : '+ Selecionar') + '</button><button type="button" class="pdx-op-b" data-open="' + i + '">' +
-      '<span class="pdx-top"><span class="pdx-tag">' + esc(c.tag) + '</span>' + (c.extra ? '<span class="pdx-new">' + esc(c.extra) + '</span>' : '') + (NOTAS[chave(k, o)] ? '<span class="pdx-nt">Nota</span>' : '') + '<span class="pdx-ref">' + esc(c.ref) + '</span></span>' +
+    var pb = pubD(k, o), temVal = !/^(Publicado|Abertura)$/.test(c.valL) && c.val !== '—';
+    return '<article class="pdx-op pdx-r' + (on ? ' pdx-picked' : '') + '" style="--c:' + FONTES[k].cor + '"><button type="button" class="pdx-op-b" data-open="' + i + '">' + selo(o) +
+      '<span class="pdx-bd"><span class="pdx-top"><span class="pdx-tag">' + esc(c.tag) + '</span>' + (c.extra ? '<span class="pdx-new">' + esc(c.extra) + '</span>' : '') + (NOTAS[chave(k, o)] ? '<span class="pdx-nt">Nota</span>' : '') + '<span class="pdx-ref">' + esc(c.ref) + '</span></span>' +
       '<span class="pdx-t">' + esc(c.titulo) + '</span>' +
       '<span class="pdx-meta">' + c.meta.filter(Boolean).map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</span>' +
-      '<span class="pdx-foot"><span class="pdx-val"><small>' + esc(c.valL) + '</small><b>' + esc(c.val) + '</b></span>' + prazoHtml(o) + '</span></button></article>';
+      (pb ? '<span class="pdx-pub">Publicado a ' + esc(dfmt(pb)) + '</span>' : '') + '</span>' +
+      '<span class="pdx-val">' + (temVal ? '<small>' + esc(c.valL) + '</small><b>' + esc(c.val) + '</b>' : '') + '</span></button>' +
+      '<button type="button" class="pdx-pick' + (on ? ' pdx-on' : '') + '" data-pick="' + i + '" aria-pressed="' + !!on + '">' + (on ? '✓ Selecionada' : '+ Selecionar') + '</button></article>';
   }
   var ATUAL = [];
   function lista(k) {
@@ -223,12 +249,16 @@
   }
   function abrir(i) {
     var k = S.tab, o = ATUAL[i]; if (!o) return; var D = FONTES[k].detalhe(o);
-    $('[data-body]').innerHTML = '<div class="pdx-dh" style="--c:' + FONTES[k].cor + '"><span class="pdx-tag">' + esc(D.tag) + '</span><h2>' + esc(D.titulo) + '</h2>' + (D.texto ? '<p>' + esc(D.texto) + '</p>' : '') + '</div>' +
-      '<div class="pdx-dg"><div><small>' + esc(D.valL) + '</small><b>' + esc(D.val) + '</b></div><div>' + prazoHtml(o) + '</div></div>' +
+    var pb = pubD(k, o), nt = NOTAS[chave(k, o)] || '', ch = (D.chips || []).filter(Boolean);
+    var v = D.val2 ? [D.valL2, D.val2, ''] : [D.valL, D.val, D.valSub || ''];
+    $('[data-body]').innerHTML = '<div class="pdx-dh" style="--c:' + FONTES[k].cor + '"><span class="pdx-tag">' + esc(D.tag) + '</span><h2>' + esc(D.titulo) + '</h2>' + (D.texto ? '<p>' + esc(D.texto) + '</p>' : '') +
+      (ch.length ? '<div class="pdx-dch">' + ch.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' : '') + '</div>' +
+      '<div class="pdx-k3"><div class="pdx-k3-s">' + selo(o, true) + '</div><div><small>' + esc(v[0]) + '</small><b' + (String(v[1]).length > 14 ? ' class="pdx-k3-p"' : '') + '>' + esc(v[1]) + '</b>' + (v[2] ? '<p>' + esc(v[2]) + '</p>' : '') + '</div>' +
+      '<div><small>Publicado</small><b class="pdx-k3-d">' + (pb ? esc(dfmt(pb)) : '—') + '</b>' + (D.pubSub ? '<p>' + esc(D.pubSub) + '</p>' : '') + '</div></div>' +
       (D.obj ? '<div class="pdx-obj"><span>Objetivo (texto original)</span><p>' + esc(D.obj) + '</p></div>' : '') +
-      '<div class="pdx-kvs">' + D.linhas + '</div>' +
+      '<div class="pdx-gps">' + (D.grupos || grupo('Detalhes', D.linhas)) + '</div>' +
       '<div class="pdx-acts"><a class="pdx-btn" href="' + esc(o.link) + '" target="_blank" rel="noopener">' + esc(D.botao) + ' ↗</a><button type="button" class="pdx-btn pdx-btn-o" data-dpick="' + i + '">' + (SEL[chave(k, o)] ? '✓ Selecionada' : '+ Selecionar') + '</button></div>' +
-      '<div class="pdx-nf"><label for="pdx-nota-t">Nota interna <small>Aparece no catálogo PDF. Fica guardada só neste browser.</small></label><textarea id="pdx-nota-t" data-nota="' + i + '" rows="3" placeholder="Ex.: Responsável: Ana · decidir até 5 dez · pedir DoE">' + esc(NOTAS[chave(k, o)] || '') + '</textarea></div>' +
+      '<div class="pdx-nf' + (nt ? ' pdx-nf-on' : '') + '"><button type="button" class="pdx-nf-b" data-nfb><span>Nota interna para o catálogo PDF</span><b>+ Acrescentar nota</b></button><label for="pdx-nota-t">Nota interna <small>Aparece no catálogo PDF. Fica guardada só neste browser.</small></label><textarea id="pdx-nota-t" data-nota="' + i + '" rows="3" placeholder="Ex.: Responsável: Ana · decidir até 5 dez · pedir DoE">' + esc(nt) + '</textarea></div>' +
       (D.nota ? '<p class="pdx-nota">' + esc(D.nota) + '</p>' : '');
     $('[data-dlg]').hidden = false; document.documentElement.classList.add('pdx-lock'); if (!HIST) { try { history.pushState({ pdxdlg: 1 }, ''); HIST = true; } catch (er) {} }
     var x = $('.pdx-x'); if (x) x.focus();
@@ -249,6 +279,7 @@
     if (e.target.closest('[data-selclear]')) { SEL = {}; S.soSel = false; guardaSel(); render(); return; }
     if (e.target.closest('[data-selview]')) { S.soSel = !S.soSel; render(); return; }
     if (e.target.closest('[data-pdf]')) { catalogo(); return; }
+    if (e.target.closest('[data-nfb]')) { var nf = e.target.closest('.pdx-nf'); nf.classList.add('pdx-nf-on'); var ta = nf.querySelector('textarea'); if (ta) ta.focus(); return; }
     var o = e.target.closest('[data-open]'); if (o) { abrir(+o.getAttribute('data-open')); return; }
     if (e.target.closest('[data-more]')) { S.f[S.tab].n += POR_PAG; render(); return; }
     if (e.target.closest('[data-close]')) fechar();
