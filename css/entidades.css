@@ -505,7 +505,8 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 .pde-st.pde-st-z:hover{border-color:inherit;background:inherit}
 /* Legibilidade e cartões mais leves (4 dez 2026) */
 .pde-cb small{display:none!important}
-.pde-dts{display:none!important}
+.pde-dts{margin-top:14px}
+.pde-dt em{font-size:11px;letter-spacing:.02em;text-transform:none}
 .pde-kvs > span:nth-child(3){display:none}
 .pde-cb b{margin:0 0 4px;font-size:18px;line-height:1.3}
 .pde-kvs{gap:8px;margin:12px 0 0}
