@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-04T07:35:36.767Z",
+ "gerado": "2026-12-04T09:22:03.375Z",
  "tipoUsado": "0",
  "total": 1434,
  "entidades": {
@@ -28,11 +28,11 @@
   "109": 1,
   "127": 2,
   "138": 35,
-  "European Maritime Safety Agency": 4,
-  "European Union Agency for the Space Programme": 19,
   "European Commission, DG SANTE - Health and Food Safety": 5,
   "European Commission, DG JRC - Joint Research Centre": 100,
   "European Training Foundation (ETF)": 6,
+  "European Maritime Safety Agency": 4,
+  "European Union Agency for the Space Programme": 19,
   "European Parliament, SG - Directorate-General for Communication": 4,
   "European Commission, DG HR - Human Resources and Security": 6,
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 7,
@@ -292,367 +292,6 @@
  "exemplos": [
   {
    "apiVersion": "2.160",
-   "reference": "df9a896c-fcb9-4c31-ac77-e65f70ed6e90-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/df9a896c-fcb9-4c31-ac77-e65f70ed6e90-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Telecommunication Services",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Telecommunication Services",
-   "accessRestriction": false,
-   "checksum": "F06BDFA745225D6A07FF07456ADD316D92086C1A393304E44F64EEDDA0CC828E",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-04T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352430"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e8b236\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"A.42 List of documents to be submitted by tenderers_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e83be7\",\"attachmentID\":\"090166e537e8b236\",\"publicationDate\":\"2026-12-04T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"A.42 List of documents to be submitted by tenderers\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e8b238\",\"sortKey\":\"00005\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"A.01 Tenderer Checklist_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e83be7\",\"attachmentID\":\"090166e537e8b238\",\"publicationDate\":\"2026-12-04T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"A.01 Tenderer Checklist\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537f74c49\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Copy of Appendix B - Price Calculation_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537f74ca0\",\"attachmentID\":\"090166e537f74c49\",\"publicationDate\":\"2026-12-04T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix B- Price Calculation\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e8b239\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"B.02 Tender Specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e83be7\",\"attachmentID\":\"090166e537e8b239\",\"publicationDate\":\"2026-12-04T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"B.02 Tender Specifications\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e8b23a\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to tender (request for offer)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"B.01 Invitation to tender_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e83be7\",\"attachmentID\":\"090166e537e8b23a\",\"publicationDate\":\"2026-12-04T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"B.01 Invitation to tender\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e8b23b\",\"sortKey\":\"00003\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"I.02 Framework Service Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e83be7\",\"attachmentID\":\"090166e537e8b23b\",\"publicationDate\":\"2026-12-04T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"I.02 Framework Service Contract\"}]}"
-    ],
-    "callIdentifier": [
-     "EMSA/2026/OP/0020"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "df9a896c-fcb9-4c31-ac77-e65f70ed6e90-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-01-25T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-01-25T16:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/df9a896c-fcb9-4c31-ac77-e65f70ed6e90-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-04T05:02:09.040+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "72411000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"72411000\"}"
-    ],
-    "startDate": [
-     "2026-12-04T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-01-27T10:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Services for telecommunications including internet connections, fibre, and voice communications"
-    ],
-    "title": [
-     "Telecommunication Services"
-    ],
-    "esST_checksum": [
-     "F06BDFA745225D6A07FF07456ADD316D92086C1A393304E44F64EEDDA0CC828E"
-    ],
-    "cftId": [
-     "df9a896c-fcb9-4c31-ac77-e65f70ed6e90-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "df9a896c-fcb9-4c31-ac77-e65f70ed6e90-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Lisbon"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "1400000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"844469-2026\",\"236/2026\",\"2026-12-04T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "1400000"
-    ],
-    "caName": [
-     "Telecommunication Services"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-04T05:02:09.051+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-04T05:02:09.051+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/df9a896c-fcb9-4c31-ac77-e65f70ed6e90-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=df9a896c-fcb9-4c31-ac77-e65f70ed6e90\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"50\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"50\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-27+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-25+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-15+00:00\",\"endTime\":\"2027-01-15+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EMSA/2026/OP/0020\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"72411000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1400000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":84},\"procurementTypeCode\":\"services\",\"name\":\"Telecommunication Services\",\"description\":\"Services for telecommunications including internet connections, fibre, and voice communications\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 48 (forty-eight)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Maritime Safety Agency\",\"link\":\"https://www.emsa.europa.eu/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-04T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Telecommunication Services. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/df9a896c-fcb9-4c31-ac77-e65f70ed6e90-CN"
-  },
-  {
-   "apiVersion": "2.160",
-   "reference": "40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Prestations de maintenance et multiservices pour le Centre de surveillance de la sécurité Galileo d’EUSPA à Saint-Germain-en-Laye (France)",
-   "weight": 0,
-   "groupById": "2",
-   "content": "Prestations de maintenance et multiservices pour le Centre de surveillance de la sécurité Galileo d’EUSPA à Saint-Germain-en-Laye (France)",
-   "accessRestriction": false,
-   "checksum": "711CFFC1F8FCE20A4576BF58F7AFDFC3879EE9E80A5B2FB49CA58780DACA60D5",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-04T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352460"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{}"
-    ],
-    "callIdentifier": [
-     "EUSPA/PRG/2027/OP/0002-PIN"
-    ],
-    "cftSubmissionsAllowed": [
-     "false"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "2"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-04T05:02:05.345+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "50700000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"50700000\"}"
-    ],
-    "startDate": [
-     "2026-12-04T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "procedureType": [
-     "47396222"
-    ],
-    "sortStatus": [
-     "2"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Prestations de maintenance et multi-services pour le Centre de Surveillance de la Sécurité Galileo d'EUSPA"
-    ],
-    "title": [
-     "Prestations de maintenance et multiservices pour le Centre de surveillance de la sécurité Galileo d’EUSPA à Saint-Germain-en-Laye (France)"
-    ],
-    "esST_checksum": [
-     "711CFFC1F8FCE20A4576BF58F7AFDFC3879EE9E80A5B2FB49CA58780DACA60D5"
-    ],
-    "cftId": [
-     "40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Prague"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "7400000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"845153-2026\",\"236/2026\",\"2026-12-04T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "7400000"
-    ],
-    "caName": [
-     "Prestations de maintenance et multiservices pour le Centre de surveillance de la sécurité Galileo d’EUSPA à Saint-Germain-en-Laye (France)"
-    ],
-    "cftPlannedDate": [
-     "02/02/2027"
-    ],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-04T05:02:05.350+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-04T05:02:05.350+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"50700000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":7400000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Prestations de maintenance et multiservices pour le Centre de surveillance de la sécurité Galileo d\\u2019EUSPA à Saint-Germain-en-Laye (France)\",\"description\":\"Prestations de maintenance et multi-services pour le Centre de Surveillance de la Sécurité Galileo d'EUSPA\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"PAR-0001\",\"benefittingZones\":[]}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Union Agency for the Space Programme\",\"link\":\"https://www.euspa.europa.eu/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-04T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Prestations de maintenance et multiservices pour le Centre de surveillance de la sécurité Galileo d’EUSPA à Saint-Germain-en-Laye (France). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/40f86f5a-9bd4-4c75-a089-245ba22dbf7c-PIN"
-  },
-  {
-   "apiVersion": "2.160",
    "reference": "73ff5b11-2288-49de-b36a-657d122975c4-PIN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-PIN",
    "contentType": "text/plain",
@@ -828,6 +467,367 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises at Grange, Dunsany, Co. Meath, Ireland. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-PIN"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "5af347f8-7557-40cf-b65a-baccbf489282-PIN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5af347f8-7557-40cf-b65a-baccbf489282-PIN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Technical modifications and maintenance of an existing automatic High-Pressure Water Mist Fire Suppression system at the JRC-Geel site",
+   "weight": 0,
+   "groupById": "2",
+   "content": "Technical modifications and maintenance of an existing automatic High-Pressure Water Mist Fire Suppression system at the JRC-Geel site",
+   "accessRestriction": false,
+   "checksum": "37AE121EB2EF72E5AFB54E2F028066EB39B2DBB6A9EDB47406FEE5CBF07AFD63",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352548"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{}"
+    ],
+    "callIdentifier": [
+     "EC-JRC/GEE/2027/RP/0006-PIN"
+    ],
+    "cftSubmissionsAllowed": [
+     "false"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "5af347f8-7557-40cf-b65a-baccbf489282-PIN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [],
+    "cftCorrigendaList": [],
+    "closingDate": [],
+    "es_Combine": [
+     "2"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5af347f8-7557-40cf-b65a-baccbf489282-PIN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-04T05:02:12.451+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "35111500"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"35111500\"}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094501"
+    ],
+    "procedureType": [
+     "47396222"
+    ],
+    "sortStatus": [
+     "2"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The JRC has an automatic high-pressure water mist fire suppression system installed in one of its nuclear installations at the JRC-Geel site. The system has been initially commissioned in 2003 and further upgraded in 2017. Due to the lack of spare parts for several components of the current installation, some technical adaptations to the system and replacement of components are required to make it fit for continued operation and regular maintenance service. The system is a class 1 safety system important for the safe operation of the nuclear laboratories on site.\nThe system is installed in B040 which is subject to security requirements. Any possible contractor before receiving the technical specifications and being able to participate in the site visit, shall possess a valid security clearance as defined by the Royal Decree of 24 March 2000 implementing the law of 11 December 1998 on security clearances (Belgian Official Journal 31 March 2000), or the equivalent from another EU member state. Therefore, 2 step restricted procedure is requested."
+    ],
+    "title": [
+     "Technical modifications and maintenance of an existing automatic High-Pressure Water Mist Fire Suppression system at the JRC-Geel site"
+    ],
+    "esST_checksum": [
+     "37AE121EB2EF72E5AFB54E2F028066EB39B2DBB6A9EDB47406FEE5CBF07AFD63"
+    ],
+    "cftId": [
+     "5af347f8-7557-40cf-b65a-baccbf489282-PIN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "5af347f8-7557-40cf-b65a-baccbf489282-PIN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Brussels"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "400000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"845988-2026\",\"236/2026\",\"2026-12-04T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095499"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "400000"
+    ],
+    "caName": [
+     "Technical modifications and maintenance of an existing automatic High-Pressure Water Mist Fire Suppression system at the JRC-Geel site"
+    ],
+    "cftPlannedDate": [
+     "12/01/2027"
+    ],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-04T05:02:12.457+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-04T05:02:12.457+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5af347f8-7557-40cf-b65a-baccbf489282-PIN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"35111500\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":400000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":120},\"procurementTypeCode\":\"supplies\",\"name\":\"Technical modifications and maintenance of an existing automatic High-Pressure Water Mist Fire Suppression system at the JRC-Geel site\",\"description\":\"The JRC has an automatic high-pressure water mist fire suppression system installed in one of its nuclear installations at the JRC-Geel site. The system has been initially commissioned in 2003 and further upgraded in 2017. Due to the lack of spare parts for several components of the current installation, some technical adaptations to the system and replacement of components are required to make it fit for continued operation and regular maintenance service. The system is a class 1 safety system important for the safe operation of the nuclear laboratories on site.\\nThe system is installed in B040 which is subject to security requirements. Any possible contractor before receiving the technical specifications and being able to participate in the site visit, shall possess a valid security clearance as defined by the Royal Decree of 24 March 2000 implementing the law of 11 December 1998 on security clearances (Belgian Official Journal 31 March 2000), or the equivalent from another EU member state. Therefore, 2 step restricted procedure is requested.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"PAR-0001\",\"benefittingZones\":[]}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Commission, DG JRC - Joint Research Centre\",\"link\":\"https://ec.europa.eu/jrc/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-04T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Technical modifications and maintenance of an existing automatic High-Pressure Water Mist Fire Suppression system at the JRC-Geel site. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5af347f8-7557-40cf-b65a-baccbf489282-PIN"
+  },
+  {
+   "apiVersion": "2.160",
+   "reference": "eb528563-439f-4dc0-a390-6726361bd683-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/eb528563-439f-4dc0-a390-6726361bd683-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Strategic communication services",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Strategic communication services",
+   "accessRestriction": false,
+   "checksum": "F80F8677E5497E7E892CAF7E9E73A3C55311E9D6182F945AA24BAE99C636C805",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352386"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e61e1e\",\"sortKey\":\"00003\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_A_Contact_details_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e61e1e\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex A Contact details\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62847\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_B3_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e62847\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex B3\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e61e1f\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_B1_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e61e1f\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex B1\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62846\",\"sortKey\":\"00005\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_B2_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e62846\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex B2\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62848\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_C_Declaration_Exclusion_Selection_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e62848\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex C Declaration Exclusion Selection\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62849\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_D_professional_technical_capacity_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e62849\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex D professional technical capacity\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284a\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_E_Financial_solvency_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex E Financial solvency\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284b\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_F_Decl_Minimum-req_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284b\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex F Decl Minimum-req\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284c\",\"sortKey\":\"00011\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Annex_G_Scenario_financial_proposal_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284c\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Annex G Scenario financial proposal\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284d\",\"sortKey\":\"00013\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Appendix_I_ETF_brand_guidelines_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284d\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Appendix I ETF brand guidelines\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284e\",\"sortKey\":\"00014\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Appendix_II_EIGE_brand_guidelines_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284e\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Appendix II EIGE brand guidelines\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e6284f\",\"sortKey\":\"00012\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Draft_contract_Strategic_communication_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e61e53\",\"attachmentID\":\"090166e537e6284f\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Draft contract Strategic communication\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e62853\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Tender_Specifications_Strategic_Communication_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537f73523\",\"attachmentID\":\"090166e537f735da\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Tender Specifications Strategic Communication\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-18T00:00:00\",\"documentPublicationID\":\"090166e537e92141\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"ETF2026OP0010_Invitation_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e90119\",\"attachmentID\":\"090166e537e92141\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-04T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"ETF2026OP0010 Invitation\",\"languageCode\":\"EN\"}]}"
+    ],
+    "callIdentifier": [
+     "ETF/2026/OP/0010"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "eb528563-439f-4dc0-a390-6726361bd683-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-02-11T16:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-02-11T16:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/eb528563-439f-4dc0-a390-6726361bd683-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-04T05:02:18.974+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "79000000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"79000000\"}"
+    ],
+    "startDate": [
+     "2026-12-04T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-02-12T10:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The European Training Foundation (ETF) and the European Institute for Gender Equality (EIGE) are seeking support in designing and implementing communication strategies and campaigns to support their corporate and activity-level objectives. The contractor will provide advice, direction, specialist capacity and evaluation across the areas listed below:\n- Strategy, audience and messages\n- Campaign design and direction\n- Digital presence and discoverability\n- Measurement, evaluation and learning\n- Capacity building, internal communication and risk\n- Artificial intelligence in communication practice"
+    ],
+    "title": [
+     "Strategic communication services"
+    ],
+    "esST_checksum": [
+     "F80F8677E5497E7E892CAF7E9E73A3C55311E9D6182F945AA24BAE99C636C805"
+    ],
+    "cftId": [
+     "eb528563-439f-4dc0-a390-6726361bd683-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "eb528563-439f-4dc0-a390-6726361bd683-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Rome"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "1600000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"846010-2026\",\"236/2026\",\"2026-12-04T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "1600000"
+    ],
+    "caName": [
+     "Strategic communication services"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-04T05:02:19.001+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-04T05:02:19.001+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/eb528563-439f-4dc0-a390-6726361bd683-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=eb528563-439f-4dc0-a390-6726361bd683\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0003\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"ETF/2026/OP/0010\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1600000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Strategic communication services\",\"description\":\"The European Training Foundation (ETF) and the European Institute for Gender Equality (EIGE) are seeking support in designing and implementing communication strategies and campaigns to support their corporate and activity-level objectives. The contractor will provide advice, direction, specialist capacity and evaluation across the areas listed below:\\n- Strategy, audience and messages\\n- Campaign design and direction\\n- Digital presence and discoverability\\n- Measurement, evaluation and learning\\n- Capacity building, internal communication and risk\\n- Artificial intelligence in communication practice\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-12+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-11+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-03+01:00\",\"endTime\":\"2027-02-03+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Training Foundation (ETF)\",\"link\":\"https://www.etf.europa.eu/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-04T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Strategic communication services. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/eb528563-439f-4dc0-a390-6726361bd683-CN"
   }
  ]
 }
