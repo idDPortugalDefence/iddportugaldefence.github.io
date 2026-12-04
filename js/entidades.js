@@ -194,15 +194,24 @@
   function abrir(id) {
     var e = S.lista.filter(function (x) { return String(x.id) === String(id); })[0]; if (!e) return;
     var dn = e.dominios.map(function (d) { var x = DOMS.filter(function (y) { return y.id === d; })[0]; return x ? x.nome : ''; }).filter(Boolean);
-    var row = function (l, v) { return v ? '<div class="pde-kv"><span>' + l + '</span><b>' + v + '</b></div>' : ''; };
-    $('[data-body]').innerHTML = '<div class="pde-dh"' + (e.foto ? ' style="background-image:linear-gradient(0deg,rgba(20,48,30,.95),rgba(20,48,30,.35)),url(\'' + BASE + 'assets/' + esc(e.foto) + '\')"' : '') + '>' + logoBox(e) + '<span class="pde-tg">' + esc(e.tag) + '</span><h2>' + esc(e.nome) + '</h2></div>' +
-      '<div class="pde-db"><p>' + esc(e.descricao || e.resumo) + '</p><div class="pde-kvs">' +
-      (e.tipo ? row('Tipo', esc(e.tag)) : '') + row('Localização', esc(e.concelho + ', ' + e.distrito)) + row('Domínios', esc(dn.join(' · '))) + row('Setores', esc(e.setores.join(' · '))) +
-      (part(e) ? row('Participação da idD', '<span class="pde-pc"><i><em style="width:' + e.pctIdD + '%"></em></i>' + pct(e.pctIdD) + '</span>' + (e.outros ? '<small>' + esc(e.outros) + '</small>' : '')) : '') +
-      row('Website', e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(host(e.url)) + ' ↗</a>' : '') +
-      row('E-mail', e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') + '</div>' +
-      (e.url ? '<a class="pde-btn" href="' + esc(e.url) + '" target="_blank" rel="noopener">Visitar o site ↗</a>' : '') +
-      '<a class="pde-upd" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/?entidade=' + encodeURIComponent(e.nome) + '#atualizar">É a sua entidade? <b>Atualizar dados →</b></a></div>';
+    var bloco = function (l, v) { return v ? '<div class="pde-ds"><span>' + l + '</span><div>' + v + '</div></div>' : ''; };
+    var chips = function (arr, ic) { return arr.length ? '<div class="pde-chips">' + arr.map(function (x) { return '<span class="pde-chip">' + (ic && x.ic ? '<svg viewBox="0 0 24 24" aria-hidden="true">' + x.ic + '</svg>' : '') + esc(x.n || x) + '</span>'; }).join('') + '</div>' : ''; };
+    var dob = e.dominios.map(function (d) { var x = DOMS.filter(function (y) { return y.id === d; })[0]; return x ? { n: x.nome, ic: x.ic } : null; }).filter(Boolean);
+    var txt = String(e.descricao || e.resumo || '').replace(/\s+/g, ' ').trim();
+    var fr = txt.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ý"“(])/), ps = [], cur = '';
+    fr.forEach(function (f) { cur = cur ? cur + ' ' + f : f; if (cur.length > 220) { ps.push(cur); cur = ''; } }); if (cur) ps.push(cur);
+    if (ps.length > 1 && ps[ps.length - 1].length < 90) { ps[ps.length - 2] += ' ' + ps.pop(); }
+    $('[data-body]').innerHTML = '<div class="pde-dh"' + (e.foto ? ' style="background-image:linear-gradient(0deg,rgba(20,48,30,.95),rgba(20,48,30,.35)),url(\'' + BASE + 'assets/' + esc(e.foto) + '\')"' : '') + '>' + logoBox(e) + '<span class="pde-tg">' + esc(e.tag) + (part(e) ? ' · Grupo idD' : '') + '</span><h2>' + esc(e.nome) + '</h2></div>' +
+      '<div class="pde-db"><div class="pde-db-m">' + (ps.length ? '<h3>Sobre a entidade</h3>' + ps.map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') : '') + '</div>' +
+      '<aside class="pde-db-s">' +
+      (e.tipo ? bloco('Tipo', esc(e.tag)) : '') +
+      bloco('Localização', '<b>' + esc(e.concelho) + '</b>' + (e.distrito && e.distrito !== e.concelho ? '<small>' + esc(e.distrito) + '</small>' : '')) +
+      bloco('Domínios', chips(dob, true)) +
+      bloco('Setores', chips(e.setores, false)) +
+      (part(e) ? bloco('Participação da idD', '<span class="pde-pc"><i><em style="width:' + e.pctIdD + '%"></em></i>' + pct(e.pctIdD) + '</span>' + (e.outros ? '<small>' + esc(e.outros) + '</small>' : '')) : '') +
+      bloco('E-mail', e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') +
+      (e.url ? '<a class="pde-btn pde-btn-w" href="' + esc(e.url) + '" target="_blank" rel="noopener">Visitar ' + esc(host(e.url)) + ' ↗</a>' : '') +
+      '<a class="pde-upd" href="' + location.pathname.replace(/\/?$/, '/') + 'registo/?entidade=' + encodeURIComponent(e.nome) + '#atualizar">É a sua entidade? <b>Atualizar dados →</b></a></aside></div>';
     $('[data-dlg]').hidden = false; document.documentElement.classList.add('pde-lock'); if (!HIST) { try { history.pushState({ pdedlg: 1 }, ''); HIST = true; } catch (er) {} } var x = $('[data-dlg] .pde-x'); if (x) x.focus();
   }
   function abreOpcoes() {
