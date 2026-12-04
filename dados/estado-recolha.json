@@ -1,11 +1,11 @@
 {
- "verificado": "2026-12-04T18:11:28.379Z",
+ "verificado": "2026-12-04T19:18:47.016Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 25,
-   "atualizado": "2026-12-04T18:10:48.177Z",
+   "atualizado": "2026-12-04T19:18:06.105Z",
    "captura": {
     "naOrigem": 106,
     "lidas": 106,
@@ -17,7 +17,7 @@
   },
   "NSPA": {
    "oportunidades": 283,
-   "atualizado": "2026-12-04T18:10:48.177Z",
+   "atualizado": "2026-12-04T19:18:06.105Z",
    "captura": {
     "naOrigem": 2000,
     "lidas": 2000,
@@ -29,7 +29,7 @@
   },
   "NATO": {
    "oportunidades": 370,
-   "atualizado": "2026-12-04T18:10:48.177Z",
+   "atualizado": "2026-12-04T19:18:06.105Z",
    "captura": {
     "naOrigem": 480,
     "lidas": 479,
@@ -39,7 +39,7 @@
   },
   "UE": {
    "oportunidades": 60,
-   "atualizado": "2026-12-04T18:10:48.177Z",
+   "atualizado": "2026-12-04T19:18:06.105Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -49,7 +49,7 @@
   },
   "UE concursos": {
    "oportunidades": 19,
-   "atualizado": "2026-12-04T18:10:48.177Z",
+   "atualizado": "2026-12-04T19:18:06.105Z",
    "captura": {
     "naOrigem": 1427,
     "semEntidade": 0,
@@ -59,14 +59,13 @@
   },
   "NCIA": {
    "oportunidades": 47,
-   "atualizado": "2026-12-04T16:12:04.960Z",
+   "atualizado": "2026-12-04T18:12:05.175Z",
    "captura": null,
    "ok": true
   }
  },
  "historico": {
   "Diário da República": [
-   20,
    20,
    20,
    20,
@@ -137,10 +136,10 @@
    24,
    24,
    25,
+   25,
    25
   ],
   "NSPA": [
-   305,
    305,
    305,
    305,
@@ -211,10 +210,10 @@
    283,
    283,
    283,
+   283,
    283
   ],
   "NATO": [
-   373,
    373,
    373,
    373,
@@ -285,6 +284,7 @@
    373,
    370,
    370,
+   370,
    370
   ],
   "UE": [
@@ -309,7 +309,6 @@
    46,
    46,
    46,
-   46,
    72,
    72,
    56,
@@ -350,6 +349,7 @@
    58,
    58,
    58,
+   60,
    60,
    60,
    60,
@@ -383,7 +383,6 @@
    5,
    5,
    5,
-   5,
    31,
    31,
    15,
@@ -424,6 +423,7 @@
    17,
    17,
    17,
+   19,
    19,
    19,
    19,
@@ -436,7 +436,6 @@
    19
   ],
   "NCIA": [
-   43,
    43,
    43,
    43,
@@ -505,6 +504,7 @@
    45,
    45,
    50,
+   47,
    47,
    47,
    47
