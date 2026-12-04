@@ -178,11 +178,11 @@
     var F = FONTES[k], f = S.f[k], todos = (S.dados[k] || []).filter(aberta);
     return todos.filter(function (o) { return (!S.soSel || SEL[chave(k, o)]) && (!f.ent || F.ent(o) === f.ent) && match(f.q, F.pesquisa(o)); });
   }
-  var CK = 'idd-oportunidades-como-fechado', COMOF = false;
-  try { var cv = localStorage.getItem(CK); COMOF = cv === null ? window.innerWidth <= 700 : cv === '1'; } catch (e) { COMOF = window.innerWidth <= 700; }
+  var CK = 'idd-oportunidades-como', COMOF = true;
+  try { COMOF = localStorage.getItem(CK) !== 'aberto'; } catch (e) {}
   function renderComo() {
     var k = S.tab, F = FONTES[k];
-    $('[data-como]').innerHTML = '<button type="button" class="pdx-como-h" data-comot aria-expanded="' + !COMOF + '"><span><b>Como participar</b><small>' + esc(F.nome) + ' · ' + esc(F.sub) + '</small></span><i>' + (COMOF ? 'Mostrar' : 'Esconder') + '</i></button>' +
+    $('[data-como]').innerHTML = '<button type="button" class="pdx-como-h" data-comot aria-expanded="' + !COMOF + '"><span><b>Como participar</b><small>' + COMO[k].length + ' passos para concorrer: ' + esc(F.nome) + '</small></span><i>' + (COMOF ? 'Ver os passos' : 'Fechar') + '</i></button>' +
       (COMOF ? '' : '<ol class="pdx-como-l">' + COMO[k].map(function (t, i) { return '<li><span>' + (i + 1) + '</span>' + esc(t) + '</li>'; }).join('') + '</ol>' +
         (k === 'nato' ? '<a class="pdx-como-a" href="' + GUIA_NATO + '" target="_blank" rel="noopener">Guia da idD de participação em concursos NATO ↗</a>' : '') + (k === 'nacionais' ? '<a class="pdx-como-a" href="' + location.pathname.replace(/oportunidades\/?$/, '') + 'marcas-de-qualificacao/">Tem produtos para o Exército ou a Marinha? Conheça as Marcas de Qualificação →</a>' : ''));
   }
@@ -240,7 +240,7 @@
 
   /* ---------- eventos ---------- */
   mount.addEventListener('click', function (e) {
-    if (e.target.closest('[data-comot]')) { COMOF = !COMOF; try { localStorage.setItem(CK, COMOF ? '1' : '0'); } catch (er) {} renderComo(); return; }
+    if (e.target.closest('[data-comot]')) { COMOF = !COMOF; try { localStorage.setItem(CK, COMOF ? 'fechado' : 'aberto'); } catch (er) {} renderComo(); return; }
     var t = e.target.closest('[data-tab]'); if (t) { S.tab = t.getAttribute('data-tab'); if (history.replaceState) history.replaceState(null, '', '#' + S.tab); render(); return; }
     var c = e.target.closest('[data-ent]'); if (c) { var f = S.f[S.tab]; f.ent = c.getAttribute('data-ent'); f.n = POR_PAG; render(); return; }
     var pk = e.target.closest('[data-pick]'); if (pk) { alterna(ATUAL[+pk.getAttribute('data-pick')]); render(); return; }
