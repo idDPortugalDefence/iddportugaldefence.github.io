@@ -1,13 +1,13 @@
 {
- "verificado": "2026-12-05T09:02:30.631Z",
+ "verificado": "2026-12-05T10:04:02.753Z",
  "tudoBem": false,
  "problemas": [
-  "NCIA: não é atualizada há 15 horas. O computador pode estar desligado ou a tarefa agendada parou."
+  "NCIA: não é atualizada há 16 horas. O computador pode estar desligado ou a tarefa agendada parou."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 25,
-   "atualizado": "2026-12-05T09:01:52.963Z",
+   "atualizado": "2026-12-05T10:03:30.867Z",
    "captura": {
     "naOrigem": 107,
     "lidas": 107,
@@ -19,7 +19,7 @@
   },
   "NSPA": {
    "oportunidades": 283,
-   "atualizado": "2026-12-05T09:01:52.963Z",
+   "atualizado": "2026-12-05T10:03:30.867Z",
    "captura": {
     "naOrigem": 2000,
     "lidas": 2000,
@@ -31,7 +31,7 @@
   },
   "NATO": {
    "oportunidades": 372,
-   "atualizado": "2026-12-05T09:01:52.963Z",
+   "atualizado": "2026-12-05T10:03:30.867Z",
    "captura": {
     "naOrigem": 480,
     "lidas": 479,
@@ -41,7 +41,7 @@
   },
   "UE": {
    "oportunidades": 60,
-   "atualizado": "2026-12-05T09:01:52.963Z",
+   "atualizado": "2026-12-05T10:03:30.867Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -51,7 +51,7 @@
   },
   "UE concursos": {
    "oportunidades": 19,
-   "atualizado": "2026-12-05T09:01:52.963Z",
+   "atualizado": "2026-12-05T10:03:30.867Z",
    "captura": {
     "naOrigem": 1427,
     "semEntidade": 0,
@@ -83,7 +83,6 @@
    19,
    19,
    19,
-   19,
    16,
    16,
    16,
@@ -127,6 +126,7 @@
    24,
    24,
    24,
+   25,
    25,
    25,
    25,
@@ -142,7 +142,6 @@
    25
   ],
   "NSPA": [
-   305,
    305,
    305,
    305,
@@ -213,10 +212,10 @@
    283,
    283,
    283,
+   283,
    283
   ],
   "NATO": [
-   373,
    373,
    373,
    373,
@@ -287,6 +286,7 @@
    371,
    371,
    372,
+   372,
    372
   ],
   "UE": [
@@ -300,7 +300,6 @@
    46,
    46,
    46,
-   46,
    72,
    72,
    56,
@@ -341,6 +340,7 @@
    58,
    58,
    58,
+   60,
    60,
    60,
    60,
@@ -374,7 +374,6 @@
    5,
    5,
    5,
-   5,
    31,
    31,
    15,
@@ -415,6 +414,7 @@
    17,
    17,
    17,
+   19,
    19,
    19,
    19,
@@ -438,7 +438,6 @@
    19
   ],
   "NCIA": [
-   43,
    43,
    43,
    43,
@@ -509,11 +508,12 @@
    47,
    47,
    47,
+   47,
    47
   ]
  },
  "seguidos": {
-  "NCIA:antigo": 2
+  "NCIA:antigo": 3
  },
  "avisados": {
   "NCIA:antigo": "2026-12-05T09:02:30.631Z"
