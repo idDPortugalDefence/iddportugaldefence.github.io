@@ -1,11 +1,11 @@
 {
- "verificado": "2026-12-06T15:56:42.049Z",
+ "verificado": "2026-12-06T16:57:54.860Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 25,
-   "atualizado": "2026-12-06T15:56:03.262Z",
+   "atualizado": "2026-12-06T16:57:16.387Z",
    "captura": {
     "naOrigem": 107,
     "lidas": 107,
@@ -17,7 +17,7 @@
   },
   "NSPA": {
    "oportunidades": 282,
-   "atualizado": "2026-12-06T15:56:03.262Z",
+   "atualizado": "2026-12-06T16:57:16.387Z",
    "captura": {
     "naOrigem": 2000,
     "lidas": 2000,
@@ -29,7 +29,7 @@
   },
   "NATO": {
    "oportunidades": 370,
-   "atualizado": "2026-12-06T15:56:03.262Z",
+   "atualizado": "2026-12-06T16:57:16.387Z",
    "captura": {
     "naOrigem": 480,
     "lidas": 479,
@@ -39,7 +39,7 @@
   },
   "UE": {
    "oportunidades": 60,
-   "atualizado": "2026-12-06T15:56:03.262Z",
+   "atualizado": "2026-12-06T16:57:16.387Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -49,7 +49,7 @@
   },
   "UE concursos": {
    "oportunidades": 19,
-   "atualizado": "2026-12-06T15:56:03.262Z",
+   "atualizado": "2026-12-06T16:57:16.387Z",
    "captura": {
     "naOrigem": 1427,
     "semEntidade": 0,
@@ -59,7 +59,7 @@
   },
   "NCIA": {
    "oportunidades": 47,
-   "atualizado": "2026-12-06T15:12:05.241Z",
+   "atualizado": "2026-12-06T16:12:06.899Z",
    "captura": null,
    "ok": true
   }
@@ -67,7 +67,6 @@
  "historico": {
   "Diário da República": [
    16,
-   16,
    17,
    17,
    17,
@@ -97,6 +96,7 @@
    24,
    24,
    24,
+   25,
    25,
    25,
    25,
@@ -140,7 +140,6 @@
    25
   ],
   "NSPA": [
-   286,
    286,
    286,
    288,
@@ -211,10 +210,10 @@
    282,
    282,
    282,
+   282,
    282
   ],
   "NATO": [
-   353,
    353,
    370,
    372,
@@ -285,6 +284,7 @@
    370,
    370,
    370,
+   370,
    370
   ],
   "UE": [
@@ -310,7 +310,7 @@
    58,
    58,
    58,
-   58,
+   60,
    60,
    60,
    60,
@@ -384,7 +384,7 @@
    17,
    17,
    17,
-   17,
+   19,
    19,
    19,
    19,
@@ -440,7 +440,6 @@
    42,
    42,
    42,
-   42,
    44,
    44,
    44,
@@ -466,6 +465,7 @@
    45,
    45,
    50,
+   47,
    47,
    47,
    47,
