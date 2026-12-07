@@ -1,13 +1,11 @@
 {
- "verificado": "2026-12-07T01:26:03.142Z",
- "tudoBem": false,
- "problemas": [
-  "NSPA: não foi possível ler a página de origem (fetch failed). O site continua a mostrar a recolha anterior."
- ],
+ "verificado": "2026-12-07T03:10:27.817Z",
+ "tudoBem": true,
+ "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 23,
-   "atualizado": "2026-12-07T01:25:39.423Z",
+   "atualizado": "2026-12-07T03:09:51.850Z",
    "captura": {
     "naOrigem": 107,
     "lidas": 107,
@@ -19,13 +17,19 @@
   },
   "NSPA": {
    "oportunidades": 282,
-   "atualizado": "2026-12-06T23:53:56.186Z",
-   "captura": null,
-   "ok": false
+   "atualizado": "2026-12-07T03:09:51.850Z",
+   "captura": {
+    "naOrigem": 2000,
+    "lidas": 2000,
+    "malformadas": 0,
+    "semTitulo": 0,
+    "semPrazo": 0
+   },
+   "ok": true
   },
   "NATO": {
    "oportunidades": 370,
-   "atualizado": "2026-12-07T01:25:39.423Z",
+   "atualizado": "2026-12-07T03:09:51.850Z",
    "captura": {
     "naOrigem": 480,
     "lidas": 479,
@@ -35,7 +39,7 @@
   },
   "UE": {
    "oportunidades": 60,
-   "atualizado": "2026-12-07T01:25:39.423Z",
+   "atualizado": "2026-12-07T03:09:51.850Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -45,7 +49,7 @@
   },
   "UE concursos": {
    "oportunidades": 19,
-   "atualizado": "2026-12-07T01:25:39.423Z",
+   "atualizado": "2026-12-07T03:09:51.850Z",
    "captura": {
     "naOrigem": 1427,
     "semEntidade": 0,
@@ -55,7 +59,7 @@
   },
   "NCIA": {
    "oportunidades": 47,
-   "atualizado": "2026-12-07T01:12:07.727Z",
+   "atualizado": "2026-12-07T02:12:07.082Z",
    "captura": null,
    "ok": true
   }
@@ -65,7 +69,6 @@
    18,
    18,
    18,
-   18,
    17,
    17,
    17,
@@ -126,6 +129,7 @@
    25,
    25,
    25,
+   23,
    23,
    23,
    23,
@@ -136,7 +140,6 @@
    23
   ],
   "NSPA": [
-   284,
    284,
    284,
    284,
@@ -207,10 +210,10 @@
    282,
    282,
    282,
+   282,
    282
   ],
   "NATO": [
-   366,
    366,
    366,
    367,
@@ -281,6 +284,7 @@
    370,
    370,
    370,
+   370,
    370
   ],
   "UE": [
@@ -297,7 +301,7 @@
    58,
    58,
    58,
-   58,
+   60,
    60,
    60,
    60,
@@ -371,7 +375,7 @@
    17,
    17,
    17,
-   17,
+   19,
    19,
    19,
    19,
@@ -432,7 +436,6 @@
    19
   ],
   "NCIA": [
-   44,
    44,
    44,
    44,
@@ -503,11 +506,10 @@
    47,
    47,
    47,
+   47,
    47
   ]
  },
- "seguidos": {
-  "NSPA:erro": 1
- },
+ "seguidos": {},
  "avisados": {}
 }
