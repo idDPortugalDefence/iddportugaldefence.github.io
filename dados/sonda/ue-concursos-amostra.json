@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-07T08:53:45.071Z",
+ "gerado": "2026-12-07T10:29:17.004Z",
  "tipoUsado": "0",
- "total": 1430,
+ "total": 1428,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -31,6 +31,7 @@
   "European Commission, REGIO - Regional and Urban Policy": 1,
   "European Union Aviation Safety Agency": 11,
   "European Commission, DG JRC - Joint Research Centre": 96,
+  "European Parliament, SG - Directorate-General for Finance": 1,
   "Fusion for Energy(F4E)": 6,
   "European Commission, DG SANTE - Health and Food Safety": 5,
   "European Training Foundation (ETF)": 6,
@@ -81,11 +82,11 @@
   "European Union, represented by the European Commission on behalf of and for the account of Jordan": 1,
   "Ministry of Finance": 1,
   "European Labour Authority (ELA)": 5,
-  "Commission européenne, MENA.A.1 - Morocco, Algeria, Tunisia and Libya": 4,
   "European Commission, PMO - Office for the Administration and Payment of Individual Entitlements": 3,
   "European Commission, DG REGIO - Regional and Urban Policy": 8,
   "European Union Agency For Law Enforcement Training": 4,
   "Clean Hydrogen Joint Undertaking": 1,
+  "Commission européenne, MENA.A.1 - Morocco, Algeria, Tunisia and Libya": 2,
   "European Chemicals Agency": 6,
   "European High-Performance Computing Joint Undertaking": 2,
   "General Directorate of European Union and Foreign Relations, Ministry of Environment Urbanization an": 2,
@@ -97,7 +98,6 @@
   "Commission européenne, DG COMM - Communication": 6,
   "European Commission, DG ESTAT - Eurostat": 2,
   "Europska komisija, DG COMM - Communication": 4,
-  "European Commission, DG FISMA - Financial Stability, Financial Services and Capital Markets Union": 1,
   "European Agency for Safety and Health at Work (EU-OSHA)": 7,
   "European Institute for Gender Equality": 7,
   "Government of the Republic of Serbia, Ministry of Finance, Department for Contracting and Financing": 2,
@@ -291,7 +291,7 @@
  },
  "exemplos": [
   {
-   "apiVersion": "2.160",
+   "apiVersion": "2.161",
    "reference": "2f443b84-ad84-4505-a884-980a42050dc7-CN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2f443b84-ad84-4505-a884-980a42050dc7-CN",
    "contentType": "text/plain",
@@ -488,7 +488,7 @@
    "citation": "Improving water, electricity, and product safety management in the Turkish Cypriot community. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2f443b84-ad84-4505-a884-980a42050dc7-CN"
   },
   {
-   "apiVersion": "2.160",
+   "apiVersion": "2.161",
    "reference": "c4faa8e0-8d10-458b-9416-dd4f4544361e-CN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c4faa8e0-8d10-458b-9416-dd4f4544361e-CN",
    "contentType": "text/plain",
@@ -671,7 +671,7 @@
    "citation": "Technical Support on Aviation Emissions and Impact Assessment. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c4faa8e0-8d10-458b-9416-dd4f4544361e-CN"
   },
   {
-   "apiVersion": "2.160",
+   "apiVersion": "2.161",
    "reference": "29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN",
    "contentType": "text/plain",
