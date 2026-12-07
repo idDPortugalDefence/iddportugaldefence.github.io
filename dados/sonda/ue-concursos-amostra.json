@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-07T10:29:17.004Z",
+ "gerado": "2026-12-07T12:11:33.445Z",
  "tipoUsado": "0",
- "total": 1428,
+ "total": 1429,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,11 +28,11 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "Fusion for Energy(F4E)": 7,
   "European Commission, REGIO - Regional and Urban Policy": 1,
   "European Union Aviation Safety Agency": 11,
   "European Commission, DG JRC - Joint Research Centre": 96,
   "European Parliament, SG - Directorate-General for Finance": 1,
-  "Fusion for Energy(F4E)": 6,
   "European Commission, DG SANTE - Health and Food Safety": 5,
   "European Training Foundation (ETF)": 6,
   "European Maritime Safety Agency": 4,
@@ -292,6 +292,242 @@
  "exemplos": [
   {
    "apiVersion": "2.161",
+   "reference": "4df5fe4a-a1c2-4382-8910-a09fe9b2e7beF4Een",
+   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "REMS Procurement and related services (Integrator)",
+   "weight": 0,
+   "groupById": "1",
+   "content": "REMS Procurement and related services (Integrator)",
+   "accessRestriction": false,
+   "checksum": "F7D75C4BDB2DBDB03ADBE898FD96081C0A137946CF1B1FFC2268673E130433DC",
+   "metadata": {
+    "procedureType": [
+     "NEGOTIATED_COMPETITIVE"
+    ],
+    "es_SortDate": [
+     "2026-12-07T01:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "description": [
+     "The primary scope of this Framework Contract (FWC) is the supply of components for the ITER Radiological and Environmental Monitoring System (REMS). The FWC focuses on the procurement and delivery of these components. In support of this main objective, a limited scope of ancillary services directly linked to the supplied components is foreseen, including, where necessary, qualification activities and specific engineering support are also included."
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "REMS Procurement and related services (Integrator)"
+    ],
+    "type": [
+     "0"
+    ],
+    "esST_checksum": [
+     "F7D75C4BDB2DBDB03ADBE898FD96081C0A137946CF1B1FFC2268673E130433DC"
+    ],
+    "cftId": [
+     "4df5fe4a-a1c2-4382-8910-a09fe9b2e7be"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "callIdentifier": [
+     "F4E-OMF-2100"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "REFERENCE": [
+     "4df5fe4a-a1c2-4382-8910-a09fe9b2e7beF4Een"
+    ],
+    "additionalCpvs": [
+     "[]"
+    ],
+    "identifier": [
+     "4df5fe4a-a1c2-4382-8910-a09fe9b2e7be"
+    ],
+    "caName": [
+     "Fusion for Energy(F4E)"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-12-07T12:00:24.109+0100"
+    ],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-01-22T16:00:00.000+0000"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-07T12:00:24.109+0100"
+    ],
+    "closingDate": [
+     "2027-01-22T16:00:00Z"
+    ],
+    "url": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "lots": [
+     "[]"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-07T12:00:24.103+0100"
+    ],
+    "mainCpv": [
+     "38341600"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"38341600\",\"supplementaryCode\":[]}"
+    ],
+    "startDate": [
+     "2026-12-07T01:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "REMS Procurement and related services (Integrator). Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2F4Een",
+   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "On site support activities and supply of Test Coils",
+   "weight": 0,
+   "groupById": "1",
+   "content": "On site support activities and supply of Test Coils",
+   "accessRestriction": false,
+   "checksum": "B6F8856A88E2D3D35C9C7A0BBDE2624250E39684F481A68960D9175E11EF1639",
+   "metadata": {
+    "procedureType": [
+     "NEGOTIATED_COMPETITIVE"
+    ],
+    "es_SortDate": [
+     "2026-12-07T01:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "description": [
+     "The scope of this procurement is to: \n- provide on site activities on the ITER magnets including support to preservation, preventive maintenance, cold testing and assembly\n- manufacturing of tests coils."
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "On site support activities and supply of Test Coils"
+    ],
+    "type": [
+     "0"
+    ],
+    "esST_checksum": [
+     "B6F8856A88E2D3D35C9C7A0BBDE2624250E39684F481A68960D9175E11EF1639"
+    ],
+    "cftId": [
+     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "callIdentifier": [
+     "F4E-OMF-2074"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "REFERENCE": [
+     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2F4Een"
+    ],
+    "additionalCpvs": [
+     "[]"
+    ],
+    "identifier": [
+     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2"
+    ],
+    "caName": [
+     "Fusion for Energy(F4E)"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-11-12T08:54:17.991+0100"
+    ],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2026-12-21T16:00:00.000+0000"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-07T12:00:23.939+0100"
+    ],
+    "closingDate": [
+     "2026-12-21T16:00:00Z"
+    ],
+    "url": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "lots": [
+     "[]"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-07T12:00:23.933+0100"
+    ],
+    "mainCpv": [
+     "31630000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"31630000\",\"supplementaryCode\":[]}"
+    ],
+    "startDate": [
+     "2026-12-07T01:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "On site support activities and supply of Test Coils. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+  },
+  {
+   "apiVersion": "2.161",
    "reference": "2f443b84-ad84-4505-a884-980a42050dc7-CN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2f443b84-ad84-4505-a884-980a42050dc7-CN",
    "contentType": "text/plain",
@@ -486,373 +722,6 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Improving water, electricity, and product safety management in the Turkish Cypriot community. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2f443b84-ad84-4505-a884-980a42050dc7-CN"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "c4faa8e0-8d10-458b-9416-dd4f4544361e-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c4faa8e0-8d10-458b-9416-dd4f4544361e-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Technical Support on Aviation Emissions and Impact Assessment",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Technical Support on Aviation Emissions and Impact Assessment",
-   "accessRestriction": false,
-   "checksum": "F8382EA92EA78C2EB1C116DCA604AA8F71292F1D7E6FB2BE983CC563ACA3DC18",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-07T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352376"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e53809963b\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EASA2026OP0025 DRAFT Framework Service Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809673b\",\"attachmentID\":\"090166e53809963b\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"EASA2026OP0025 DRAFT Framework Service Contract\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e53809a06a\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EASA2026OP0025 Annex 8 Simulation Exercise_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809673b\",\"attachmentID\":\"090166e53809a06a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"EASA2026OP0025 Annex 8 Simulation Exercise\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538097e6a\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EASA2026OP0025_Annex 3 - 5_V1.rtf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809673b\",\"attachmentID\":\"090166e538097e6a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 3 to 5\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538097927\",\"sortKey\":\"00003\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EASA2026OP0025 Annex 2 declaration-of-honour-tenders_Emissions Consultancy_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809673b\",\"attachmentID\":\"090166e538097927\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"EASA2026OP0025 Annex 2 declaration-of-honour-tenders Emissions Consultancy\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538098dca\",\"sortKey\":\"00005\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EASA2026OP0025 Annex 6 Financial Offer_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809673b\",\"attachmentID\":\"090166e538098dca\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"EASA2026OP0025 Annex 6 Financial Offer\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538097818\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN_TENDER_SPECIFICATIONS_EASA2026OP0025_Emissions Consultancy_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809673b\",\"attachmentID\":\"090166e538097818\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"EN TENDER SPECIFICATIONS EASA2026OP0025 Emissions Consultancy\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e5380994af\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EASA2026OP0025 Annex 7 Tech and prof capacity_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809673b\",\"attachmentID\":\"090166e5380994af\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"EASA2026OP0025 Annex 7 Tech and prof capacity\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538097528\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EASA2026OP0025_Invitation_to_tender__Emissions Consultancy_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809673b\",\"attachmentID\":\"090166e538097528\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"EASA2026OP0025 Invitation to tender  Emissions Consultancy\",\"languageCode\":\"EN\"}]}"
-    ],
-    "callIdentifier": [
-     "EASA/2026/OP/0025"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "c4faa8e0-8d10-458b-9416-dd4f4544361e-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-01-26T17:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-01-26T17:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c4faa8e0-8d10-458b-9416-dd4f4544361e-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-07T09:08:48.375+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "73000000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"73000000\"}"
-    ],
-    "startDate": [
-     "2026-12-07T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-01-27T10:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Provision of scientific and technical assistance in the field of aviation emissions to EASA. This assistance will aim particularly at supporting the Agency in various technical work programmes at both the European and international level, including the ICAO Committee on Aviation Environmental Protection (CAEP) and Standardisation Bodies (e.g. SAE, ISO)."
-    ],
-    "title": [
-     "Technical Support on Aviation Emissions and Impact Assessment"
-    ],
-    "esST_checksum": [
-     "F8382EA92EA78C2EB1C116DCA604AA8F71292F1D7E6FB2BE983CC563ACA3DC18"
-    ],
-    "cftId": [
-     "c4faa8e0-8d10-458b-9416-dd4f4544361e-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "c4faa8e0-8d10-458b-9416-dd4f4544361e-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Berlin"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "4400000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"847689-2026\",\"237/2026\",\"2026-12-07T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "4400000"
-    ],
-    "caName": [
-     "Technical Support on Aviation Emissions and Impact Assessment"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-07T05:15:52.111+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-07T09:08:48.381+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c4faa8e0-8d10-458b-9416-dd4f4544361e-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=c4faa8e0-8d10-458b-9416-dd4f4544361e\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EASA/2026/OP/0025\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":4400000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Technical Support on Aviation Emissions and Impact Assessment\",\"description\":\"Provision of scientific and technical assistance in the field of aviation emissions to EASA. This assistance will aim particularly at supporting the Agency in various technical work programmes at both the European and international level, including the ICAO Committee on Aviation Environmental Protection (CAEP) and Standardisation Bodies (e.g. SAE, ISO).\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-w-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-27+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-26+01:00\",\"endTime\":\"17:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-18+01:00\",\"endTime\":\"2027-01-18+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Union Aviation Safety Agency\",\"link\":\"https://www.easa.europa.eu\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-07T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Technical Support on Aviation Emissions and Impact Assessment. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c4faa8e0-8d10-458b-9416-dd4f4544361e-CN"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "NL-Petten: Technical assistance by a Project Support Officer in the supervision of projects executed on the JRC Petten site, including various other supporting tasks",
-   "weight": 0,
-   "groupById": "1",
-   "content": "NL-Petten: Technical assistance by a Project Support Officer in the supervision of projects executed on the JRC Petten site, including various other supporting tasks",
-   "accessRestriction": false,
-   "checksum": "0273FD160E45A21D118E3070908C520EACFC34FD2B61B94CBE588E1287A8C9A7",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-07T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352548"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538094e24\",\"sortKey\":\"00003\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 2 Security requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e538094e24\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Appendix 2 Security requirements\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538095043\",\"sortKey\":\"00004\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 3 Security baseline_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e538095043\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Appendix 3 Security baseline\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e5380950d3\",\"sortKey\":\"00005\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex I - Part 1 - Administrative Annex_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e5380950d3\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex I - Part 1 - Administrative Annex\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e5380958e6\",\"sortKey\":\"00008\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6 - Price table_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e5380958e6\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 6 - Price table\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538094d5a\",\"sortKey\":\"00002\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Draft Framework Service Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e538094d5a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Draft Framework Service Contract\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e53809429a\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation to Tender letter_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e53809429a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Invitation to Tender letter\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e5380958eb\",\"sortKey\":\"00006\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Declaration on honour_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e5380958eb\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 2 - Declaration on honour\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e5380959b2\",\"sortKey\":\"00010\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex III- Order form model_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e5380959b2\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex III- Order form model\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e5380959ab\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 3-4-5_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e5380959ab\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 3-4-5 of the AA\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538094b94\",\"sortKey\":\"00009\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex I - Part 2 - Technical Specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e538094b94\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex I - Part 2 - Technical Specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538095654\",\"sortKey\":\"00011\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex IV - Safety regulations for third parties_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e538095654\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex IV - Safety regulations for third parties\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-21T00:00:00\",\"documentPublicationID\":\"090166e538096588\",\"sortKey\":\"00012\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex V - List of pre-existing rights_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538094ca6\",\"attachmentID\":\"090166e538096588\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-07T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex V - List of pre-existing rights\",\"languageCode\":\"EN\"}]}"
-    ],
-    "callIdentifier": [
-     "EC-JRC/PTT/2026/OP/6801"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-01-12T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-01-12T16:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-07T09:11:40.027+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "71242000",
-     "71248000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"71248000\"}"
-    ],
-    "startDate": [
-     "2026-12-07T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-01-13T10:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "JRC Petten seeks for part-time technical assistance in support of Infra by a Project Support Officer who shall be mainly dealing with, but not limited to, the small and medium-sized projects.  The scope includes support during the full project lifecycle: needs definition, scoping, technical specification review , technical specifications development (if agreed) , procurement support, execution supervision, commissioning, handover and administrative closure."
-    ],
-    "title": [
-     "NL-Petten: Technical assistance by a Project Support Officer in the supervision of projects executed on the JRC Petten site, including various other supporting tasks"
-    ],
-    "esST_checksum": [
-     "0273FD160E45A21D118E3070908C520EACFC34FD2B61B94CBE588E1287A8C9A7"
-    ],
-    "cftId": [
-     "29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Amsterdam"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "500000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"850105-2026\",\"237/2026\",\"2026-12-07T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "500000"
-    ],
-    "caName": [
-     "NL-Petten: Technical assistance by a Project Support Officer in the supervision of projects executed on the JRC Petten site, including various other supporting tasks"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-07T05:15:52.134+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-07T09:11:40.033+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=29c2dee1-2f9b-4727-a4c4-1ec114769a2f\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-JRC/PTT/2026/OP/6801\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"71248000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":500000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"NL-Petten: Technical assistance by a Project Support Officer in the supervision of projects executed on the JRC Petten site, including various other supporting tasks\",\"description\":\"JRC Petten seeks for part-time technical assistance in support of Infra by a Project Support Officer who shall be mainly dealing with, but not limited to, the small and medium-sized projects.  The scope includes support during the full project lifecycle: needs definition, scoping, technical specification review , technical specifications development (if agreed) , procurement support, execution supervision, commissioning, handover and administrative closure.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"71242000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2\",\"governmentAgreementConstraintIndicator\":true,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-13+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-12+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-05+01:00\",\"endTime\":\"2027-01-05+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, DG JRC - Joint Research Centre\",\"link\":\"https://ec.europa.eu/jrc/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-07T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "NL-Petten: Technical assistance by a Project Support Officer in the supervision of projects executed on the JRC Petten site, including various other supporting tasks. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/29c2dee1-2f9b-4727-a4c4-1ec114769a2f-CN"
   }
  ]
 }
