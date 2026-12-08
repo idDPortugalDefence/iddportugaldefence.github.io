@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-08T04:17:20.002Z",
+ "gerado": "2026-12-08T06:10:20.450Z",
  "tipoUsado": "0",
- "total": 1427,
+ "total": 1428,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -30,6 +30,7 @@
   "138": 35,
   "European Border and Coast Guard Agency (FRONTEX)": 29,
   "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 4,
+  "European Union Agency for Asylum": 16,
   "Fusion for Energy(F4E)": 7,
   "European Commission, REGIO - Regional and Urban Policy": 1,
   "European Union Aviation Safety Agency": 11,
@@ -46,7 +47,6 @@
   "European Centre for Disease Prevention and Control": 11,
   "European Commission, DG COMM - Communication": 30,
   "Europäische Kommission, DG COMM - Communication": 8,
-  "European Union Agency for Asylum": 15,
   "European Commission, Publications Office": 3,
   "European Commission, INTPA - International Partnerships": 12,
   "Commission européenne, OIB - Office for Infrastructure and Logistics in Brussels": 12,
@@ -63,10 +63,10 @@
   "European Cybersecurity Industrial, Technology and Research Competence Centre": 1,
   "European Commission, DG AGRI - Agriculture and Rural Development": 1,
   "European External Action Service (EEAS)": 12,
-  "European Defence Agency": 6,
   "European Fisheries Control Agency (EFCA)": 2,
   "European Commission, FPI - Service for Foreign Policy Instruments": 6,
   "European Commission, ENEST - Enlargement and Eastern Neighbourhood": 2,
+  "European Defence Agency": 6,
   "European Union Agency for Law Enforcement Cooperation": 2,
   "European Union Agency for the Cooperation of Energy Regulators": 9,
   "European Union Agency for Cybersecurity (ENISA)": 2,
@@ -649,121 +649,191 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "4df5fe4a-a1c2-4382-8910-a09fe9b2e7beF4Een",
-   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "reference": "3ce29655-0eaf-43bf-b6ca-00a8f77e7130-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/3ce29655-0eaf-43bf-b6ca-00a8f77e7130-CN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "REMS Procurement and related services (Integrator)",
+   "summary": "Provision of Mobile communication services for the EUAA in Malta",
    "weight": 0,
    "groupById": "1",
-   "content": "REMS Procurement and related services (Integrator)",
+   "content": "Provision of Mobile communication services for the EUAA in Malta",
    "accessRestriction": false,
-   "checksum": "F7D75C4BDB2DBDB03ADBE898FD96081C0A137946CF1B1FFC2268673E130433DC",
+   "checksum": "EB7EC04AA90E9860A1D98E0E9DCEF57D0A63B16403B047184D63F119E38DB519",
    "metadata": {
-    "procedureType": [
-     "NEGOTIATED_COMPETITIVE"
-    ],
     "es_SortDate": [
-     "2026-12-07T01:00:00.000+0000"
+     "2026-12-08T00:00:00.000+0000"
     ],
-    "sortStatus": [
-     "1"
+    "cftPartyLegalEntityId": [
+     "47352474"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
     ],
     "contractType": [
-     "31095499"
+     "31095498"
     ],
-    "description": [
-     "The primary scope of this Framework Contract (FWC) is the supply of components for the ITER Radiological and Environmental Monitoring System (REMS). The FWC focuses on the procurement and delivery of these components. In support of this main objective, a limited scope of ancillary services directly linked to the supplied components is foreseen, including, where necessary, qualification activities and specific engineering support are also included."
-    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
     "language": [
      "en"
-    ],
-    "title": [
-     "REMS Procurement and related services (Integrator)"
     ],
     "type": [
      "0"
     ],
-    "esST_checksum": [
-     "F7D75C4BDB2DBDB03ADBE898FD96081C0A137946CF1B1FFC2268673E130433DC"
-    ],
-    "cftId": [
-     "4df5fe4a-a1c2-4382-8910-a09fe9b2e7be"
-    ],
-    "esST_FileName": [
-     "file.txt"
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-22T00:00:00\",\"documentPublicationID\":\"090166e53809e064\",\"sortKey\":\"00006\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Draft_Framework_Contract_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809d98c\",\"attachmentID\":\"090166e53809e064\",\"publicationDate\":\"2026-12-08T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"draft framework contract\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-22T00:00:00\",\"documentPublicationID\":\"090166e53809dc17\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation_to_tender_EUAAMLA2026OP0042_Mobile communication services EUAA Malta_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809d853\",\"attachmentID\":\"090166e53809dc17\",\"publicationDate\":\"2026-12-08T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"invitation to tender\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-22T00:00:00\",\"documentPublicationID\":\"090166e53809c5f8\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender_specifications_Part_1_Administrative_specifications_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809d0b9\",\"attachmentID\":\"090166e53809c5f8\",\"publicationDate\":\"2026-12-08T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"tender specification part 1: Administrative specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-22T00:00:00\",\"documentPublicationID\":\"090166e53809c657\",\"sortKey\":\"00005\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender_specifications_Part_2_Technical_specifications_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809d134\",\"attachmentID\":\"090166e53809c657\",\"publicationDate\":\"2026-12-08T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender specification part 2: Technical specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-22T00:00:00\",\"documentPublicationID\":\"090166e53809e601\",\"sortKey\":\"00004\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"SSF7_Financial_Offer_Form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809d7d2\",\"attachmentID\":\"090166e53809e601\",\"publicationDate\":\"2026-12-08T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Financial offer form (SSF 7)\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-22T00:00:00\",\"documentPublicationID\":\"090166e53809db26\",\"sortKey\":\"00003\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Standard_Submission_Forms_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53809e277\",\"attachmentID\":\"090166e53809db26\",\"publicationDate\":\"2026-12-08T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Standard submission forms\",\"languageCode\":\"EN\"}]}"
     ],
     "callIdentifier": [
-     "F4E-OMF-2100"
+     "EUAA/MLA/2026/OP/0042"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
     ],
     "DATASOURCE": [
      "SEDIA"
     ],
-    "REFERENCE": [
-     "4df5fe4a-a1c2-4382-8910-a09fe9b2e7beF4Een"
-    ],
-    "additionalCpvs": [
-     "[]"
-    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
     "identifier": [
-     "4df5fe4a-a1c2-4382-8910-a09fe9b2e7be"
-    ],
-    "caName": [
-     "Fusion for Energy(F4E)"
+     "3ce29655-0eaf-43bf-b6ca-00a8f77e7130-CN"
     ],
     "es_ContentType": [
      "text/plain"
     ],
-    "esDA_FirstIngestDate": [
-     "2026-12-07T12:00:24.109+0100"
-    ],
+    "geographicalZones": [],
     "programmePeriod": [
      "2014 - 2020",
      "2021 - 2027"
     ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
     "deadlineDate": [
-     "2027-01-22T16:00:00.000+0000"
+     "2027-01-26T16:00:59.000+0000"
     ],
-    "esDA_IngestDate": [
-     "2026-12-07T12:00:24.109+0100"
-    ],
+    "cftCorrigendaList": [],
     "closingDate": [
-     "2027-01-22T16:00:00Z"
-    ],
-    "url": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+     "2027-01-26T16:00:59Z"
     ],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "lots": [
-     "[]"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/3ce29655-0eaf-43bf-b6ca-00a8f77e7130-CN"
     ],
     "esDA_QueueDate": [
-     "2026-12-07T12:00:24.103+0100"
+     "2026-12-08T05:32:26.055+0100"
     ],
+    "programmeDivisionProspect": [],
     "mainCpv": [
-     "38341600"
+     "64210000",
+     "64212100",
+     "64212000",
+     "72400000",
+     "64200000",
+     "72318000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"38341600\",\"supplementaryCode\":[]}"
+     "{\"mainCode\":\"64212000\"}"
     ],
     "startDate": [
-     "2026-12-07T01:00:00.000+0000"
+     "2026-12-08T00:00:00.000+0000"
     ],
     "status": [
      "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-01-27T14:30:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "In order to ensure proper communication and information exchange between EUAA Head Quarters (HQ) in Malta and staff members working in its regional offices and hotspots, ICTU is planning to conclude a single framework service contract for the provision of mobile communication services and related supplies for a total maximum duration of 4 years to be provided in Malta. \nWithin the scope of telecommunications services, the ICTU seeks to conclude a framework contract for the provision of the following mandatory services/supplies:\n\n1\tPost-paid mobile voice, data and messaging services \n2\tPost-paid mobile data only/Internet services \n3\tSIM cards and associated services/equipment \n4\tProvision of periodic telephone bills, call records and reports \n5\tTechnical and contract management support\n6\tPortability of the existing phone numbers between providers"
+    ],
+    "title": [
+     "Provision of Mobile communication services for the EUAA in Malta"
+    ],
+    "esST_checksum": [
+     "EB7EC04AA90E9860A1D98E0E9DCEF57D0A63B16403B047184D63F119E38DB519"
+    ],
+    "cftId": [
+     "3ce29655-0eaf-43bf-b6ca-00a8f77e7130-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "3ce29655-0eaf-43bf-b6ca-00a8f77e7130-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Malta"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "415000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"850603-2026\",\"238/2026\",\"2026-12-08T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "415000"
+    ],
+    "caName": [
+     "Provision of Mobile communication services for the EUAA in Malta"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-08T05:32:26.061+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-08T05:32:26.061+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/3ce29655-0eaf-43bf-b6ca-00a8f77e7130-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"9\"},\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/3\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=3ce29655-0eaf-43bf-b6ca-00a8f77e7130\"},\"fundingProgramCode\":\"eu-funds\",\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EUAA/MLA/2026/OP/0042\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"64212000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":415000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of Mobile communication services for the EUAA in Malta\",\"description\":\"In order to ensure proper communication and information exchange between EUAA Head Quarters (HQ) in Malta and staff members working in its regional offices and hotspots, ICTU is planning to conclude a single framework service contract for the provision of mobile communication services and related supplies for a total maximum duration of 4 years to be provided in Malta. \\nWithin the scope of telecommunications services, the ICTU seeks to conclude a framework contract for the provision of the following mandatory services/supplies:\\n\\n1\\tPost-paid mobile voice, data and messaging services \\n2\\tPost-paid mobile data only/Internet services \\n3\\tSIM cards and associated services/equipment \\n4\\tProvision of periodic telephone bills, call records and reports \\n5\\tTechnical and contract management support\\n6\\tPortability of the existing phone numbers between providers\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 24 (twenty-four)     months, renewable 2 (two) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"64200000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"64210000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"64212100\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"72318000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"72400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/3\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-27+01:00\",\"occurrenceTime\":\"14:30:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-26+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-18+01:00\",\"endTime\":\"2027-01-18+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Union Agency for Asylum\",\"link\":\"http://euaa.europa.eu/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-08T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
     ]
    },
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "REMS Procurement and related services (Integrator). Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+   "citation": "Provision of Mobile communication services for the EUAA in Malta. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/3ce29655-0eaf-43bf-b6ca-00a8f77e7130-CN"
   }
  ]
 }
