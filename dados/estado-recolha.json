@@ -1,22 +1,22 @@
 {
- "verificado": "2026-12-09T10:02:25.353Z",
+ "verificado": "2026-12-09T11:50:33.863Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 22,
-   "atualizado": "2026-12-09T10:01:50.157Z",
+   "atualizado": "2026-12-09T11:50:03.414Z",
    "captura": {
-    "naOrigem": 51,
-    "lidas": 51,
+    "naOrigem": 52,
+    "lidas": 52,
     "defesa": 0,
     "detalheFalhou": 0
    },
    "ok": true
   },
   "NSPA": {
-   "oportunidades": 287,
-   "atualizado": "2026-12-09T10:01:50.157Z",
+   "oportunidades": 282,
+   "atualizado": "2026-12-09T11:50:03.414Z",
    "captura": {
     "naOrigem": 2000,
     "lidas": 2000,
@@ -27,8 +27,8 @@
    "ok": true
   },
   "NATO": {
-   "oportunidades": 378,
-   "atualizado": "2026-12-09T10:01:50.157Z",
+   "oportunidades": 364,
+   "atualizado": "2026-12-09T11:50:03.414Z",
    "captura": {
     "naOrigem": 486,
     "lidas": 485,
@@ -38,7 +38,7 @@
   },
   "UE": {
    "oportunidades": 60,
-   "atualizado": "2026-12-09T10:01:50.157Z",
+   "atualizado": "2026-12-09T11:50:03.414Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -48,17 +48,17 @@
   },
   "UE concursos": {
    "oportunidades": 19,
-   "atualizado": "2026-12-09T10:01:50.157Z",
+   "atualizado": "2026-12-09T11:50:03.414Z",
    "captura": {
-    "naOrigem": 1426,
+    "naOrigem": 1425,
     "semEntidade": 0,
     "semTitulo": 1
    },
    "ok": true
   },
   "NCIA": {
-   "oportunidades": 43,
-   "atualizado": "2026-12-09T03:12:06.976Z",
+   "oportunidades": 41,
+   "atualizado": "2026-12-09T11:12:05.269Z",
    "captura": null,
    "ok": true
   }
@@ -90,7 +90,6 @@
    25,
    25,
    25,
-   25,
    23,
    23,
    23,
@@ -111,6 +110,7 @@
    25,
    25,
    25,
+   22,
    22,
    22,
    22,
@@ -139,7 +139,6 @@
    22
   ],
   "NSPA": [
-   283,
    283,
    283,
    283,
@@ -210,10 +209,10 @@
    285,
    285,
    286,
-   287
+   287,
+   282
   ],
   "NATO": [
-   371,
    371,
    371,
    371,
@@ -284,7 +283,8 @@
    368,
    368,
    370,
-   378
+   378,
+   364
   ],
   "UE": [
    60,
@@ -334,10 +334,10 @@
    60,
    60,
    60,
+   59,
+   59,
+   59,
    60,
-   59,
-   59,
-   59,
    60,
    60,
    60,
@@ -408,10 +408,10 @@
    19,
    19,
    19,
+   18,
+   18,
+   18,
    19,
-   18,
-   18,
-   18,
    19,
    19,
    19,
@@ -473,7 +473,6 @@
    47,
    47,
    47,
-   47,
    46,
    46,
    46,
@@ -506,7 +505,8 @@
    43,
    43,
    43,
-   43
+   43,
+   41
   ]
  },
  "seguidos": {},
