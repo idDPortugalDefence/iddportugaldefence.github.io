@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-09T03:26:48.891Z",
+ "gerado": "2026-12-09T05:45:08.872Z",
  "tipoUsado": "0",
- "total": 1424,
+ "total": 1426,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,8 +28,9 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "European Border and Coast Guard Agency (FRONTEX)": 30,
+  "European Parliament, SG - Directorate-General for Communication": 5,
   "Fusion for Energy(F4E)": 7,
-  "European Border and Coast Guard Agency (FRONTEX)": 29,
   "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 4,
   "European Union Agency for Asylum": 16,
   "European Commission, REGIO - Regional and Urban Policy": 1,
@@ -40,7 +41,6 @@
   "European Maritime Safety Agency": 4,
   "European Union Agency for the Space Programme": 19,
   "European Training Foundation (ETF)": 6,
-  "European Parliament, SG - Directorate-General for Communication": 4,
   "European Commission, DG HR - Human Resources and Security": 6,
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 7,
   "Europäische Kommission, Gemeinsame Forschungsstelle (JRC)": 25,
@@ -290,6 +290,415 @@
  "exemplos": [
   {
    "apiVersion": "2.161",
+   "reference": "50e10df9-c96a-467c-9fe1-fa042dd139af-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law",
+   "accessRestriction": false,
+   "checksum": "DE2A72933DC19ACF2885C671B3F8EAAF1AD8F8EEE90B657AC1F550FB74C4C445",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-09T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352434"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd76e\",\"sortKey\":\"00005\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex_IV_Financial_proposal_rev GC_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd76e\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex IV Financial proposal rev GC\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fdb9d9\",\"sortKey\":\"00013\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex III to Contract -Privacy notice_LEG_HQ_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fdb9d9\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex III to Contract -Privacy notice LEG HQ\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebea90\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex VII PoA_Commitment Letter-FR 2024_V1.odt\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebea90\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex VII PoA Commitment Letter-FR 2024\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe870\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 3 - Reply to Request for Services_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe870\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 3 - Reply to Request for Services\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fd7853\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_FRONTEX2026OP0065_Legal services for design  construction_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fd7853\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN-Invitation to tender FRONTEX2026OP0065 Legal services for design  construction\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe93b\",\"sortKey\":\"00006\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex V_DOH_FRONTEX2026OP0065_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe93b\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex V DOH FRONTEX2026OP0065\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe939\",\"sortKey\":\"00004\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex III FWC service FR Recast Frontex_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe939\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex III FWC service FR Recast Frontex\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fd9851\",\"sortKey\":\"00012\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 2 - Request for Services_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fd9851\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 2 - Request for Services\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebea92\",\"sortKey\":\"00011\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Reimbursement Rules_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebea92\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Reimbursement Rules\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd3cb\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 1 - Declaration of confidentiality_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd3cb\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 1 - Declaration of confidentiality\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe93d\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex VI Tender Submission Form_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe93d\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex VI Tender Submission Form\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd5e9\",\"sortKey\":\"00003\",\"documentType\":\"Terms of reference\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex II Terms of Reference_rev2_Dec_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd5e9\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex II Terms of Reference rev2 Dec\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd581\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex I Tender specifications - rev_2Dec_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd581\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex I Tender specifications - rev 2Dec\"}]}"
+    ],
+    "callIdentifier": [
+     "FRONTEX/2026/OP/0065"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-01-22T16:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-01-22T16:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-09T05:39:02.939+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "79100000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"79100000\"}"
+    ],
+    "startDate": [
+     "2026-12-09T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-01-25T10:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The tender is addressed to law firms specialised and experienced in the area of construction, rental, and real estate. \nFrontex requires the provision of legal services and related consultancy services in particular on:\n•\tPolish law (including Polish Civil Code) applicable to design and construction, rental, acquisition, maintenance and real estate law and related matters falling within the scope of this FWC, incl. the GCC,\n•\tthe EU Financial Regulation governing the Frontex procurements procedures, and\n•\tEU law related to real estate, design, construction and maintenance."
+    ],
+    "title": [
+     "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law"
+    ],
+    "esST_checksum": [
+     "DE2A72933DC19ACF2885C671B3F8EAAF1AD8F8EEE90B657AC1F550FB74C4C445"
+    ],
+    "cftId": [
+     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Warsaw"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "1800000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"855204-2026\",\"239/2026\",\"2026-12-09T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "1800000"
+    ],
+    "caName": [
+     "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-09T05:39:02.946+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-09T05:39:02.946+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=50e10df9-c96a-467c-9fe1-fa042dd139af\"},\"fundingProgramCode\":\"eu-funds\",\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-25+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-22+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-14+01:00\",\"endTime\":\"2027-01-14+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"FRONTEX/2026/OP/0065\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79100000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1800000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law\",\"description\":\"The tender is addressed to law firms specialised and experienced in the area of construction, rental, and real estate. \\nFrontex requires the provision of legal services and related consultancy services in particular on:\\n\\u2022\\tPolish law (including Polish Civil Code) applicable to design and construction, rental, acquisition, maintenance and real estate law and related matters falling within the scope of this FWC, incl. the GCC,\\n\\u2022\\tthe EU Financial Regulation governing the Frontex procurements procedures, and\\n\\u2022\\tEU law related to real estate, design, construction and maintenance.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 24 (twenty-four)     months, renewable 2 (two) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Border and Coast Guard Agency (FRONTEX)\",\"link\":\"https://www.frontex.europa.eu/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-09T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "67911003-1049-4dcd-8546-65dcf3bcc5c8-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/67911003-1049-4dcd-8546-65dcf3bcc5c8-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Implementation of the European Parliament training programme for young journalists.",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Implementation of the European Parliament training programme for young journalists.",
+   "accessRestriction": false,
+   "checksum": "CB217AEB29B4D11DF36FA2E0F6C48666BD2B2C2A1174E02428F90004B56BFB25",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-09T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352352"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383f96dd\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2. Tender specifications_Training Programme_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383f9377\",\"attachmentID\":\"090166e5383f96dd\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2. Tender specifications Training Programme\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fe8a3\",\"sortKey\":\"00013\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.11 Annex XI -Electronic invoicing form_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fdf3b\",\"attachmentID\":\"090166e5383fe8a3\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.11 Annex XI -Electronic invoicing form\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fbf06\",\"sortKey\":\"00008\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.6 Annex VI - Declaration concerning subcontractors_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fbefc\",\"attachmentID\":\"090166e5383fbf06\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.6 Annex VI - Declaration concerning subcontractors\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fe476\",\"sortKey\":\"00011\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.9 Annex IX Declaration on the tenderer’s honour concerning the restrictive measures_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fe4db\",\"attachmentID\":\"090166e5383fe476\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.9 Annex IX Declaration on the tenderer’s honour concerning the restrictive measures\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e53840a65d\",\"sortKey\":\"00016\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex V of FWC - Model of declaration on the pre-existing rights_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53840a537\",\"attachmentID\":\"090166e53840a65d\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex V of FWC - Model of declaration on the pre-existing rights en\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e538409b8e\",\"sortKey\":\"00017\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex II of FWC - specific-contract-services-_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53840b09b\",\"attachmentID\":\"090166e538409b8e\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex II of FWC - specific-contract-services- en\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383ff21d\",\"sortKey\":\"00014\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex XIII - Economic offer_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383ff20e\",\"attachmentID\":\"090166e5383ff21d\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex XIII - Economic offer\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fb8b0\",\"sortKey\":\"00006\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.4 Annex IV - Financial-identif-form_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fb9e5\",\"attachmentID\":\"090166e5383fb8b0\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.4 Annex IV - Financial-identif-form\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fb1e8\",\"sortKey\":\"00005\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.3 Annex III - Declaration on honour_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fa3d2\",\"attachmentID\":\"090166e5383fb1e8\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.3 Annex III - Declaration on honour\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fc55d\",\"sortKey\":\"00007\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.5 Annex V - Information sheet concerning group of economic operators_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fc522\",\"attachmentID\":\"090166e5383fc55d\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.5 Annex V - Information sheet concerning group of economic operators\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fda3d\",\"sortKey\":\"00012\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.10 Annex X. Registering on the PEPPOL platform and in the Funding - Tenders Portal_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fd980\",\"attachmentID\":\"090166e5383fda3d\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.10 Annex X. Registering on the PEPPOL platform and in the Funding - Tenders Portal\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fe7a9\",\"sortKey\":\"00015\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"3. Model of Framework contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fe9eb\",\"attachmentID\":\"090166e5383fe7a9\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"3. Model of Framework contract\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383f9b39\",\"sortKey\":\"00003\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.1 Annex I - Technical specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fa12c\",\"attachmentID\":\"090166e5383f9b39\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.1 Annex I - Technical specifications\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383f9efa\",\"sortKey\":\"00004\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.2 Annex II - EP environmental policy _V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383faac8\",\"attachmentID\":\"090166e5383f9efa\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.2 Annex II - EP environmental policy\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fd0e0\",\"sortKey\":\"00009\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.7 Annex VII - Financial data sheet_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fccb5\",\"attachmentID\":\"090166e5383fd0e0\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0012\"},{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.7 Annex VII - Financial data sheet\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383fd8c4\",\"sortKey\":\"00010\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2.8 Annex VIII - Key Performance Indicators_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383fd834\",\"attachmentID\":\"090166e5383fd8c4\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"2.8 Annex VIII - Key Performance Indicators\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e5383f89be\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"1. Invitation-letter-conditions-to-tender-open-procedure_en__V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5383f98b1\",\"attachmentID\":\"090166e5383f89be\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0006\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0015\"},{\"procurementProjectLotID\":\"LOT-0007\"},{\"procurementProjectLotID\":\"LOT-0010\"},{\"procurementProjectLotID\":\"LOT-0011\"},{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0004\"},{\"procurementProjectLotID\":\"LOT-0008\"},{\"procurementProjectLotID\":\"LOT-0013\"},{\"procurementProjectLotID\":\"LOT-0014\"},{\"procurementProjectLotID\":\"LOT-0005\"},{\"procurementProjectLotID\":\"LOT-0009\"},{\"procurementProjectLotID\":\"LOT-0012\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"1. Invitation-letter-conditions-to-tender-open-procedure en\"}]}"
+    ],
+    "callIdentifier": [
+     "EP-COMM/2026/OP/0050"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "67911003-1049-4dcd-8546-65dcf3bcc5c8-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000",
+     "2027-01-28T12:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z",
+     "2027-01-28T12:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/67911003-1049-4dcd-8546-65dcf3bcc5c8-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-09T05:42:20.672+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "92400000",
+     "80500000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"80500000\"}"
+    ],
+    "startDate": [
+     "2026-12-09T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000",
+     "2027-01-29T12:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "In its decision of 4 April 2022 (PE 730.635/BUR), the European Parliament’s Bureau Working Party on Information And Communication endorsed the proposal to create a new training programme for young journalists aiming at deepen the knowledge of young journalists regarding EU-related topics, encourage them to write about these issues, and provide a European framing to their work. This awareness-raising exercise ultimately sheds light on crucial issues such as those of media literacy and fight against disinformation. By understanding the functioning of the European Union in general and the European Parliament in particular, journalists will strengthen their position within media organisations and improve their ability to explain EU-related news to their audiences."
+    ],
+    "title": [
+     "Implementation of the European Parliament training programme for young journalists."
+    ],
+    "esST_checksum": [
+     "CB217AEB29B4D11DF36FA2E0F6C48666BD2B2C2A1174E02428F90004B56BFB25"
+    ],
+    "cftId": [
+     "67911003-1049-4dcd-8546-65dcf3bcc5c8-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "67911003-1049-4dcd-8546-65dcf3bcc5c8-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Brussels"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "2890000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"855206-2026\",\"239/2026\",\"2026-12-09T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "2890000"
+    ],
+    "caName": [
+     "Implementation of the European Parliament training programme for young journalists."
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-09T05:42:20.677+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-09T05:42:20.677+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/67911003-1049-4dcd-8546-65dcf3bcc5c8-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-1\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":225000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN AUSTRIA\",\"description\":\"In its decision of 4 April 2022 (PE 730.635/BUR), the European Parliament\\u2019s Bureau Working Party on Information And Communication endorsed the proposal to create a new training programme for young journalists aiming at deepen the knowledge of young journalists regarding EU-related topics, encourage them to write about these issues, and provide a European framing to their work. This awareness-raising exercise ultimately sheds light on crucial issues such as those of media literacy and fight against disinformation. By understanding the functioning of the European Union in general and the European Parliament in particular, journalists will strengthen their position within media organisations and improve their ability to explain EU-related news to their audiences.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-2\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":230000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN BELGIUM\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN BELGIUM\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0002\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-3\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":125000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN BULGARIA\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN BULGARIA\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0003\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-4\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":150000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN CROATIA\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN CROATIA\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0004\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-5\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":180000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN CZECHIA\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN CZECHIA\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0005\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-6\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":250000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN GERMANY\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN GERMANY\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0006\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-7\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":175000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN GREECE\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN GREECE\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0007\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-8\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":160000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN ITALY\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN ITALY\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0008\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-9\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":150000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN POLAND\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN POLAND\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0009\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-10\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":195000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN PORTUGAL\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN PORTUGAL\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0010\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-11\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":160000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN ROMANIA\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN ROMANIA\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0011\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-12\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":180000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN SLOVAKIA\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN SLOVAKIA\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0012\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-13\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":215000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN SPAIN\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN SPAIN\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0013\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-14\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":230000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN SWEDEN\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN SWEDEN\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0014\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=67911003-1049-4dcd-8546-65dcf3bcc5c8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EP-COMM/2026/OP/0050-LOT-15\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80500000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":265000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN THE NETHERLANDS\",\"description\":\"IMPLEMENTATION OF THE EUROPEAN PARLIAM ENT TRAINING PROGRAM ME FOR YOUNG EUROPEAN JOURNALISTS IN THE NETHERLANDS\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"92400000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-29+01:00\",\"occurrenceTime\":\"12:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+01:00\",\"endTime\":\"2027-01-20+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0015\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Parliament, SG - Directorate-General for Communication\",\"link\":\"https://the-secretary-general.europarl.europa.eu/en/directorates-general/comm\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-09T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Implementation of the European Parliament training programme for young journalists.. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/67911003-1049-4dcd-8546-65dcf3bcc5c8-CN"
+  },
+  {
+   "apiVersion": "2.161",
    "reference": "ff585bd1-10f2-4468-a5e9-f48116c5dba5F4Een",
    "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
    "contentType": "text/plain",
@@ -405,364 +814,6 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Supply of the RF Power System for IFMIF-DONES. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "6df92ff5-1d34-48a2-864c-c96a87b4f8d9-PIN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6df92ff5-1d34-48a2-864c-c96a87b4f8d9-PIN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Frontex Surveillance Aircraft Services with mid-range manned fixed wing aircraft 2028-2031",
-   "weight": 0,
-   "groupById": "2",
-   "content": "Frontex Surveillance Aircraft Services with mid-range manned fixed wing aircraft 2028-2031",
-   "accessRestriction": false,
-   "checksum": "24877A1F7343ED5B72807037887A8F9EAACC53219C19FB28983602848099EE8C",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-08T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352434"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{}"
-    ],
-    "callIdentifier": [
-     "FRONTEX/2027/OP/0002-PIN"
-    ],
-    "cftSubmissionsAllowed": [
-     "false"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "6df92ff5-1d34-48a2-864c-c96a87b4f8d9-PIN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "2"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6df92ff5-1d34-48a2-864c-c96a87b4f8d9-PIN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-08T05:17:39.619+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "60445000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"60445000\"}"
-    ],
-    "startDate": [
-     "2026-12-08T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "procedureType": [
-     "47396222"
-    ],
-    "sortStatus": [
-     "2"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Frontex is looking for EU Contractors to provide a fully-fledged service with manned fixed wing aircraft for aerial surveillance over sea which includes: a. aircraft; b. sufficient number of crew (pilot, sensor operator, technician, etc.) in order to be able to deliver minimum 2 flight missions per day without any limitation; c. sufficient number of Liaison officer(s) in the assigned Operation Coordination Centre (Host MS ICC or Frontex HQ) during the entire deployment period, from 60 minutes before the moment of take-off ad 60 minutes following the landing; d. maintenance capability; e. data transmission capability via BRLOS (including near real time video streaming of the EO/IR) to the Operation Coordination Centre; f. logistical infrastructure and ground support (e.g. hangar, parking place of the aircraft, fuel, etc.); g. administrative responsibility (management of any permissions related to registration, certification, transportation, deployment, authorizations, insurances, permissions to fly, etc. to deliver aerial surveillance over the external maritime border of the Host Country; h. the Contractor shall provide the collected data directly from the Asset to the designated Frontex Coordination Centre via BRLOS with a minimum uplink speed of 512 kbps.\nThe Service which the Contractor shall provide under this FWC is based on mission flights where the Asset, following Frontex instructions, surveys the Area of Interest, included in the Service Deployment Area, searching for ‘objects of interest’ mandated by Frontex Regulation, and passing surveillance data and information to the Operational Coordination Centre designated by Frontex. Aircraft shall be able: a. to reach the Area of Interest (surveillance area) located at a distance of more than 151NM from the Base Airport and; b. deliver minimum 2.5 hours mission flight in the Area of Interest with the average speed as of approximately 150 knots, between 1000 feet and 6000 feet and return back to the base airport and; c. to perform a total minimum of 5 hours of flight (excluding final reserve and contingency fuel) with 1 liaison officer on board in line with the requirements listed before with the minimum mandatory Payload. These missions may also take place over Third Country (TC) waters, TC land territory, as well as to be operated from TC Base Airport. \nThe Contractor shall guarantee that the Asset is equipped with the following sensors: a. HD multi-sensor Electro-Optical/ Infrared camera for day and night operations; b. Automatic Identification System (AIS) receiver; c. Weather avoidance system,  in order to be able to perform all the type of flights requested by the current framework contract, following day and night IFR and VFR flight rules; d. Dedicated Maritime Surveillance Radar: minimum requirement to operate in X band and track minimum 500 simultaneous targets; e. Global navigation satellite system receiver; f. Satellite phone on board; g. Satellite/GSM detection device (optional – potential extra scores during the evaluation for the specific contracts); h. Anti-jamming equipment in GNSS denied environment (optional – potential extra scores during the evaluation for the specific contracts); i. Signals intelligence - SIGINT (optional – potential extra scores during the evaluation for the specific contracts); j. VIDAR (optional – potential extra scores during the evaluation for the specific contracts); k. EU registration of the asset (optional – potential extra scores during the evaluation for the specific contracts)."
-    ],
-    "title": [
-     "Frontex Surveillance Aircraft Services with mid-range manned fixed wing aircraft 2028-2031"
-    ],
-    "esST_checksum": [
-     "24877A1F7343ED5B72807037887A8F9EAACC53219C19FB28983602848099EE8C"
-    ],
-    "cftId": [
-     "6df92ff5-1d34-48a2-864c-c96a87b4f8d9-PIN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "6df92ff5-1d34-48a2-864c-c96a87b4f8d9-PIN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Warsaw"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "130400000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"852465-2026\",\"238/2026\",\"2026-12-08T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "130400000"
-    ],
-    "caName": [
-     "Frontex Surveillance Aircraft Services with mid-range manned fixed wing aircraft 2028-2031"
-    ],
-    "cftPlannedDate": [
-     "31/03/2027"
-    ],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-08T05:17:39.625+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-08T05:17:39.625+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6df92ff5-1d34-48a2-864c-c96a87b4f8d9-PIN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tenderValidityPeriod\":{},\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"callForTendersDocumentReference\":{},\"tenderRecipientParty\":{},\"fundingProgramCode\":\"eu-funds\",\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0004\"}},\"programmes\":[],\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"60445000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":130400000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Frontex Surveillance Aircraft Services with mid-range manned fixed wing aircraft 2028-2031\",\"description\":\"Frontex is looking for EU Contractors to provide a fully-fledged service with manned fixed wing aircraft for aerial surveillance over sea which includes: a. aircraft; b. sufficient number of crew (pilot, sensor operator, technician, etc.) in order to be able to deliver minimum 2 flight missions per day without any limitation; c. sufficient number of Liaison officer(s) in the assigned Operation Coordination Centre (Host MS ICC or Frontex HQ) during the entire deployment period, from 60 minutes before the moment of take-off ad 60 minutes following the landing; d. maintenance capability; e. data transmission capability via BRLOS (including near real time video streaming of the EO/IR) to the Operation Coordination Centre; f. logistical infrastructure and ground support (e.g. hangar, parking place of the aircraft, fuel, etc.); g. administrative responsibility (management of any permissions related to registration, certification, transportation, deployment, authorizations, insurances, permissions to fly, etc. to deliver aerial surveillance over the external maritime border of the Host Country; h. the Contractor shall provide the collected data directly from the Asset to the designated Frontex Coordination Centre via BRLOS with a minimum uplink speed of 512 kbps.\\nThe Service which the Contractor shall provide under this FWC is based on mission flights where the Asset, following Frontex instructions, surveys the Area of Interest, included in the Service Deployment Area, searching for \\u2018objects of interest\\u2019 mandated by Frontex Regulation, and passing surveillance data and information to the Operational Coordination Centre designated by Frontex. Aircraft shall be able: a. to reach the Area of Interest (surveillance area) located at a distance of more than 151NM from the Base Airport and; b. deliver minimum 2.5 hours mission flight in the Area of Interest with the average speed as of approximately 150 knots, between 1000 feet and 6000 feet and return back to the base airport and; c. to perform a total minimum of 5 hours of flight (excluding final reserve and contingency fuel) with 1 liaison officer on board in line with the requirements listed before with the minimum mandatory Payload. These missions may also take place over Third Country (TC) waters, TC land territory, as well as to be operated from TC Base Airport. \\nThe Contractor shall guarantee that the Asset is equipped with the following sensors: a. HD multi-sensor Electro-Optical/ Infrared camera for day and night operations; b. Automatic Identification System (AIS) receiver; c. Weather avoidance system,  in order to be able to perform all the type of flights requested by the current framework contract, following day and night IFR and VFR flight rules; d. Dedicated Maritime Surveillance Radar: minimum requirement to operate in X band and track minimum 500 simultaneous targets; e. Global navigation satellite system receiver; f. Satellite phone on board; g. Satellite/GSM detection device (optional \\u2013 potential extra scores during the evaluation for the specific contracts); h. Anti-jamming equipment in GNSS denied environment (optional \\u2013 potential extra scores during the evaluation for the specific contracts); i. Signals intelligence - SIGINT (optional \\u2013 potential extra scores during the evaluation for the specific contracts); j. VIDAR (optional \\u2013 potential extra scores during the evaluation for the specific contracts); k. EU registration of the asset (optional \\u2013 potential extra scores during the evaluation for the specific contracts).\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-w-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Border and Coast Guard Agency (FRONTEX)\",\"link\":\"https://www.frontex.europa.eu/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-08T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Frontex Surveillance Aircraft Services with mid-range manned fixed wing aircraft 2028-2031. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6df92ff5-1d34-48a2-864c-c96a87b4f8d9-PIN"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "1ffe0e22-5663-4ac9-8176-a73c95c8a758-PIN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1ffe0e22-5663-4ac9-8176-a73c95c8a758-PIN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Multiple Framework Contract in cascade for the provision of scientific advice and expertise in support of the common fisheries policy and the Ocean Pact, in EU waters",
-   "weight": 0,
-   "groupById": "2",
-   "content": "Multiple Framework Contract in cascade for the provision of scientific advice and expertise in support of the common fisheries policy and the Ocean Pact, in EU waters",
-   "accessRestriction": false,
-   "checksum": "738D2C371FBCD9E2F37CA7A5ABFA86D5B45B07EDB98CED5B591AEEC8C9F27096",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-08T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352464"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{}"
-    ],
-    "callIdentifier": [
-     "CINEA/2026/OP/0054-PIN"
-    ],
-    "cftSubmissionsAllowed": [
-     "false"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "1ffe0e22-5663-4ac9-8176-a73c95c8a758-PIN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "2"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1ffe0e22-5663-4ac9-8176-a73c95c8a758-PIN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-08T05:17:39.642+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "73200000",
-     "73300000",
-     "73100000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"73100000\"}"
-    ],
-    "startDate": [
-     "2026-12-08T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "procedureType": [
-     "47396222"
-    ],
-    "sortStatus": [
-     "2"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Framework contract in support of the Common Fisheries Policy and Ocean Pact in EU waters"
-    ],
-    "title": [
-     "Multiple Framework Contract in cascade for the provision of scientific advice and expertise in support of the common fisheries policy and the Ocean Pact, in EU waters"
-    ],
-    "esST_checksum": [
-     "738D2C371FBCD9E2F37CA7A5ABFA86D5B45B07EDB98CED5B591AEEC8C9F27096"
-    ],
-    "cftId": [
-     "1ffe0e22-5663-4ac9-8176-a73c95c8a758-PIN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "1ffe0e22-5663-4ac9-8176-a73c95c8a758-PIN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Brussels"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "7000000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"852256-2026\",\"238/2026\",\"2026-12-08T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "7000000"
-    ],
-    "caName": [
-     "Multiple Framework Contract in cascade for the provision of scientific advice and expertise in support of the common fisheries policy and the Ocean Pact, in EU waters"
-    ],
-    "cftPlannedDate": [
-     "01/02/2027"
-    ],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-08T05:17:39.648+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-08T05:17:39.648+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1ffe0e22-5663-4ac9-8176-a73c95c8a758-PIN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tenderValidityPeriod\":{},\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"callForTendersDocumentReference\":{},\"tenderRecipientParty\":{},\"fundingProgramCode\":\"eu-funds\",\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73100000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":7000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Multiple Framework Contract in cascade for the provision of scientific advice and expertise in support of the common fisheries policy and the Ocean Pact, in EU waters\",\"description\":\"Framework contract in support of the Common Fisheries Policy and Ocean Pact in EU waters\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"73200000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"73300000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProjectLotID\":\"PAR-0001\",\"benefittingZones\":[]}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,\",\"link\":\"https://cinea.ec.europa.eu/index_en\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-08T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Multiple Framework Contract in cascade for the provision of scientific advice and expertise in support of the common fisheries policy and the Ocean Pact, in EU waters. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1ffe0e22-5663-4ac9-8176-a73c95c8a758-PIN"
   }
  ]
 }
