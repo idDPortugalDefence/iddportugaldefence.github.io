@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-09T05:45:08.872Z",
+ "gerado": "2026-12-09T07:57:49.735Z",
  "tipoUsado": "0",
- "total": 1426,
+ "total": 1427,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,8 +28,9 @@
   "109": 1,
   "127": 2,
   "138": 35,
-  "European Border and Coast Guard Agency (FRONTEX)": 30,
   "European Parliament, SG - Directorate-General for Communication": 5,
+  "European Commission, DG COMM - Communication": 31,
+  "European Border and Coast Guard Agency (FRONTEX)": 30,
   "Fusion for Energy(F4E)": 7,
   "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 4,
   "European Union Agency for Asylum": 16,
@@ -45,7 +46,6 @@
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 7,
   "Europäische Kommission, Gemeinsame Forschungsstelle (JRC)": 25,
   "European Centre for Disease Prevention and Control": 11,
-  "European Commission, DG COMM - Communication": 30,
   "Europäische Kommission, DG COMM - Communication": 8,
   "European Commission, Publications Office": 3,
   "European Commission, INTPA - International Partnerships": 12,
@@ -290,189 +290,6 @@
  "exemplos": [
   {
    "apiVersion": "2.161",
-   "reference": "50e10df9-c96a-467c-9fe1-fa042dd139af-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law",
-   "accessRestriction": false,
-   "checksum": "DE2A72933DC19ACF2885C671B3F8EAAF1AD8F8EEE90B657AC1F550FB74C4C445",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-09T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352434"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd76e\",\"sortKey\":\"00005\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex_IV_Financial_proposal_rev GC_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd76e\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex IV Financial proposal rev GC\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fdb9d9\",\"sortKey\":\"00013\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex III to Contract -Privacy notice_LEG_HQ_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fdb9d9\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex III to Contract -Privacy notice LEG HQ\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebea90\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex VII PoA_Commitment Letter-FR 2024_V1.odt\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebea90\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex VII PoA Commitment Letter-FR 2024\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe870\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 3 - Reply to Request for Services_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe870\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 3 - Reply to Request for Services\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fd7853\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_FRONTEX2026OP0065_Legal services for design  construction_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fd7853\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN-Invitation to tender FRONTEX2026OP0065 Legal services for design  construction\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe93b\",\"sortKey\":\"00006\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex V_DOH_FRONTEX2026OP0065_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe93b\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex V DOH FRONTEX2026OP0065\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe939\",\"sortKey\":\"00004\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex III FWC service FR Recast Frontex_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe939\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex III FWC service FR Recast Frontex\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fd9851\",\"sortKey\":\"00012\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 2 - Request for Services_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fd9851\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 2 - Request for Services\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebea92\",\"sortKey\":\"00011\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Reimbursement Rules_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebea92\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Reimbursement Rules\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd3cb\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 1 - Declaration of confidentiality_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd3cb\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 1 - Declaration of confidentiality\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe93d\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex VI Tender Submission Form_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe93d\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex VI Tender Submission Form\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd5e9\",\"sortKey\":\"00003\",\"documentType\":\"Terms of reference\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex II Terms of Reference_rev2_Dec_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd5e9\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex II Terms of Reference rev2 Dec\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd581\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex I Tender specifications - rev_2Dec_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd581\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex I Tender specifications - rev 2Dec\"}]}"
-    ],
-    "callIdentifier": [
-     "FRONTEX/2026/OP/0065"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-01-22T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-01-22T16:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-09T05:39:02.939+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "79100000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"79100000\"}"
-    ],
-    "startDate": [
-     "2026-12-09T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-01-25T10:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "The tender is addressed to law firms specialised and experienced in the area of construction, rental, and real estate. \nFrontex requires the provision of legal services and related consultancy services in particular on:\n•\tPolish law (including Polish Civil Code) applicable to design and construction, rental, acquisition, maintenance and real estate law and related matters falling within the scope of this FWC, incl. the GCC,\n•\tthe EU Financial Regulation governing the Frontex procurements procedures, and\n•\tEU law related to real estate, design, construction and maintenance."
-    ],
-    "title": [
-     "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law"
-    ],
-    "esST_checksum": [
-     "DE2A72933DC19ACF2885C671B3F8EAAF1AD8F8EEE90B657AC1F550FB74C4C445"
-    ],
-    "cftId": [
-     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Warsaw"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "1800000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"855204-2026\",\"239/2026\",\"2026-12-09T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "1800000"
-    ],
-    "caName": [
-     "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-09T05:39:02.946+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-09T05:39:02.946+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=50e10df9-c96a-467c-9fe1-fa042dd139af\"},\"fundingProgramCode\":\"eu-funds\",\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-25+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-22+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-14+01:00\",\"endTime\":\"2027-01-14+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"FRONTEX/2026/OP/0065\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79100000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1800000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law\",\"description\":\"The tender is addressed to law firms specialised and experienced in the area of construction, rental, and real estate. \\nFrontex requires the provision of legal services and related consultancy services in particular on:\\n\\u2022\\tPolish law (including Polish Civil Code) applicable to design and construction, rental, acquisition, maintenance and real estate law and related matters falling within the scope of this FWC, incl. the GCC,\\n\\u2022\\tthe EU Financial Regulation governing the Frontex procurements procedures, and\\n\\u2022\\tEU law related to real estate, design, construction and maintenance.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 24 (twenty-four)     months, renewable 2 (two) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Border and Coast Guard Agency (FRONTEX)\",\"link\":\"https://www.frontex.europa.eu/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-09T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
-  },
-  {
-   "apiVersion": "2.161",
    "reference": "67911003-1049-4dcd-8546-65dcf3bcc5c8-CN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/67911003-1049-4dcd-8546-65dcf3bcc5c8-CN",
    "contentType": "text/plain",
@@ -699,121 +516,359 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "ff585bd1-10f2-4468-a5e9-f48116c5dba5F4Een",
-   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "reference": "719276cd-d42b-4a0f-8ced-ece5a057895f-EXA",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/719276cd-d42b-4a0f-8ced-ece5a057895f-EXA",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Supply of the RF Power System for IFMIF-DONES",
+   "summary": "Information Point Officer Services (IPO)",
    "weight": 0,
-   "groupById": "1",
-   "content": "Supply of the RF Power System for IFMIF-DONES",
+   "groupById": "2",
+   "content": "Information Point Officer Services (IPO)",
    "accessRestriction": false,
-   "checksum": "23D98793D77FC4296DC3FD1ECD3EA211B4AD1338B06DC4CF5D6CFF5FC87532A2",
+   "checksum": "BAC8552588C377B3B597045A298392C8260B66696A6D7AC4FA759AA58C50DF5E",
    "metadata": {
-    "procedureType": [
-     "NEGOTIATED_COMPETITIVE"
-    ],
     "es_SortDate": [
-     "2026-12-08T01:00:00.000+0000"
+     "2026-12-09T00:00:00.000+0000"
     ],
-    "sortStatus": [
-     "1"
+    "cftPartyLegalEntityId": [
+     "47352316"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
     ],
     "contractType": [
-     "31095499"
+     "31095498"
     ],
-    "description": [
-     "The scope of this contract is the supply of the IFMIF-DONES RF Power System (RFPS) and associated support services. The RFPS comprises the complete RF power delivery system required to operate the accelerator RF cavities, including the RF Power Amplification Systems, RF combining and transmission equipment, protection and auxiliary systems, Low-Level RF (LLRF), Local Instrumentation and Control Systems (LICS), and the associated interfaces and supporting equipment. The RFPS baseline comprises 56 RF Units distributed across the RFQ, MEBT and Cryomodule RF Blocks, with power configurations ranging from 20 kW to 200 kW Continuous Wave (CW)."
-    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
     "language": [
      "en"
-    ],
-    "title": [
-     "Supply of the RF Power System for IFMIF-DONES"
     ],
     "type": [
      "0"
     ],
-    "esST_checksum": [
-     "23D98793D77FC4296DC3FD1ECD3EA211B4AD1338B06DC4CF5D6CFF5FC87532A2"
-    ],
-    "cftId": [
-     "ff585bd1-10f2-4468-a5e9-f48116c5dba5"
-    ],
-    "esST_FileName": [
-     "file.txt"
+    "cftDocuments": [
+     "{}"
     ],
     "callIdentifier": [
-     "F4E-OPE-2075"
+     "EC-COMM/NIC/2026/LVP/0716-EXA"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
     ],
     "DATASOURCE": [
      "SEDIA"
     ],
-    "REFERENCE": [
-     "ff585bd1-10f2-4468-a5e9-f48116c5dba5F4Een"
-    ],
-    "additionalCpvs": [
-     "[]"
-    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
     "identifier": [
-     "ff585bd1-10f2-4468-a5e9-f48116c5dba5"
-    ],
-    "caName": [
-     "Fusion for Energy(F4E)"
+     "719276cd-d42b-4a0f-8ced-ece5a057895f-EXA"
     ],
     "es_ContentType": [
      "text/plain"
     ],
-    "esDA_FirstIngestDate": [
-     "2026-12-04T12:00:22.912+0100"
-    ],
+    "geographicalZones": [],
     "programmePeriod": [
      "2014 - 2020",
      "2021 - 2027"
     ],
-    "deadlineDate": [
-     "2027-01-27T16:00:00.000+0000"
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [],
+    "cftCorrigendaList": [],
+    "closingDate": [],
+    "es_Combine": [
+     "2"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/719276cd-d42b-4a0f-8ced-ece5a057895f-EXA"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-09T07:47:00.844+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "79612000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"79612000\"}"
+    ],
+    "startDate": [
+     "2026-12-09T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094501"
+    ],
+    "procedureType": [
+     "47396214"
+    ],
+    "sortStatus": [
+     "2"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "In the framework of its information and communication activities, the European Commission Representation (EC Rep) in Cyprus is seeking an experienced Information Point Officer (IPO), who will:\na) Provide daily information service to citizens.\nb) Design, maintain and update an inventory of all publications, promotional material and EU-branded gifts\nc) Coordinate the preparations for the organisation of events\n\nThe IPO will ensure qualified coordination and communication services of the Information Point in the public space of the EU House."
+    ],
+    "title": [
+     "Information Point Officer Services (IPO)"
+    ],
+    "esST_checksum": [
+     "BAC8552588C377B3B597045A298392C8260B66696A6D7AC4FA759AA58C50DF5E"
+    ],
+    "cftId": [
+     "719276cd-d42b-4a0f-8ced-ece5a057895f-EXA"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "719276cd-d42b-4a0f-8ced-ece5a057895f-EXA"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Nicosia"
+    ],
+    "cftEstimatedTotalProcedureValue": [],
+    "cftContractNoticeLink": [
+     "[null,null]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "caName": [
+     "Information Point Officer Services (IPO)"
+    ],
+    "cftPlannedDate": [
+     "2027-01-11+02:00 Europe/Nicosia"
+    ],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-09T07:47:00.851+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-08T12:00:21.065+0100"
+     "2026-12-09T07:47:00.851+0100"
     ],
-    "closingDate": [
-     "2027-01-27T16:00:00Z"
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
     ],
     "url": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/719276cd-d42b-4a0f-8ced-ece5a057895f-EXA"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"postAwardProcess\":{},\"tenderRecipientParty\":{},\"fundingProgramCode\":\"eu-funds\",\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79612000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":24},\"procurementTypeCode\":\"services\",\"name\":\"Information Point Officer Services (IPO)\",\"description\":\"In the framework of its information and communication activities, the European Commission Representation (EC Rep) in Cyprus is seeking an experienced Information Point Officer (IPO), who will:\\na) Provide daily information service to citizens.\\nb) Design, maintain and update an inventory of all publications, promotional material and EU-branded gifts\\nc) Coordinate the preparations for the organisation of events\\n\\nThe IPO will ensure qualified coordination and communication services of the Information Point in the public space of the EU House.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"PAR-0001\",\"benefittingZones\":[]}]}"
+    ],
+    "cftEXARegistrationDeadline": [
+     "2026-12-23T23:59:59+02:00 Europe/Nicosia"
+    ],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Commission, DG COMM - Communication\",\"link\":\"https://ec.europa.eu/info/departments/communication_en\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-09+01:00 Europe/Brussels"
+    ],
+    "cftEstimatedOverallContractCurrency": []
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Information Point Officer Services (IPO). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/719276cd-d42b-4a0f-8ced-ece5a057895f-EXA"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "50e10df9-c96a-467c-9fe1-fa042dd139af-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law",
+   "accessRestriction": false,
+   "checksum": "DE2A72933DC19ACF2885C671B3F8EAAF1AD8F8EEE90B657AC1F550FB74C4C445",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-09T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352434"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd76e\",\"sortKey\":\"00005\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex_IV_Financial_proposal_rev GC_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd76e\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex IV Financial proposal rev GC\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fdb9d9\",\"sortKey\":\"00013\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex III to Contract -Privacy notice_LEG_HQ_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fdb9d9\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex III to Contract -Privacy notice LEG HQ\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebea90\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex VII PoA_Commitment Letter-FR 2024_V1.odt\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebea90\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex VII PoA Commitment Letter-FR 2024\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe870\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 3 - Reply to Request for Services_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe870\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 3 - Reply to Request for Services\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fd7853\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_FRONTEX2026OP0065_Legal services for design  construction_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fd7853\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN-Invitation to tender FRONTEX2026OP0065 Legal services for design  construction\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe93b\",\"sortKey\":\"00006\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex V_DOH_FRONTEX2026OP0065_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe93b\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex V DOH FRONTEX2026OP0065\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe939\",\"sortKey\":\"00004\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex III FWC service FR Recast Frontex_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe939\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex III FWC service FR Recast Frontex\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537fd9851\",\"sortKey\":\"00012\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 2 - Request for Services_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537fd9851\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 2 - Request for Services\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebea92\",\"sortKey\":\"00011\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Reimbursement Rules_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebea92\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Reimbursement Rules\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd3cb\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 1 - Declaration of confidentiality_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd3cb\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix 1 - Declaration of confidentiality\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebe93d\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex VI Tender Submission Form_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebe93d\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex VI Tender Submission Form\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd5e9\",\"sortKey\":\"00003\",\"documentType\":\"Terms of reference\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex II Terms of Reference_rev2_Dec_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd5e9\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex II Terms of Reference rev2 Dec\"},{\"considerChangedUntilDate\":\"2026-12-23T00:00:00\",\"documentPublicationID\":\"090166e537ebd581\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex I Tender specifications - rev_2Dec_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5346099ab\",\"attachmentID\":\"090166e537ebd581\",\"publicationDate\":\"2026-12-09T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex I Tender specifications - rev 2Dec\"}]}"
+    ],
+    "callIdentifier": [
+     "FRONTEX/2026/OP/0065"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-01-22T16:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-01-22T16:00:59Z"
     ],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "lots": [
-     "[]"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
     ],
     "esDA_QueueDate": [
-     "2026-12-08T12:00:21.059+0100"
+     "2026-12-09T08:25:48.017+0100"
     ],
+    "programmeDivisionProspect": [],
     "mainCpv": [
-     "31600000"
+     "79100000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"31600000\",\"supplementaryCode\":[]}"
+     "{\"mainCode\":\"79100000\"}"
     ],
     "startDate": [
-     "2026-12-08T01:00:00.000+0000"
+     "2026-12-09T00:00:00.000+0000"
     ],
     "status": [
      "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-01-25T10:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The tender is addressed to law firms specialised and experienced in the area of construction, rental, and real estate. \nFrontex requires the provision of legal services and related consultancy services in particular on:\n•\tPolish law (including Polish Civil Code) applicable to design and construction, rental, acquisition, maintenance and real estate law and related matters falling within the scope of this FWC, incl. the GCC,\n•\tthe EU Financial Regulation governing the Frontex procurements procedures, and\n•\tEU law related to real estate, design, construction and maintenance."
+    ],
+    "title": [
+     "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law"
+    ],
+    "esST_checksum": [
+     "DE2A72933DC19ACF2885C671B3F8EAAF1AD8F8EEE90B657AC1F550FB74C4C445"
+    ],
+    "cftId": [
+     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Warsaw"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "1800000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"855204-2026\",\"239/2026\",\"2026-12-09T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "1800000"
+    ],
+    "caName": [
+     "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-09T05:39:02.946+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-09T08:25:48.023+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=50e10df9-c96a-467c-9fe1-fa042dd139af\"},\"fundingProgramCode\":\"eu-funds\",\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"FRONTEX/2026/OP/0065\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79100000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1800000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law\",\"description\":\"The tender is addressed to law firms specialised and experienced in the area of construction, rental, and real estate. \\nFrontex requires the provision of legal services and related consultancy services in particular on:\\n\\u2022\\tPolish law (including Polish Civil Code) applicable to design and construction, rental, acquisition, maintenance and real estate law and related matters falling within the scope of this FWC, incl. the GCC,\\n\\u2022\\tthe EU Financial Regulation governing the Frontex procurements procedures, and\\n\\u2022\\tEU law related to real estate, design, construction and maintenance.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 24 (twenty-four)     months, renewable 2 (two) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-25+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-22+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-14+01:00\",\"endTime\":\"2027-01-14+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Border and Coast Guard Agency (FRONTEX)\",\"link\":\"https://www.frontex.europa.eu/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-09T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
     ]
    },
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Supply of the RF Power System for IFMIF-DONES. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+   "citation": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
   }
  ]
 }
