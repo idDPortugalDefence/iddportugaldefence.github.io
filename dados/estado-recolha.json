@@ -1,11 +1,13 @@
 {
- "verificado": "2026-12-10T19:39:03.148Z",
- "tudoBem": true,
- "problemas": [],
+ "verificado": "2026-12-10T21:29:06.105Z",
+ "tudoBem": false,
+ "problemas": [
+  "NSPA: não foi possível ler a página de origem (fetch failed). O site continua a mostrar a recolha anterior."
+ ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 27,
-   "atualizado": "2026-12-10T19:38:30.748Z",
+   "atualizado": "2026-12-10T21:28:42.985Z",
    "captura": {
     "naOrigem": 90,
     "lidas": 90,
@@ -18,18 +20,12 @@
   "NSPA": {
    "oportunidades": 278,
    "atualizado": "2026-12-10T19:38:30.748Z",
-   "captura": {
-    "naOrigem": 2000,
-    "lidas": 2000,
-    "malformadas": 0,
-    "semTitulo": 0,
-    "semPrazo": 0
-   },
-   "ok": true
+   "captura": null,
+   "ok": false
   },
   "NATO": {
    "oportunidades": 361,
-   "atualizado": "2026-12-10T19:38:30.748Z",
+   "atualizado": "2026-12-10T21:28:42.985Z",
    "captura": {
     "naOrigem": 484,
     "lidas": 483,
@@ -39,7 +35,7 @@
   },
   "UE": {
    "oportunidades": 62,
-   "atualizado": "2026-12-10T19:38:30.748Z",
+   "atualizado": "2026-12-10T21:28:42.985Z",
    "captura": {
     "naOrigemTotal": 41,
     "lidas": 41,
@@ -49,7 +45,7 @@
   },
   "UE concursos": {
    "oportunidades": 21,
-   "atualizado": "2026-12-10T19:38:30.748Z",
+   "atualizado": "2026-12-10T21:28:42.985Z",
    "captura": {
     "naOrigem": 1427,
     "semEntidade": 0,
@@ -59,14 +55,13 @@
   },
   "NCIA": {
    "oportunidades": 40,
-   "atualizado": "2026-12-10T19:12:07.226Z",
+   "atualizado": "2026-12-10T21:12:33.776Z",
    "captura": null,
    "ok": true
   }
  },
  "historico": {
   "Diário da República": [
-   25,
    25,
    25,
    25,
@@ -137,10 +132,10 @@
    22,
    22,
    27,
+   27,
    27
   ],
   "NSPA": [
-   282,
    282,
    282,
    282,
@@ -211,10 +206,10 @@
    279,
    278,
    278,
+   278,
    278
   ],
   "NATO": [
-   370,
    370,
    370,
    370,
@@ -285,6 +280,7 @@
    362,
    361,
    361,
+   361,
    361
   ],
   "UE": [
@@ -318,7 +314,6 @@
    60,
    60,
    60,
-   60,
    59,
    59,
    59,
@@ -352,6 +347,7 @@
    60,
    60,
    60,
+   62,
    62,
    62,
    62,
@@ -392,7 +388,6 @@
    19,
    19,
    19,
-   19,
    18,
    18,
    18,
@@ -426,6 +421,7 @@
    19,
    19,
    19,
+   21,
    21,
    21,
    21,
@@ -457,7 +453,6 @@
    47,
    47,
    47,
-   47,
    46,
    46,
    46,
@@ -503,6 +498,7 @@
    41,
    41,
    41,
+   40,
    40,
    40,
    40,
@@ -510,6 +506,8 @@
    40
   ]
  },
- "seguidos": {},
+ "seguidos": {
+  "NSPA:erro": 1
+ },
  "avisados": {}
 }
