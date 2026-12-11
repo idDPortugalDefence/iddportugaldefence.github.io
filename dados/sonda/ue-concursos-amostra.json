@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-11T09:57:30.566Z",
+ "gerado": "2026-12-11T11:43:47.253Z",
  "tipoUsado": "0",
- "total": 1429,
+ "total": 1427,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -30,6 +30,7 @@
   "138": 35,
   "European Medicines Agency, MED - European Medicines Agency": 5,
   "Single Resolution Board (SRB)": 1,
+  "European Union Agency For Law Enforcement Training": 5,
   "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 4,
   "Central Finance and Contracts Unit on behalf of Government of Turkey": 1,
   "European External Action Service (EEAS)": 12,
@@ -43,7 +44,7 @@
   "Secrétariat général du Conseil de l'Union européenne": 2,
   "Fusion for Energy(F4E)": 6,
   "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 4,
-  "European Union Agency for Asylum": 16,
+  "European Union Agency for Asylum": 15,
   "European Commission, REGIO - Regional and Urban Policy": 1,
   "European Union Aviation Safety Agency": 11,
   "European Commission, DG JRC - Joint Research Centre": 96,
@@ -71,7 +72,7 @@
   "European Union Drugs Agency": 2,
   "European Cybersecurity Industrial, Technology and Research Competence Centre": 1,
   "European Commission, DG AGRI - Agriculture and Rural Development": 1,
-  "European Union Intellectual Property Office": 13,
+  "European Union Intellectual Property Office": 11,
   "European Fisheries Control Agency (EFCA)": 2,
   "European Defence Agency": 6,
   "European Commission, ENEST - Enlargement and Eastern Neighbourhood": 2,
@@ -89,7 +90,6 @@
   "European Labour Authority (ELA)": 5,
   "European Commission, DG REGIO - Regional and Urban Policy": 8,
   "European Commission, PMO - Office for the Administration and Payment of Individual Entitlements": 3,
-  "European Union Agency For Law Enforcement Training": 4,
   "Clean Hydrogen Joint Undertaking": 1,
   "Commission européenne, MENA.A.1 - Morocco, Algeria, Tunisia and Libya": 2,
   "European Chemicals Agency": 6,
@@ -660,24 +660,24 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "4cb1ce01-049f-45ce-8f7e-df30e74b4d38-PIN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4cb1ce01-049f-45ce-8f7e-df30e74b4d38-PIN",
+   "reference": "75c85a53-6b39-463b-b703-a9fe13d1718b-EXA",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/75c85a53-6b39-463b-b703-a9fe13d1718b-EXA",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "MCM Accelerator - Support to speed up the development of access to and/or uptake of CBRN medical countermeasures biological (EU4H/CP-p-26-30/HERA)",
+   "summary": "CEPOL Courier Services",
    "weight": 0,
    "groupById": "2",
-   "content": "MCM Accelerator - Support to speed up the development of access to and/or uptake of CBRN medical countermeasures biological (EU4H/CP-p-26-30/HERA)",
+   "content": "CEPOL Courier Services",
    "accessRestriction": false,
-   "checksum": "41EC77AB6A4E82AB6B6023AB6A05E6E0D41DD0B405FE9E30CEF8225786394580",
+   "checksum": "B11841DA605875404821126769F8B5C26242C6A2C1EFB2655A2F3849168E9808",
    "metadata": {
     "es_SortDate": [
-     "2026-12-10T00:00:00.000+0000"
+     "2026-12-11T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352360"
+     "47352388"
     ],
     "cftMaxNumberOfLots": [
      "0"
@@ -698,10 +698,10 @@
      "{}"
     ],
     "callIdentifier": [
-     "HADEA/2026/OP/0067-PIN"
+     "CEPOL/2027/LVP/0001-EXA"
     ],
     "cftSubmissionsAllowed": [
-     "false"
+     "true"
     ],
     "DATASOURCE": [
      "SEDIA"
@@ -709,7 +709,7 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "4cb1ce01-049f-45ce-8f7e-df30e74b4d38-PIN"
+     "75c85a53-6b39-463b-b703-a9fe13d1718b-EXA"
     ],
     "es_ContentType": [
      "text/plain"
@@ -729,59 +729,57 @@
      "2"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4cb1ce01-049f-45ce-8f7e-df30e74b4d38-PIN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/75c85a53-6b39-463b-b703-a9fe13d1718b-EXA"
     ],
     "esDA_QueueDate": [
-     "2026-12-10T05:01:59.120+0100"
+     "2026-12-11T11:55:42.865+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "73300000",
-     "73000000"
+     "64100000",
+     "64120000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"73300000\"}"
+     "{\"mainCode\":\"64100000\"}"
     ],
     "startDate": [
-     "2026-12-10T00:00:00.000+0000"
+     "2026-12-11T00:00:00.000+0000"
     ],
     "status": [
      "31094501"
     ],
     "procedureType": [
-     "47396222"
+     "47396214"
     ],
     "sortStatus": [
      "2"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "This call for tenders aims at purchasing services to speed up the development of and support the access to MCM for Chemical, Biological, Radiological, and Nuclear (CBRN) threats which address European Commission’s priority health threats. The scope of the call for tenders focuses on accelerate the development of MCM for biological threats to address critical gaps in Europe’s preparedness, reduce dependency on non-EU solutions, and align with the European Commission Priorities. The call will be divided in two lots:\nLot 1 development of specific antitoxins against abrin toxins,\nLot 2 development of specific antitoxins against botulism toxins"
+     "Provision of courier services to ensure the timely and reliable delivery of CEPOL's documents and parcels, meeting the Agency's operational needs and ensuring continuity of service from its headquarters in Hungary."
     ],
     "title": [
-     "MCM Accelerator - Support to speed up the development of access to and/or uptake of CBRN medical countermeasures biological (EU4H/CP-p-26-30/HERA)"
+     "CEPOL Courier Services"
     ],
     "esST_checksum": [
-     "41EC77AB6A4E82AB6B6023AB6A05E6E0D41DD0B405FE9E30CEF8225786394580"
+     "B11841DA605875404821126769F8B5C26242C6A2C1EFB2655A2F3849168E9808"
     ],
     "cftId": [
-     "4cb1ce01-049f-45ce-8f7e-df30e74b4d38-PIN"
+     "75c85a53-6b39-463b-b703-a9fe13d1718b-EXA"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "4cb1ce01-049f-45ce-8f7e-df30e74b4d38-PIN"
+     "75c85a53-6b39-463b-b703-a9fe13d1718b-EXA"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Brussels"
+     "Europe/Budapest"
     ],
-    "cftEstimatedTotalProcedureValue": [
-     "40000000   EUR"
-    ],
+    "cftEstimatedTotalProcedureValue": [],
     "cftContractNoticeLink": [
-     "[\"860643-2026\",\"240/2026\",\"2026-12-10T00:00:00\"]"
+     "[null,null]"
     ],
     "cftRepublish": [
      "true"
@@ -792,50 +790,47 @@
     "cftProcurementType": [
      "31095498"
     ],
-    "cftEstimatedOverallContractAmount": [
-     "40000000"
-    ],
     "caName": [
-     "MCM Accelerator - Support to speed up the development of access to and/or uptake of CBRN medical countermeasures biological (EU4H/CP-p-26-30/HERA)"
+     "CEPOL Courier Services"
     ],
     "cftPlannedDate": [
-     "15/03/2027"
+     "2027-01-26+01:00 Europe/Budapest"
     ],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-10T05:01:59.125+0100"
+     "2026-12-11T11:55:42.870+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-10T05:01:59.125+0100"
+     "2026-12-11T11:55:42.870+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4cb1ce01-049f-45ce-8f7e-df30e74b4d38-PIN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/75c85a53-6b39-463b-b703-a9fe13d1718b-EXA"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"postAwardProcess\":{},\"tenderRecipientParty\":{},\"fundingProgramCode\":\"eu-funds\",\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73300000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":20000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Biological threats: development of specific antitoxins against abrin toxins.\",\"description\":\"The objective of this tender is to procure development services for the creation of an antitoxin and the development of a medical countermeasure against Abrin toxin. The procurement aims to contract the development of an antitoxin scalable, with a preferable GMP-compliant manufacturing process, conduct preclinical and clinical studies, and ensure regulatory alignment for approval.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"73000000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"procurementProjectLotID\":\"PAR-0001\",\"benefittingZones\":[]},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"postAwardProcess\":{},\"tenderRecipientParty\":{},\"fundingProgramCode\":\"eu-funds\",\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73300000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":20000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Biological threats: development of specific antitoxins against botulism toxins\",\"description\":\"The objective of this tender is to procure development services for the creation of an antitoxin and the development of a medical countermeasure against Botulism toxins. The procurement aims to contract the development of an antitoxin scalable, with a preferable GMP-compliant manufacturing process, conduct preclinical and clinical studies, and ensure regulatory alignment for approval.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"73000000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"procurementProjectLotID\":\"PAR-0002\",\"benefittingZones\":[]}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"64100000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"CEPOL Courier Services\",\"description\":\"Provision of courier services to ensure the timely and reliable delivery of CEPOL's documents and parcels, meeting the Agency's operational needs and ensuring continuity of service from its headquarters in Hungary.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"64120000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"procurementProjectLotID\":\"PAR-0001\",\"benefittingZones\":[]}]}"
     ],
-    "cftEXARegistrationDeadline": [],
+    "cftEXARegistrationDeadline": [
+     "2027-01-12T23:59:59+01:00 Europe/Budapest"
+    ],
     "indicativeLaunch": [],
     "geographicalZone": [],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency\",\"link\":\"https://hadea.ec.europa.eu\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"European Union Agency For Law Enforcement Training\",\"link\":\"https://www.cepol.europa.eu/\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
-     "2026-12-10T00:00:00"
+     "2026-12-11+01:00 Europe/Brussels"
     ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
+    "cftEstimatedOverallContractCurrency": []
    },
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "MCM Accelerator - Support to speed up the development of access to and/or uptake of CBRN medical countermeasures biological (EU4H/CP-p-26-30/HERA). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4cb1ce01-049f-45ce-8f7e-df30e74b4d38-PIN"
+   "citation": "CEPOL Courier Services. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/75c85a53-6b39-463b-b703-a9fe13d1718b-EXA"
   }
  ]
 }
