@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T05:59:31.979Z",
+ "gerado": "2026-12-14T08:32:03.048Z",
  "tipoUsado": "0",
  "total": 1428,
  "entidades": {
@@ -29,11 +29,11 @@
   "127": 2,
   "138": 35,
   "European External Action Service (EEAS)": 12,
-  "Commission européenne, OIL - Office Infrastructures et Logistique à Luxembourg": 8,
-  "European Union Agency for Asylum": 16,
-  "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 8,
   "European Foundation for the Improvement of Living and Working Conditions": 4,
   "European Union Agency for Criminal Justice Cooperation (Eurojust)": 5,
+  "European Union Agency for Asylum": 16,
+  "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 8,
+  "Commission européenne, OIL - Office Infrastructures et Logistique à Luxembourg": 8,
   "European Medicines Agency, MED - European Medicines Agency": 5,
   "Single Resolution Board (SRB)": 1,
   "European Union Agency For Law Enforcement Training": 5,
@@ -473,195 +473,24 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "c80be663-2004-454c-b746-d5fbb6dd4976-PIN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c80be663-2004-454c-b746-d5fbb6dd4976-PIN",
+   "reference": "1a529486-6823-437e-9a80-a09d3f547f4a-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1a529486-6823-437e-9a80-a09d3f547f4a-CN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Etudes et assistance technique dans l'immobilier.",
-   "weight": 0,
-   "groupById": "2",
-   "content": "Etudes et assistance technique dans l'immobilier.",
-   "accessRestriction": false,
-   "checksum": "30F482E00FF377D653C8C57EF6EB1060F28E540F5B76F6A3FB3D54A70D26AE07",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-14T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352330"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{}"
-    ],
-    "callIdentifier": [
-     "EC-OIL/2026/OP/0008-PIN"
-    ],
-    "cftSubmissionsAllowed": [
-     "false"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "c80be663-2004-454c-b746-d5fbb6dd4976-PIN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "2"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c80be663-2004-454c-b746-d5fbb6dd4976-PIN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-14T05:02:02.484+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "71621000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"71621000\"}"
-    ],
-    "startDate": [
-     "2026-12-14T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "procedureType": [
-     "47396222"
-    ],
-    "sortStatus": [
-     "2"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Etudes, d'assistance et de conseils architecturaux, techniques et financiers dans le cadre des divers travaux effectués dans les bâtiments du pouvoir adjudicateur à Luxembourg et peuvent concerner une restructuration, une rénovation, un agrandissement, un aménagement, une valorisation immobilière, etc."
-    ],
-    "title": [
-     "Etudes et assistance technique dans l'immobilier."
-    ],
-    "esST_checksum": [
-     "30F482E00FF377D653C8C57EF6EB1060F28E540F5B76F6A3FB3D54A70D26AE07"
-    ],
-    "cftId": [
-     "c80be663-2004-454c-b746-d5fbb6dd4976-PIN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "c80be663-2004-454c-b746-d5fbb6dd4976-PIN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Luxembourg"
-    ],
-    "cftEstimatedTotalProcedureValue": [],
-    "cftContractNoticeLink": [
-     "[\"867997-2026\",\"242/2026\",\"2026-12-14T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "caName": [
-     "Etudes et assistance technique dans l'immobilier."
-    ],
-    "cftPlannedDate": [
-     "11/12/2026"
-    ],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-14T05:02:02.490+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-14T05:02:02.490+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c80be663-2004-454c-b746-d5fbb6dd4976-PIN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"71621000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Etudes et assistance technique dans l'immobilier.\",\"description\":\"Etudes, d'assistance et de conseils architecturaux, techniques et financiers dans le cadre des divers travaux effectués dans les bâtiments du pouvoir adjudicateur à Luxembourg et peuvent concerner une restructuration, une rénovation, un agrandissement, un aménagement, une valorisation immobilière, etc.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"Commission européenne, OIL - Office Infrastructures et Logistique à Luxembourg\",\"link\":\"https://ec.europa.eu/info/departments/infrastructure-and-logistics-luxembourg_en\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-14T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": []
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Etudes et assistance technique dans l'immobilier.. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c80be663-2004-454c-b746-d5fbb6dd4976-PIN"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "1aef9fbe-6695-4b14-8c2c-38d05ef97491-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1aef9fbe-6695-4b14-8c2c-38d05ef97491-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Provision of Cleaning and Pest Control Services for the EUAA in Italy",
+   "summary": "Preparation and implementation of the European Company Survey 2028",
    "weight": 0,
    "groupById": "1",
-   "content": "Provision of Cleaning and Pest Control Services for the EUAA in Italy",
+   "content": "Preparation and implementation of the European Company Survey 2028",
    "accessRestriction": false,
-   "checksum": "A794B2CAEE994FB28EA7437E555BB5A3A82C3E16251750C750D1667CCBB387B1",
+   "checksum": "FAC15F744991644780803E52275103DD697DF7269F8D3C104EC7B193FF0DDE47",
    "metadata": {
     "es_SortDate": [
      "2026-12-14T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352474"
+     "47352392"
     ],
     "cftMaxNumberOfLots": [
      "0"
@@ -679,10 +508,10 @@
      "0"
     ],
     "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538813f4a\",\"sortKey\":\"00010\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EUAA_MLA_2026_OP_0030_DRAFT_FWC_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5388137dd\",\"attachmentID\":\"090166e538813f4a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EUAA MLA 2026 OP 0030 DRAFT FWC\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538811fac\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex_1_2027_EUAA Public Holidays_Italy_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538811fd8\",\"attachmentID\":\"090166e538811fac\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 1 2027 EUAA Public Holidays Italy\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538810aa6\",\"sortKey\":\"00004\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EUAA_MLA_2026_OP_0030_Tender_Specifications_Part_1_Administrative_specifications_IT_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538810cec\",\"attachmentID\":\"090166e538810aa6\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"IT\",\"documentTitle\":\"EUAA MLA 2026 OP 0030 Tender Specifications Part 1 Administrative specifications IT\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e53881008d\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_EUAAMLA2026OP0030_Cleaning and pest control Italy_EN_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5388100a8\",\"attachmentID\":\"090166e53881008d\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN-Invitation to tender EUAAMLA2026OP0030 Cleaning and pest control Italy EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e53880f9df\",\"sortKey\":\"00002\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_EUAAMLA2026OP0030_Cleaning and pest control Italy_IT_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53880eff0\",\"attachmentID\":\"090166e53880f9df\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"IT\",\"documentTitle\":\"EN-Invitation to tender EUAAMLA2026OP0030 Cleaning and pest control Italy IT\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538813cef\",\"sortKey\":\"00005\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EUAA_MLA_2026_OP_0030_Standard_Submission_Forms_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538813d6d\",\"attachmentID\":\"090166e538813cef\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Standard Submission Forms\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e53881134d\",\"sortKey\":\"00007\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EUAA_MLA_2026_OP_0030_Tender_specifications_Part_2_Technical_specifications_IT_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5388120cb\",\"attachmentID\":\"090166e53881134d\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"IT\",\"documentTitle\":\"EUAA MLA 2026 OP 0030 Tender specifications Part 2 Technical specifications IT\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5388125e3\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex_2_Job_sheet_template_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5388125ef\",\"attachmentID\":\"090166e5388125e3\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 2 Job sheet template\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538810aaa\",\"sortKey\":\"00006\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EUAA_MLA_2026_0030_Tender_Specifications_Part_2_Technical_specifications_EN_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53881183c\",\"attachmentID\":\"090166e538810aaa\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EUAA MLA 2026 0030 Tender Specifications Part 2 Technical specifications EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e53881024a\",\"sortKey\":\"00003\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EUAA_MLA_2026_OP_0030_Tender_Specifications_Part_1_Administrative_specifications_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53881103a\",\"attachmentID\":\"090166e53881024a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-14T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EUAA MLA 2026 OP 0030 Tender Specifications Part 1 Administrative specifications\"}]}"
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538708df4\",\"sortKey\":\"00003\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2605027983 - Part C - Standard Reply Form - Preparation and implementation of the European Company Survey 2028_V1.DOCX\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387090c6\",\"attachmentID\":\"090166e538708df4\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"},{\"procurementProjectLotID\":\"LOT-0002\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part C - Standard Reply Form - Preparation and implementation of the European Company Survey 2028\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538708a53\",\"sortKey\":\"00005\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2605027983 - Part E - Financial offer and Total Reference Price Calculator - Preparation and implementation of the European Company Survey 2028_V1.XLSX\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538708a83\",\"attachmentID\":\"090166e538708a53\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part E - Financial offer and Total Reference Price Calculator - Preparation and implementation of the European Company Survey 2028\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538708b74\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2605027983 - Part F - Quality Indicators - ECS 2028 - Lot 1_V1.XLSX\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387094a9\",\"attachmentID\":\"090166e538708b74\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part F - Quality Indicators - ECS 2028 - Lot 1\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538709c52\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2605027983 - Part F - Quality Indicators - ECS 2028 - Lot 2_V1.XLSX\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538709c48\",\"attachmentID\":\"090166e538709c52\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part F - Quality Indicators - ECS 2028 - Lot 2\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387073bc\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2605027983 - Part D - Draft Framework Contract Preparation and implementation of the European Company Survey 2028_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538707377\",\"attachmentID\":\"090166e5387073bc\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part D - Draft Framework Contract Preparation and implementation of the European Company Survey 2028\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e53870a1a7\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2605027983 - Part C - Standard Reply Form - Tables - ECS 2028 - Lot 2_V1.XLSX\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387096c7\",\"attachmentID\":\"090166e53870a1a7\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part C - Standard Reply Form - Tables - ECS 2028 - Lot 2\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e538709e26\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2605027983 - Part C - Standard Reply Form - Tables - ECS 2028 - Lot 1_V1.XLSX\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538709dfd\",\"attachmentID\":\"090166e538709e26\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part C - Standard Reply Form - Tables - ECS 2028 - Lot 1\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e53870a1cc\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2605027983 - Part G - Sampling plan template - Preparation and implementation of the ECS 2028_V1.XLSX\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53870960f\",\"attachmentID\":\"090166e53870a1cc\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part G - Sampling plan template - Preparation and implementation of the ECS 2028\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e53870b26f\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Part B - Tender Specifications - Preparation and implementation of the European Company Survey 2028(4)_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53870bd48\",\"attachmentID\":\"090166e53870b26f\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part B - Tender Specifications - Preparation and implementation of the European Company Survey 2028\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e53870e52a\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Part A - Invitation to tender - Preparation and implementation of the European Company Survey 2028_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53870e519\",\"attachmentID\":\"090166e53870e52a\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part A - Invitation to tender - Preparation and implementation of the European Company Survey 2028\",\"languageCode\":\"EN\"}]}"
     ],
     "callIdentifier": [
-     "EUAA/MLA/2026/OP/0030"
+     "EUROFOUND/2026/OP/0022"
     ],
     "cftSubmissionsAllowed": [
      "true"
@@ -693,7 +522,7 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "1aef9fbe-6695-4b14-8c2c-38d05ef97491-CN"
+     "1a529486-6823-437e-9a80-a09d3f547f4a-CN"
     ],
     "es_ContentType": [
      "text/plain"
@@ -707,29 +536,31 @@
      "true"
     ],
     "deadlineDate": [
-     "2027-01-21T12:00:59.000+0000"
+     "2027-03-15T14:00:59.000+0000",
+     "2027-03-15T14:00:59.000+0000"
     ],
     "cftCorrigendaList": [],
     "closingDate": [
-     "2027-01-21T12:00:59Z"
+     "2027-03-15T14:00:59Z",
+     "2027-03-15T14:00:59Z"
     ],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1aef9fbe-6695-4b14-8c2c-38d05ef97491-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1a529486-6823-437e-9a80-a09d3f547f4a-CN"
     ],
     "esDA_QueueDate": [
-     "2026-12-14T05:02:03.400+0100"
+     "2026-12-14T05:02:12.992+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "39830000",
-     "90922000",
-     "90919200"
+     "79311100",
+     "79311200",
+     "79311000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"90919200\"}"
+     "{\"mainCode\":\"79311000\"}"
     ],
     "startDate": [
      "2026-12-14T00:00:00.000+0000"
@@ -741,39 +572,40 @@
      "47396220"
     ],
     "updateDate": [
-     "2027-01-21T16:00:00.000+0000"
+     "2027-03-18T10:30:00.000+0000",
+     "2027-03-18T10:30:00.000+0000"
     ],
     "sortStatus": [
      "1"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "The EUAA intends to conclude a framework contract for the provision of cleaning and pest control services and related supplies for its premises in Italy, currently located in Rome and Lampedusa, as well as potential additional locations.\n\nThe scope includes regular and additional cleaning services, provision of cleaning consumables, washroom accessories and dispensers, preventive and corrective pest control services, and provision of pest control equipment and supplies."
+     "As per PDR 3347 and PD '27."
     ],
     "title": [
-     "Provision of Cleaning and Pest Control Services for the EUAA in Italy"
+     "Preparation and implementation of the European Company Survey 2028"
     ],
     "esST_checksum": [
-     "A794B2CAEE994FB28EA7437E555BB5A3A82C3E16251750C750D1667CCBB387B1"
+     "FAC15F744991644780803E52275103DD697DF7269F8D3C104EC7B193FF0DDE47"
     ],
     "cftId": [
-     "1aef9fbe-6695-4b14-8c2c-38d05ef97491-CN"
+     "1a529486-6823-437e-9a80-a09d3f547f4a-CN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "1aef9fbe-6695-4b14-8c2c-38d05ef97491-CN"
+     "1a529486-6823-437e-9a80-a09d3f547f4a-CN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Malta"
+     "Europe/Dublin"
     ],
     "cftEstimatedTotalProcedureValue": [
-     "508000   EUR"
+     "3380000   EUR"
     ],
     "cftContractNoticeLink": [
-     "[\"868260-2026\",\"242/2026\",\"2026-12-14T00:00:00\"]"
+     "[\"868175-2026\",\"242/2026\",\"2026-12-14T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
@@ -785,34 +617,34 @@
      "31095498"
     ],
     "cftEstimatedOverallContractAmount": [
-     "508000"
+     "3380000"
     ],
     "caName": [
-     "Provision of Cleaning and Pest Control Services for the EUAA in Italy"
+     "Preparation and implementation of the European Company Survey 2028"
     ],
     "cftPlannedDate": [],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-14T05:02:03.406+0100"
+     "2026-12-14T05:02:13.000+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-14T05:02:03.406+0100"
+     "2026-12-14T05:02:13.000+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1aef9fbe-6695-4b14-8c2c-38d05ef97491-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1a529486-6823-437e-9a80-a09d3f547f4a-CN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=1aef9fbe-6695-4b14-8c2c-38d05ef97491\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EUAA/MLA/2026/OP/0030\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"90919200\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":508000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of Cleaning and Pest Control Services for the EUAA in Italy\",\"description\":\"The EUAA intends to conclude a framework contract for the provision of cleaning and pest control services and related supplies for its premises in Italy, currently located in Rome and Lampedusa, as well as potential additional locations.\\n\\nThe scope includes regular and additional cleaning services, provision of cleaning consumables, washroom accessories and dispensers, preventive and corrective pest control services, and provision of pest control equipment and supplies.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"39830000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"90922000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-21+01:00\",\"occurrenceTime\":\"16:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-21+01:00\",\"endTime\":\"12:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-13+01:00\",\"endTime\":\"2027-01-13+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=1a529486-6823-437e-9a80-a09d3f547f4a\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-03-18+00:00\",\"occurrenceTime\":\"10:30:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-03-15+00:00\",\"endTime\":\"14:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-03-05+00:00\",\"endTime\":\"2027-03-05+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EUROFOUND/2026/OP/0022-LOT-1\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79311000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":3130000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":30},\"procurementTypeCode\":\"services\",\"name\":\"Lot 1 - Preparation and implementation of the management survey (MM)\",\"description\":\"Preparation, implementation, data processing and delivery of the management survey (MM) as part of the European Company Survey 2028.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"79311100\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"79311200\",\"itemClassificationCodeListName\":\"cpv\"}]},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=1a529486-6823-437e-9a80-a09d3f547f4a\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-03-18+00:00\",\"occurrenceTime\":\"10:30:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-03-15+00:00\",\"endTime\":\"14:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-03-05+00:00\",\"endTime\":\"2027-03-05+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EUROFOUND/2026/OP/0022-LOT-2\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79311000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":250000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":30},\"procurementTypeCode\":\"services\",\"name\":\"Lot 2 - Preparation and implementation of the employee representative survey (ER)\",\"description\":\"Preparation, testing, fieldwork implementation, data processing and delivery of the Employee Representative Survey (ER) as part of the European Company Survey 2028.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"79311100\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"79311200\",\"itemClassificationCodeListName\":\"cpv\"}]},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0002\"}]}"
     ],
     "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
     "geographicalZone": [],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Union Agency for Asylum\",\"link\":\"http://euaa.europa.eu/\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"European Foundation for the Improvement of Living and Working Conditions\",\"link\":\"https://www.eurofound.europa.eu/\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
@@ -825,7 +657,190 @@
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Provision of Cleaning and Pest Control Services for the EUAA in Italy. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1aef9fbe-6695-4b14-8c2c-38d05ef97491-CN"
+   "citation": "Preparation and implementation of the European Company Survey 2028. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/1a529486-6823-437e-9a80-a09d3f547f4a-CN"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "9ae43e22-ba6b-4f26-a6f0-922ed382a820-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/9ae43e22-ba6b-4f26-a6f0-922ed382a820-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Provision of Interpretation services to Eurojust",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Provision of Interpretation services to Eurojust",
+   "accessRestriction": false,
+   "checksum": "433DAAC74D08AF286BCA6280B53EC5514F4C5C1D5DA9692A3347D1C6E5C09E18",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-14T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352432"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e357c\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 2 - Statistics Interpretation services_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e2d4b\",\"attachmentID\":\"090166e5387e357c\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Appendix 2  - Statistics interpretation services\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e0390\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation to tender_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e03c6\",\"attachmentID\":\"090166e5387e0390\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Invitation to tender\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e1d24\",\"sortKey\":\"00008\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Part 2 Technical Specifications_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e12ad\",\"attachmentID\":\"090166e5387e1d24\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Part 2 Technical Specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e241e\",\"sortKey\":\"00005\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Declaration on honour_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e2457\",\"attachmentID\":\"090166e5387e241e\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 2 - Declaration on honour\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e2ac9\",\"sortKey\":\"00003\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 1A - Travel and accomodation ceilings_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e2acf\",\"attachmentID\":\"090166e5387e2ac9\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Appendix 1A - Travel and accommodation ceilings\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e1c87\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender specifications Part 1 Administrative specifications_V1.rtf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e1c68\",\"attachmentID\":\"090166e5387e1c87\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e1b22\",\"sortKey\":\"00007\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 7 - Financial tender form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e1a98\",\"attachmentID\":\"090166e5387e1b22\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 7 - Financial tender form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e2423\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6 - Technical tender form_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e245b\",\"attachmentID\":\"090166e5387e2423\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 6 - Technical tender form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5387e1b9c\",\"sortKey\":\"00009\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"FWC Service Contract_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5387e286c\",\"attachmentID\":\"090166e5387e1b9c\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"FWC Service Contract\",\"languageCode\":\"EN\"}]}"
+    ],
+    "callIdentifier": [
+     "EUROJUST/HAG/2026/OP/0007"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "9ae43e22-ba6b-4f26-a6f0-922ed382a820-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-02-19T14:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-02-19T14:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/9ae43e22-ba6b-4f26-a6f0-922ed382a820-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-14T05:02:13.912+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "79540000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"79540000\"}"
+    ],
+    "startDate": [
+     "2026-12-14T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-02-22T10:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The scope of this contract is the provision of highly professional interpretation services (simultaneous, consecutive and whispered) to Eurojust."
+    ],
+    "title": [
+     "Provision of Interpretation services to Eurojust"
+    ],
+    "esST_checksum": [
+     "433DAAC74D08AF286BCA6280B53EC5514F4C5C1D5DA9692A3347D1C6E5C09E18"
+    ],
+    "cftId": [
+     "9ae43e22-ba6b-4f26-a6f0-922ed382a820-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "9ae43e22-ba6b-4f26-a6f0-922ed382a820-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Amsterdam"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "15300000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"868131-2026\",\"242/2026\",\"2026-12-14T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "15300000"
+    ],
+    "caName": [
+     "Provision of Interpretation services to Eurojust"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-14T05:02:13.918+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-14T05:02:13.918+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/9ae43e22-ba6b-4f26-a6f0-922ed382a820-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/9\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=9ae43e22-ba6b-4f26-a6f0-922ed382a820\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/9\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-22+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-19+01:00\",\"endTime\":\"14:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-11+01:00\",\"endTime\":\"2027-02-11+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EUROJUST/HAG/2026/OP/0007\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79540000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":15300000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of Interpretation services to Eurojust\",\"description\":\"The scope of this contract is the provision of highly professional interpretation services (simultaneous, consecutive and whispered) to Eurojust.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 24 (twenty-four)     months, renewable 2 (two) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Union Agency for Criminal Justice Cooperation (Eurojust)\",\"link\":\"http://www.eurojust.europa.eu/procurement\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-14T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Provision of Interpretation services to Eurojust. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/9ae43e22-ba6b-4f26-a6f0-922ed382a820-CN"
   }
  ]
 }
