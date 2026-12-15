@@ -33,8 +33,11 @@ if (c['Diário da República']) {
   else if (d.naOrigem > 5 && d.lidas < d.naOrigem * 0.8) add('Diário da República', 'parcial', `Diário da República: só foi possível ler ${d.lidas} de ${d.naOrigem} anúncios do RSS (${pc(d.lidas, d.naOrigem)}%).`);
   if (d.detalheFalhou >= 1 && d.detalheFalhou >= d.defesa / 2) add('Diário da República', 'detalhe', `Diário da República: não foi possível abrir o detalhe de ${d.detalheFalhou} de ${d.defesa} anúncios da Defesa. A página de detalhe do DR pode ter mudado.`);
 }
+for (const [nome, lim] of [['NATO', '50 páginas de 200'], ['UE', '30 páginas de 100'], ['UE concursos', '40 páginas de 100']])
+  if (c[nome] && c[nome].limiteAtingido) add(nome, 'limite', `${nome}: a origem tem mais resultados do que o limite da recolha (${lim}) e pode haver oportunidades por ler. É preciso aumentar o limite no recolher.mjs.`);
 if (c['NSPA']) {
   const d = c['NSPA'];
+  if (d.limiteAtingido) add('NSPA', 'limite', `NSPA: a recolha chegou ao limite de ${d.paginas} páginas e pode haver oportunidades em aberto por ler. É preciso aumentar o limite no recolher.mjs.`);
   if (d.naOrigem === 0) add('NSPA', 'formato', 'NSPA: a página de oportunidades não devolveu nenhuma linha. O formato da página pode ter mudado.');
   else {
     if (d.malformadas > d.naOrigem * 0.2) add('NSPA', 'colunas', `NSPA: ${d.malformadas} de ${d.naOrigem} linhas têm colunas diferentes do esperado. A tabela da página mudou.`);
