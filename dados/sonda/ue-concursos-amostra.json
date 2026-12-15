@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-15T10:54:24.752Z",
+ "gerado": "2026-12-15T12:40:59.197Z",
  "tipoUsado": "0",
- "total": 1418,
+ "total": 1419,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,11 +28,12 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "European Union Agency for Asylum": 16,
+  "European Centre for the Development of Vocational Training, CEDEFOP - European Centre for the Develo": 5,
   "Fusion for Energy(F4E)": 6,
   "European External Action Service (EEAS)": 11,
   "European Foundation for the Improvement of Living and Working Conditions": 4,
   "European Union Agency for Criminal Justice Cooperation (Eurojust)": 5,
-  "European Union Agency for Asylum": 15,
   "European Commission, DG EMPL - Employment, Social Affairs and Inclusion": 8,
   "Commission européenne, OIL - Office Infrastructures et Logistique à Luxembourg": 8,
   "Single Resolution Board (SRB)": 1,
@@ -100,7 +101,6 @@
   "Ministry of public works": 1,
   "European Institute of Innovation and Technology": 8,
   "Commission européenne, DG HR - Human Resources and Security": 2,
-  "European Centre for the Development of Vocational Training, CEDEFOP - European Centre for the Develo": 4,
   "European Union Agency for the Operational Management of Large-Scale IT Systems in the Area of Freedo": 6,
   "Commission européenne, DG COMM - Communication": 6,
   "European Commission, DG ESTAT - Eurostat": 2,
@@ -111,7 +111,6 @@
   "European Union Agency for Fundamental Rights": 1,
   "Commissione europea, Centro comune di ricerca (JRC)": 9,
   "Government of Albania": 3,
-  "European Commission, DG BUDG - Budget": 1,
   "European Union, represented by the European Commission on behalf of and for the account of Albania": 1,
   "Euroopa Komisjon, DG COMM - Communication": 4,
   "Europese Commissie, Directoraat-generaal GCO - Gemeenschappelijk Centrum voor Onderzoek": 12,
@@ -293,6 +292,362 @@
  "exemplos": [
   {
    "apiVersion": "2.161",
+   "reference": "0add5b9d-de51-42b0-afbe-ec79099585eb-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0add5b9d-de51-42b0-afbe-ec79099585eb-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Provision of ICT supplies for the EUAA",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Provision of ICT supplies for the EUAA",
+   "accessRestriction": false,
+   "checksum": "5164FE895C295C9DA8E2BE0F9C5951CD7594D1F60421C0D8CFCCE4882614FC2D",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-15T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352474"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a1b711\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EUAA_MLA_2026_OP_0045_Draft FWC_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a1aabc\",\"attachmentID\":\"090166e538a1b711\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Draft framework contract\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a17048\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_EUAAMLA2026OP0045_Provision of ICT supplies for the EUAA (1)_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a1690b\",\"attachmentID\":\"090166e538a17048\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Invitation to tender\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a17649\",\"sortKey\":\"00003\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender_specifications_Part2_Technical_specifications_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a16367\",\"attachmentID\":\"090166e538a17649\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender specification part 2: Technical specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a181ae\",\"sortKey\":\"00005\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - SSF7_Financial_Tender_Form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a188f8\",\"attachmentID\":\"090166e538a181ae\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 2 - Financial tender form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a16d07\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender_specifications_Part_1_Administrative_specifications_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a16d9e\",\"attachmentID\":\"090166e538a16d07\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender specification part 1: Administrative specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a1ad53\",\"sortKey\":\"00006\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 3 - EUAA_Public_Holidays_2027_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a1ad49\",\"attachmentID\":\"090166e538a1ad53\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 3 - EUAA public holidays 2027\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a1bd4a\",\"sortKey\":\"00007\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 4 - Supply_acceptance_form_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a1b0e6\",\"attachmentID\":\"090166e538a1bd4a\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 4 - Supply acceptance form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a173d6\",\"sortKey\":\"00004\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Standard_Submission_Forms_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a17d4b\",\"attachmentID\":\"090166e538a173d6\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 2 - Standard submission forms\",\"languageCode\":\"EN\"}]}"
+    ],
+    "callIdentifier": [
+     "EUAA/MLA/2026/OP/0045"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-02-04T16:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-02-04T16:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-15T12:02:04.695+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "30200000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"30200000\"}"
+    ],
+    "startDate": [
+     "2026-12-15T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-02-05T11:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "In order to respond to increasing needs for support throughout the operations, EUAA must ensure timely smooth functioning of the working sites, may it be in operational areas or main/field offices. EUAA is seeking the optimal way to equip its premises with the ICT supplies, which should be fitting the purpose, with sound technological capacity and with developed state-of-the-art solutions. \nWhile most of the EUAA ICT supplies are covered by DIGIT framework contracts, the Agency still has some specific needs that are not addressed by these contracts, in particular high end graphic design ICT equipment, specific equipment for the field operations or for the EUAA top management."
+    ],
+    "title": [
+     "Provision of ICT supplies for the EUAA"
+    ],
+    "esST_checksum": [
+     "5164FE895C295C9DA8E2BE0F9C5951CD7594D1F60421C0D8CFCCE4882614FC2D"
+    ],
+    "cftId": [
+     "0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Malta"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "1500000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"869657-2026\",\"243/2026\",\"2026-12-15T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095499"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "1500000"
+    ],
+    "caName": [
+     "Provision of ICT supplies for the EUAA"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-15T12:02:04.703+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-15T12:02:04.703+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=0add5b9d-de51-42b0-afbe-ec79099585eb\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-05+01:00\",\"occurrenceTime\":\"11:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-04+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-27+01:00\",\"endTime\":\"2027-01-27+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EUAA/MLA/2026/OP/0045\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"30200000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1500000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"supplies\",\"name\":\"Provision of ICT supplies for the EUAA\",\"description\":\"In order to respond to increasing needs for support throughout the operations, EUAA must ensure timely smooth functioning of the working sites, may it be in operational areas or main/field offices. EUAA is seeking the optimal way to equip its premises with the ICT supplies, which should be fitting the purpose, with sound technological capacity and with developed state-of-the-art solutions. \\nWhile most of the EUAA ICT supplies are covered by DIGIT framework contracts, the Agency still has some specific needs that are not addressed by these contracts, in particular high end graphic design ICT equipment, specific equipment for the field operations or for the EUAA top management.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Union Agency for Asylum\",\"link\":\"http://euaa.europa.eu/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-15T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Provision of ICT supplies for the EUAA. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Provision of services of a Medical Officer for Cedefop",
+   "weight": 0,
+   "groupById": "2",
+   "content": "Provision of services of a Medical Officer for Cedefop",
+   "accessRestriction": false,
+   "checksum": "467C9B3522FE08E5961D65C207F526BEAC0DA3EB577A147A852E09F8C7966886",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-15T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352440"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{}"
+    ],
+    "callIdentifier": [
+     "CEDEFOP/2027/LVP/0001-EXA"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [],
+    "cftCorrigendaList": [],
+    "closingDate": [],
+    "es_Combine": [
+     "2"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-15T13:08:48.684+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "85120000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"85120000\"}"
+    ],
+    "startDate": [
+     "2026-12-15T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094501"
+    ],
+    "procedureType": [
+     "47396214"
+    ],
+    "sortStatus": [
+     "2"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "Provision of services of a Medical Officer for Cedefop"
+    ],
+    "title": [
+     "Provision of services of a Medical Officer for Cedefop"
+    ],
+    "esST_checksum": [
+     "467C9B3522FE08E5961D65C207F526BEAC0DA3EB577A147A852E09F8C7966886"
+    ],
+    "cftId": [
+     "a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Athens"
+    ],
+    "cftEstimatedTotalProcedureValue": [],
+    "cftContractNoticeLink": [
+     "[null,null]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "caName": [
+     "Provision of services of a Medical Officer for Cedefop"
+    ],
+    "cftPlannedDate": [
+     "2027-01-29+02:00 Europe/Athens"
+    ],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-15T13:08:48.689+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-15T13:08:48.689+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"85120000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of services of a Medical Officer for Cedefop\",\"description\":\"Provision of services of a Medical Officer for Cedefop\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [
+     "2027-01-07T23:59:59+02:00 Europe/Athens"
+    ],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Centre for the Development of Vocational Training, CEDEFOP - European Centre for the Develo\",\"link\":\"https://www.cedefop.europa.eu/\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-15+01:00 Europe/Brussels"
+    ],
+    "cftEstimatedOverallContractCurrency": []
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Provision of services of a Medical Officer for Cedefop. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+  },
+  {
+   "apiVersion": "2.161",
    "reference": "987741b0-46fb-4fea-ad74-facf2689f4a3F4Een",
    "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
    "contentType": "text/plain",
@@ -408,304 +763,6 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Integration of the JT-60SA Actively Cooled Divertor. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2F4Een",
-   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "On site support activities and supply of Test Coils",
-   "weight": 0,
-   "groupById": "1",
-   "content": "On site support activities and supply of Test Coils",
-   "accessRestriction": false,
-   "checksum": "B6F8856A88E2D3D35C9C7A0BBDE2624250E39684F481A68960D9175E11EF1639",
-   "metadata": {
-    "procedureType": [
-     "NEGOTIATED_COMPETITIVE"
-    ],
-    "es_SortDate": [
-     "2026-12-14T01:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "contractType": [
-     "31095499"
-    ],
-    "description": [
-     "The scope of this procurement is to: \n- provide on site activities on the ITER magnets including support to preservation, preventive maintenance, cold testing and assembly\n- manufacturing of tests coils."
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "On site support activities and supply of Test Coils"
-    ],
-    "type": [
-     "0"
-    ],
-    "esST_checksum": [
-     "B6F8856A88E2D3D35C9C7A0BBDE2624250E39684F481A68960D9175E11EF1639"
-    ],
-    "cftId": [
-     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "callIdentifier": [
-     "F4E-OMF-2074"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "REFERENCE": [
-     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2F4Een"
-    ],
-    "additionalCpvs": [
-     "[]"
-    ],
-    "identifier": [
-     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2"
-    ],
-    "caName": [
-     "Fusion for Energy(F4E)"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "esDA_FirstIngestDate": [
-     "2026-11-12T08:54:17.991+0100"
-    ],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-01-11T16:00:00.000+0000"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-14T12:00:25.305+0100"
-    ],
-    "closingDate": [
-     "2027-01-11T16:00:00Z"
-    ],
-    "url": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "lots": [
-     "[]"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-14T12:00:25.299+0100"
-    ],
-    "mainCpv": [
-     "31630000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"31630000\",\"supplementaryCode\":[]}"
-    ],
-    "startDate": [
-     "2026-12-14T01:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "On site support activities and supply of Test Coils. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "741ca5e6-269e-4998-91c2-b24713bb848e-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/741ca5e6-269e-4998-91c2-b24713bb848e-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Security Services for the Delegation of the European Union in Jamaica",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Security Services for the Delegation of the European Union in Jamaica",
-   "accessRestriction": false,
-   "checksum": "B0A0E35158E8BCDC13A79473AF2E52E21CBB155F4EEF95FA6378884FCB522C63",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-14T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352512"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [
-     "2027-01-18T16:00:59Z"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5372af2d7\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications (requests to participate)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"2. Tender Specifications - Part I_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536d901b1\",\"attachmentID\":\"090166e5372af2d7\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"2. Tender Specifications - Part I\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e537299d66\",\"sortKey\":\"00004\",\"documentType\":\"Invitation to submit a request to participate\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"4. Request to Participate Form_V1.doc\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536d901b1\",\"attachmentID\":\"090166e537299d66\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"4. Request to Participate Form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5371776e5\",\"sortKey\":\"00005\",\"documentType\":\"Declaration on honour (requests to participate)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"5. Declaration on Honour (DoH)_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536d901b1\",\"attachmentID\":\"090166e5371776e5\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"5. Declaration on Honour (DoH)\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e5379eb648\",\"sortKey\":\"00003\",\"documentType\":\"Draft contract (requests to participate)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"3. Draft Framework Contract (FWC)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536d901b1\",\"attachmentID\":\"090166e5379eb648\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"3. Draft Framework Contract (FWC)\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-28T00:00:00\",\"documentPublicationID\":\"090166e536de4a37\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to submit a request to participate\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"1. Invitiation to submit a request to participate_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e536d901b1\",\"attachmentID\":\"090166e536de4a37\",\"publicationDate\":\"2026-12-14T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"1. Invitiation to submit a request to participate\",\"languageCode\":\"EN\"}]}"
-    ],
-    "callIdentifier": [
-     "EEAS/DELJAMK/2026/CPN/0089"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "741ca5e6-269e-4998-91c2-b24713bb848e-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-01-18T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/741ca5e6-269e-4998-91c2-b24713bb848e-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-14T05:01:56.414+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "79710000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"79710000\"}"
-    ],
-    "startDate": [
-     "2026-12-14T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396208"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Provision of Security Services for the Delegation of the European Union in Kingston, Jamaica."
-    ],
-    "title": [
-     "Security Services for the Delegation of the European Union in Jamaica"
-    ],
-    "esST_checksum": [
-     "B0A0E35158E8BCDC13A79473AF2E52E21CBB155F4EEF95FA6378884FCB522C63"
-    ],
-    "cftId": [
-     "741ca5e6-269e-4998-91c2-b24713bb848e-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "741ca5e6-269e-4998-91c2-b24713bb848e-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "America/Jamaica"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "6040000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"864734-2026\",\"242/2026\",\"2026-12-14T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "6040000"
-    ],
-    "caName": [
-     "Security Services for the Delegation of the European Union in Jamaica"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-14T05:01:56.422+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-14T05:01:56.422+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/741ca5e6-269e-4998-91c2-b24713bb848e-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=741ca5e6-269e-4998-91c2-b24713bb848e\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{\"endDate\":\"2027-01-18-05:00\",\"endTime\":\"16:00:59-05:00\"}},\"procurementProject\":{\"procurementProjectID\":\"EEAS/DELJAMK/2026/CPN/0089\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79710000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":6040000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":72},\"procurementTypeCode\":\"services\",\"name\":\"Security Services for the Delegation of the European Union in Jamaica\",\"description\":\"Provision of Security Services for the Delegation of the European Union in Kingston, Jamaica.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 48 (forty-eight)     months, renewable 2 (two) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European External Action Service (EEAS)\",\"link\":\"https://eeas.europa.eu/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-14T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Security Services for the Delegation of the European Union in Jamaica. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/741ca5e6-269e-4998-91c2-b24713bb848e-CN"
   }
  ]
 }
