@@ -15,11 +15,39 @@ const grava = (nome, obj) => fs.writeFileSync(path.join(saida, nome), JSON.strin
 const agora = new Date().toISOString();
 
 const CAPTURA = {};
+
+// Explica a causa real de um erro de ligação (o Node só diz "fetch failed").
+function causa(e) {
+  const c = e && e.cause;
+  const cod = (c && (c.code || c.name)) || (e && e.name === 'TimeoutError' ? 'TIMEOUT' : '');
+  const msg = String((c && c.message) || (e && e.message) || e);
+  const tipo = /CERT|SSL|TLS|SIGNATURE|ISSUER/i.test(cod + ' ' + msg) ? 'certificado do site'
+    : /TIMEOUT|ABORT/i.test(cod + ' ' + msg) ? 'o site demorou demasiado a responder'
+    : /ECONNRESET|ECONNREFUSED|EPIPE|SOCKET|UND_ERR_SOCKET/i.test(cod + ' ' + msg) ? 'ligação recusada ou cortada pelo site'
+    : /ENOTFOUND|EAI_AGAIN/i.test(cod + ' ' + msg) ? 'endereço do site não encontrado'
+    : '';
+  return [e && e.message, tipo, cod, c && c.message && c.message !== e.message ? c.message : ''].filter(Boolean).join(' · ').slice(0, 300);
+}
+
+// fetch com limite de tempo e novas tentativas (falhas de ligação e erros 5xx/429).
+async function pedeComTentativas(url, opcoes = {}, tentativas = 3, limiteMs = 45000) {
+  let ultimo;
+  for (let i = 1; i <= tentativas; i++) {
+    try {
+      const r = await fetch(url, { ...opcoes, signal: AbortSignal.timeout(limiteMs) });
+      if ((r.status >= 500 || r.status === 429) && i < tentativas) { ultimo = new Error('HTTP ' + r.status); }
+      else return r;
+    } catch (e) { ultimo = e; console.error(`  tentativa ${i}/${tentativas} falhou: ${causa(e)}`); }
+    if (i < tentativas) await new Promise(ok => setTimeout(ok, 15000 * i));
+  }
+  const err = new Error(causa(ultimo) + ` (após ${tentativas} tentativas)`);
+  throw err;
+}
 async function dr() {
   // 1) dataset diário (damiaocode) + 2) leitura direta do DR (RSS + detalhe) + 3) recolha anterior ainda em prazo
   const fontes = [], erros = [];
   try {
-    const r = await fetch(process.env.FONTE_DR || CFG.fonteOportunidades);
+    const r = await pedeComTentativas(process.env.FONTE_DR || CFG.fonteOportunidades);
     if (!r.ok) throw new Error('dataset ' + r.status);
     fontes.push(...(await r.json()));
   } catch (e) { erros.push(e.message); }
@@ -43,7 +71,7 @@ async function dr() {
 async function drDireto() {
   const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36';
   const base = 'https://diariodarepublica.pt';
-  const r = await fetch('https://files.diariodarepublica.pt/rss/serie2&parte=l-html.xml', { headers: { 'User-Agent': UA } });
+  const r = await pedeComTentativas('https://files.diariodarepublica.pt/rss/serie2&parte=l-html.xml', { headers: { 'User-Agent': UA } });
   if (!r.ok) throw new Error('RSS ' + r.status);
   const rss = await r.text();
   const nomes = CFG.emitentes.map(e => e.nome);
@@ -116,17 +144,20 @@ async function nspa() {
   const data = (s, fim) => { const m = String(s || '').match(/(\d{1,2}) (\w{3}) (\d{4})(?: (\d{2}):(\d{2}))?/); if (!m || !MES[m[2]]) return null; return `${m[3]}-${MES[m[2]]}-${m[1].padStart(2, '0')}T${m[4] ? m[4] + ':' + m[5] : (fim ? '23:59' : '00:00')}:00`; };
   const txt = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
   const agoraIso = new Date().toISOString().slice(0, 16), lista = [], vistos = new Set();
-  let total = 0, malformadas = 0, semTitulo = 0, semPrazo = 0;
-  for (let pg = 1; pg <= 10; pg++) {
+  let total = 0, malformadas = 0, semTitulo = 0, semPrazo = 0, paginas = 0, vaziasSeguidas = 0, limiteAtingido = false;
+  const MAX_PAGINAS = 40; // até 8000 linhas
+  for (let pg = 1; pg <= MAX_PAGINAS; pg++) {
+    if (pg > 1 && !process.env.NSPA_FIXTURE) await new Promise(ok => setTimeout(ok, 1000));
     let h;
     if (process.env.NSPA_FIXTURE) { if (pg > 1) break; h = fs.readFileSync(process.env.NSPA_FIXTURE, 'utf8'); }
     else {
-      const r = await fetch(feed(pg), { headers: { 'User-Agent': UA, 'X-Requested-With': 'XMLHttpRequest', Accept: 'text/html, */*; q=0.01', Referer: B + '/eProcurement5G/Opportunities/OpportunitiesList' } });
+      const r = await pedeComTentativas(feed(pg), { headers: { 'User-Agent': UA, 'X-Requested-With': 'XMLHttpRequest', Accept: 'text/html, */*; q=0.01', Referer: B + '/eProcurement5G/Opportunities/OpportunitiesList' } });
       if (!r.ok) throw new Error('NSPA ' + r.status);
       h = await r.text();
     }
     const linhas = [...h.matchAll(/<tr[^>]*row-id="([^"]+)"[^>]*>([\s\S]*?)<\/tr>/g)];
     if (!linhas.length) break;
+    paginas = pg;
     let ativasNaPagina = 0;
     for (const [, rid, corpo] of linhas) {
       total++;
@@ -151,9 +182,13 @@ async function nspa() {
         titulo, ref, valor: null, moeda: '', nopo: pub, modificado: mod, lancamento: null, prazo, prazoFBO: fbo, adjudicacao: null,
         link: url ? B + url : B + '/eProcurement5G/Opportunities/OpportunitiesList' });
     }
-    if (pg >= 4 && !ativasNaPagina) break;
+    if (linhas.length < 200) break; // última página
+    vaziasSeguidas = ativasNaPagina ? 0 : vaziasSeguidas + 1;
+    if (pg >= 4 && vaziasSeguidas >= 2) break; // duas páginas seguidas sem nada em aberto
+    if (pg === MAX_PAGINAS) limiteAtingido = true;
   }
-  CAPTURA['NSPA'] = { naOrigem: total, lidas: total - malformadas, malformadas, semTitulo, semPrazo };
+  if (limiteAtingido) console.error(`NSPA: atingido o limite de ${MAX_PAGINAS} páginas; pode haver oportunidades por ler`);
+  CAPTURA['NSPA'] = { naOrigem: total, lidas: total - malformadas, malformadas, semTitulo, semPrazo, paginas, limiteAtingido };
   if (!lista.length) throw new Error('NSPA sem resultados');
   grava('nspa.json', { gerado: agora, fonte: B + '/eProcurement5G/Opportunities/OpportunitiesList', lidas: total, lista });
   return lista.length + ' em aberto (de ' + total + ' lidas)';
@@ -169,7 +204,7 @@ async function nato() {
   const base = CFG.fonteNato.replace(/([?&])page=\d+/, '$1page={p}').replace(/([?&])pageSize=\d+/, '$1pageSize=200');
   let items = [], p = 1, total = 1;
   do {
-    const r = await fetch(base.replace('{p}', p), { headers: { 'User-Agent': 'Mozilla/5.0 (Plataforma Defesa idD)', Accept: 'application/json' } });
+    const r = await pedeComTentativas(base.replace('{p}', p), { headers: { 'User-Agent': 'Mozilla/5.0 (Plataforma Defesa idD)', Accept: 'application/json' } });
     if (!r.ok) throw new Error('NATO ' + r.status);
     const j = await r.json();
     items = items.concat(j.items || []);
@@ -177,7 +212,7 @@ async function nato() {
     p++;
   } while (p <= total && p <= 50);
   let lista = core.natoBuild(items);
-  CAPTURA['NATO'] = { naOrigem: items.length, lidas: lista.length, semTitulo: items.length - lista.length };
+  CAPTURA['NATO'] = { naOrigem: items.length, lidas: lista.length, semTitulo: items.length - lista.length, limiteAtingido: total > 50 };
   if (!lista.length) throw new Error('NATO sem resultados');
   lista = juntaPortal(lista, 'NCIA', 'ncia.json', 6);
   lista = juntaPortal(lista, 'NSPA', 'nspa.json', 6);
@@ -192,14 +227,14 @@ async function ue() {
     const fd = new FormData();
     fd.append('query', new Blob([q], { type: 'application/json' }), 'blob');
     fd.append('languages', new Blob(['["en"]'], { type: 'application/json' }), 'blob');
-    const r = await fetch('https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=100&pageNumber=' + p, { method: 'POST', body: fd });
+    const r = await pedeComTentativas('https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=100&pageNumber=' + p, { method: 'POST', body: fd });
     if (!r.ok) throw new Error('UE ' + r.status);
     const j = await r.json();
     results = results.concat(j.results || []);
     total = Math.ceil((j.totalResults || 0) / 100);
     p++;
   } while (p <= total && p <= 30);
-  CAPTURA['UE'] = { naOrigemTotal: results.length };
+  CAPTURA['UE'] = { naOrigemTotal: results.length, limiteAtingido: total > 30 };
   const lista = core.ueBuild(results.filter(x => ((x.metadata || {}).frameworkProgramme || [])[0] === '44181033'));
   CAPTURA['UE'].lidas = lista.length; CAPTURA['UE'].fed = results.filter(x => ((x.metadata || {}).frameworkProgramme || [])[0] === '44181033').length;
   let conc = [];
@@ -224,7 +259,7 @@ const UE_FORTE = /\b(defen[cs]e|military|armed forces|ammunition|arms|weapon\w*|
 const UE_TERMOS = /\b(defen[cs]e|military|armed forces|security|surveillance|drones?|uas|uav|rpas|unmanned|cbrn|cyber\w*|satellite|space|ammunition|weapon\w*|munition\w*|border|maritime awareness|crisis management|csdp|cfsp)\b/i;
 async function ueConcursos() {
   const tipos = [['0'], ['4'], ['3']];
-  let results = [], tipoUsado = null;
+  let results = [], tipoUsado = null, limiteConcursos = false;
   for (const t of tipos) {
     const q = JSON.stringify({ bool: { must: [{ terms: { type: t } }, { terms: { status: ['31094501', '31094502'] } }] } });
     let p = 1, total = 1, res = [];
@@ -233,14 +268,14 @@ async function ueConcursos() {
       fd.append('query', new Blob([q], { type: 'application/json' }), 'blob');
       fd.append('languages', new Blob(['["en"]'], { type: 'application/json' }), 'blob');
       fd.append('sort', new Blob(['{"field":"startDate","order":"DESC"}'], { type: 'application/json' }), 'blob');
-      const r = await fetch('https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=100&pageNumber=' + p, { method: 'POST', body: fd });
+      const r = await pedeComTentativas('https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=***&pageSize=100&pageNumber=' + p, { method: 'POST', body: fd });
       if (!r.ok) throw new Error('UE concursos ' + r.status);
       const j = await r.json();
       res = res.concat(j.results || []);
       total = Math.ceil((j.totalResults || 0) / 100);
       p++;
     } while (p <= total && p <= 40);
-    if (res.length) { results = res; tipoUsado = t[0]; break; }
+    if (res.length) { results = res; tipoUsado = t[0]; if (total > 40) limiteConcursos = true; break; }
   }
   const md = x => x.metadata || {};
   const g = (x, k) => [].concat(md(x)[k] || [])[0];
@@ -282,7 +317,7 @@ async function ueConcursos() {
     entidades: results.reduce((a, x) => { const n = caName(x); a[n] = (a[n] || 0) + 1; return a; }, {}),
     escolhidas: lista.reduce((a, o) => { a[o.entidade + ' | ' + o.entidadeNome] = (a[o.entidadeNome && o.entidade + ' | ' + o.entidadeNome] || 0) + 1; return a; }, {}),
     exemplos: results.slice(0, 3) }, null, 1));
-  CAPTURA['UE concursos'] = { naOrigem: results.length, semEntidade: results.filter(x => !caName(x)).length, semTitulo: results.filter(x => !g(x, 'title')).length };
+  CAPTURA['UE concursos'] = { limiteAtingido: limiteConcursos, naOrigem: results.length, semEntidade: results.filter(x => !caName(x)).length, semTitulo: results.filter(x => !g(x, 'title')).length };
   grava('ue-concursos.json', { gerado: agora, lista });
   return lista.length + ' (de ' + results.length + ' concursos abertos)';
 }
@@ -291,6 +326,6 @@ let erros = 0;
 const execucao = {};
 for (const [nome, f] of [['Diário da República', dr], ['NSPA', nspa], ['NATO', nato], ['UE concursos', ueConcursos], ['UE', ue]]) {
   try { const r = await f(); execucao[nome] = { ok: true, resultado: String(r) }; console.log(`${nome}: ${r} oportunidades`); }
-  catch (e) { erros++; execucao[nome] = { ok: false, erro: String(e && e.message || e).slice(0, 300) }; console.error(`${nome}: erro (${e.message}); mantém-se a recolha anterior`); }
+  catch (e) { erros++; execucao[nome] = { ok: false, erro: causa(e) }; console.error(`${nome}: erro (${causa(e)}); mantém-se a recolha anterior`); }
 }
 try { fs.writeFileSync('recolha-execucao.json', JSON.stringify({ quando: new Date().toISOString(), execucao, captura: CAPTURA }, null, 1)); } catch (e) {}
