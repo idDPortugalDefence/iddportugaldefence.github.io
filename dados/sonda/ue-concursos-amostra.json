@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-16T03:51:21.349Z",
+ "gerado": "2026-12-16T04:52:17.175Z",
  "tipoUsado": "0",
- "total": 1418,
+ "total": 1423,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,6 +28,11 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "Government of Montenegro, Ministry of Finance, Directorate for Finance, Contracting and Implementati": 1,
+  "European Commission, DG JRC - Joint Research Centre": 95,
+  "European Commission, DG SANTE - Health and Food Safety": 6,
+  "European Commission, DG CNECT - Communications Networks, Content and Technology": 10,
+  "European Parliament, SG - Directorate-General for Security and Safety": 2,
   "European Union Agency for Asylum": 16,
   "European Centre for the Development of Vocational Training, CEDEFOP - European Centre for the Develo": 5,
   "Fusion for Energy(F4E)": 6,
@@ -52,9 +57,7 @@
   "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 4,
   "European Commission, REGIO - Regional and Urban Policy": 1,
   "European Union Aviation Safety Agency": 11,
-  "European Commission, DG JRC - Joint Research Centre": 94,
   "European Parliament, SG - Directorate-General for Finance": 1,
-  "European Commission, DG SANTE - Health and Food Safety": 5,
   "European Maritime Safety Agency": 3,
   "European Union Agency for the Space Programme": 19,
   "European Training Foundation (ETF)": 6,
@@ -69,7 +72,6 @@
   "European Parliament, SG - Directorate-General for Parliamentary Research Services": 1,
   "European Food Safety Authority": 6,
   "European Banking Authority": 8,
-  "European Commission, DG CNECT - Communications Networks, Content and Technology": 9,
   "European Parliament, SG - Directorate-General for Infrastructure and Logistics": 5,
   "Commissione europea, OIB - Office for Infrastructure and Logistics in Brussels": 8,
   "European Commission, DG DEFIS - Defence Industry and Space": 3,
@@ -127,7 +129,6 @@
   "Agence de Développement de l'Enseignement Technique (ADET)": 1,
   "European Commission, DG GROW - Internal Market, Industry, Entrepreneurship and SMEs": 3,
   "Európai Bizottság, DG COMM - Communication": 2,
-  "European Parliament, SG - Directorate-General for Security and Safety": 1,
   "European Parliament, CASP - Directorate-General for Cohesion, Agriculture and Social Policies": 2,
   "Government of North MacedoniaMinistry of Finance, Central Financing and Contracting Department (CFCD": 2,
   "Europos Komisija, DG COMM - Communication": 4,
@@ -292,34 +293,36 @@
  "exemplos": [
   {
    "apiVersion": "2.161",
-   "reference": "0add5b9d-de51-42b0-afbe-ec79099585eb-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0add5b9d-de51-42b0-afbe-ec79099585eb-CN",
+   "reference": "8eca46c7-d51e-4e70-9bd5-2d430172af4c-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8eca46c7-d51e-4e70-9bd5-2d430172af4c-CN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Provision of ICT supplies for the EUAA",
+   "summary": "Technical Assistance for Strengthening the Legal Framework, Institutional and Professional Capacities for the Implementation of Gender-Besed Violence Policies in Montenegro",
    "weight": 0,
    "groupById": "1",
-   "content": "Provision of ICT supplies for the EUAA",
+   "content": "Technical Assistance for Strengthening the Legal Framework, Institutional and Professional Capacities for the Implementation of Gender-Besed Violence Policies in Montenegro",
    "accessRestriction": false,
-   "checksum": "5164FE895C295C9DA8E2BE0F9C5951CD7594D1F60421C0D8CFCCE4882614FC2D",
+   "checksum": "799ECF5C771E93DB7918EE6A5A4640E62EA3009BFF9B4FA5664287552043E0B1",
    "metadata": {
     "es_SortDate": [
-     "2026-12-15T00:00:00.000+0000"
+     "2026-12-16T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352474"
+     "47352506"
     ],
     "cftMaxNumberOfLots": [
      "0"
     ],
     "contractType": [
-     "31095499"
+     "31095498"
     ],
     "awardMethod": [],
     "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
+    "twoStageDeadlineDate": [
+     "2027-02-04T15:00:59Z"
+    ],
     "language": [
      "en"
     ],
@@ -327,10 +330,10 @@
      "0"
     ],
     "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a1b711\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EUAA_MLA_2026_OP_0045_Draft FWC_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a1aabc\",\"attachmentID\":\"090166e538a1b711\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Draft framework contract\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a17048\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_EUAAMLA2026OP0045_Provision of ICT supplies for the EUAA (1)_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a1690b\",\"attachmentID\":\"090166e538a17048\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Invitation to tender\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a17649\",\"sortKey\":\"00003\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender_specifications_Part2_Technical_specifications_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a16367\",\"attachmentID\":\"090166e538a17649\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender specification part 2: Technical specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a181ae\",\"sortKey\":\"00005\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - SSF7_Financial_Tender_Form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a188f8\",\"attachmentID\":\"090166e538a181ae\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 2 - Financial tender form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a16d07\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender_specifications_Part_1_Administrative_specifications_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a16d9e\",\"attachmentID\":\"090166e538a16d07\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender specification part 1: Administrative specifications\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a1ad53\",\"sortKey\":\"00006\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 3 - EUAA_Public_Holidays_2027_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a1ad49\",\"attachmentID\":\"090166e538a1ad53\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 3 - EUAA public holidays 2027\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a1bd4a\",\"sortKey\":\"00007\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 4 - Supply_acceptance_form_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a1b0e6\",\"attachmentID\":\"090166e538a1bd4a\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 4 - Supply acceptance form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-29T00:00:00\",\"documentPublicationID\":\"090166e538a173d6\",\"sortKey\":\"00004\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Standard_Submission_Forms_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a17d4b\",\"attachmentID\":\"090166e538a173d6\",\"publicationDate\":\"2026-12-15T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 2 - Standard submission forms\",\"languageCode\":\"EN\"}]}"
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e538a5ec00\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to submit a request to participate\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"a5f_additional_information_contract_notice_en__V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a5ec2e\",\"attachmentID\":\"090166e538a5ec00\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"a5f additional information contract notice en\",\"languageCode\":\"EN\"}]}"
     ],
     "callIdentifier": [
-     "EUAA/MLA/2026/OP/0045"
+     "EC-ENEST/TGD/2026/EA-RP/0142"
     ],
     "cftSubmissionsAllowed": [
      "true"
@@ -341,12 +344,16 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+     "8eca46c7-d51e-4e70-9bd5-2d430172af4c-CN"
     ],
     "es_ContentType": [
      "text/plain"
     ],
-    "geographicalZones": [],
+    "geographicalZones": [
+     "20001058",
+     "31085459",
+     "31085117"
+    ],
     "programmePeriod": [
      "2014 - 2020",
      "2021 - 2027"
@@ -355,114 +362,117 @@
      "true"
     ],
     "deadlineDate": [
-     "2027-02-04T16:00:59.000+0000"
+     "2027-02-04T15:00:59.000+0000"
     ],
     "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-02-04T16:00:59Z"
-    ],
+    "closingDate": [],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8eca46c7-d51e-4e70-9bd5-2d430172af4c-CN"
     ],
     "esDA_QueueDate": [
-     "2026-12-15T12:02:04.695+0100"
+     "2026-12-16T05:01:56.628+0100"
     ],
-    "programmeDivisionProspect": [],
+    "programmeDivisionProspect": [
+     "42921320",
+     "42921320"
+    ],
     "mainCpv": [
-     "30200000"
+     "71356200",
+     "85320000",
+     "79411000",
+     "79111000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"30200000\"}"
+     "{\"mainCode\":\"71356200\"}"
     ],
     "startDate": [
-     "2026-12-15T00:00:00.000+0000"
+     "2026-12-16T00:00:00.000+0000"
     ],
     "status": [
      "31094502"
     ],
     "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-02-05T11:00:00.000+0000"
+     "47396224"
     ],
     "sortStatus": [
      "1"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "In order to respond to increasing needs for support throughout the operations, EUAA must ensure timely smooth functioning of the working sites, may it be in operational areas or main/field offices. EUAA is seeking the optimal way to equip its premises with the ICT supplies, which should be fitting the purpose, with sound technological capacity and with developed state-of-the-art solutions. \nWhile most of the EUAA ICT supplies are covered by DIGIT framework contracts, the Agency still has some specific needs that are not addressed by these contracts, in particular high end graphic design ICT equipment, specific equipment for the field operations or for the EUAA top management."
+     "The contract will strengthen the legal and institutional framework for the prevention of and response to gender-based violence, in line with the National plan for the implementation of the Council of Europe Convention on preventing and combating violence against women and domestic violence – Istanbul convention 2023-2027 , the amended Law on Social and Child Protection  and Strategy for the Prevention and Protection of Children Against Violence 2025–2029, accompanied by the Action Plan 2025–2026 . This will include developing standards, regulations and legal documents for GBV- specific services, as well as delivering targeted training to professionals across key sectors (Ministry of Social Welfare, Family Care and Demography, Ministry of Human and Minority Rights, the Ministry of the Interior Affairs, and law enforcement authorities police, the Ministry of Justice, judicial and prosecutorial authorities,  health , centres for social work, local authorities, licensed service providers. Public awareness efforts will also be carried out to improve understanding of gender-based violence, the rights of victims and the support available to them, ultimately leading to a more effective, coordinated and victim-centred response."
     ],
     "title": [
-     "Provision of ICT supplies for the EUAA"
+     "Technical Assistance for Strengthening the Legal Framework, Institutional and Professional Capacities for the Implementation of Gender-Besed Violence Policies in Montenegro"
     ],
     "esST_checksum": [
-     "5164FE895C295C9DA8E2BE0F9C5951CD7594D1F60421C0D8CFCCE4882614FC2D"
+     "799ECF5C771E93DB7918EE6A5A4640E62EA3009BFF9B4FA5664287552043E0B1"
     ],
     "cftId": [
-     "0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+     "8eca46c7-d51e-4e70-9bd5-2d430172af4c-CN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+     "8eca46c7-d51e-4e70-9bd5-2d430172af4c-CN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Malta"
+     "Europe/Podgorica"
     ],
     "cftEstimatedTotalProcedureValue": [
-     "1500000   EUR"
+     "550000   EUR"
     ],
     "cftContractNoticeLink": [
-     "[\"869657-2026\",\"243/2026\",\"2026-12-15T00:00:00\"]"
+     "[\"874100-2026\",\"244/2026\",\"2026-12-16T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
     ],
     "cftSubmissionMethodCode": [
-     "ESUBMISSION"
+     "PAPER_COPY"
     ],
     "cftProcurementType": [
-     "31095499"
+     "31095498"
     ],
     "cftEstimatedOverallContractAmount": [
-     "1500000"
+     "550000"
     ],
     "caName": [
-     "Provision of ICT supplies for the EUAA"
+     "Technical Assistance for Strengthening the Legal Framework, Institutional and Professional Capacities for the Implementation of Gender-Besed Violence Policies in Montenegro"
     ],
     "cftPlannedDate": [],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-15T12:02:04.703+0100"
+     "2026-12-16T05:01:56.633+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-15T12:02:04.703+0100"
+     "2026-12-16T05:01:56.633+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8eca46c7-d51e-4e70-9bd5-2d430172af4c-CN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=0add5b9d-de51-42b0-afbe-ec79099585eb\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-05+01:00\",\"occurrenceTime\":\"11:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-04+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-27+01:00\",\"endTime\":\"2027-01-27+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EUAA/MLA/2026/OP/0045\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"30200000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1500000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"supplies\",\"name\":\"Provision of ICT supplies for the EUAA\",\"description\":\"In order to respond to increasing needs for support throughout the operations, EUAA must ensure timely smooth functioning of the working sites, may it be in operational areas or main/field offices. EUAA is seeking the optimal way to equip its premises with the ICT supplies, which should be fitting the purpose, with sound technological capacity and with developed state-of-the-art solutions. \\nWhile most of the EUAA ICT supplies are covered by DIGIT framework contracts, the Agency still has some specific needs that are not addressed by these contracts, in particular high end graphic design ICT equipment, specific equipment for the field operations or for the EUAA top management.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{},\"languages\":[{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"80\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"20\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[{\"ccmCode\":\"IPARD\",\"ccmTaxonomyTree\":\"45091444.45091456.42921320\",\"ccmType\":\"Program\",\"description\":\"Instrument for Pre-accession Assistance\",\"ccmInternalId\":\"42921320\",\"ccmContext\":\"RELEX\"},{\"ccmCode\":\"IPARD\",\"ccmTaxonomyTree\":\"45091444.45091456.42921320\",\"ccmType\":\"Program\",\"description\":\"Instrument for Pre-accession Assistance\",\"ccmInternalId\":\"42921320\",\"ccmContext\":\"RELEX\"}],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"submissionMethodCode\":\"not-allowed\",\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{\"endDate\":\"2027-02-04+01:00\",\"endTime\":\"15:00:59+01:00\"}},\"procurementProject\":{\"procurementProjectID\":\"EC-ENEST/TGD/2026/EA-RP/0142\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"71356200\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":550000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":20},\"procurementTypeCode\":\"services\",\"name\":\"Technical Assistance for Strengthening the Legal Framework, Institutional and Professional Capacities for the Implementation of Gender-Besed Violence Policies in Montenegro\",\"description\":\"The contract will strengthen the legal and institutional framework for the prevention of and response to gender-based violence, in line with the National plan for the implementation of the Council of Europe Convention on preventing and combating violence against women and domestic violence \\u2013 Istanbul convention 2023-2027 , the amended Law on Social and Child Protection  and Strategy for the Prevention and Protection of Children Against Violence 2025\\u20132029, accompanied by the Action Plan 2025\\u20132026 . This will include developing standards, regulations and legal documents for GBV- specific services, as well as delivering targeted training to professionals across key sectors (Ministry of Social Welfare, Family Care and Demography, Ministry of Human and Minority Rights, the Ministry of the Interior Affairs, and law enforcement authorities police, the Ministry of Justice, judicial and prosecutorial authorities,  health , centres for social work, local authorities, licensed service providers. Public awareness efforts will also be carried out to improve understanding of gender-based violence, the rights of victims and the support available to them, ultimately leading to a more effective, coordinated and victim-centred response.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"79111000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"79411000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"85320000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[{\"ccmCode\":\"ME\",\"ccmTaxonomyTree\":\"31085117.31085459.20001058\",\"ccmType\":\"Country\",\"description\":\"Montenegro\",\"ccmInternalId\":\"20001058\",\"ccmContext\":\"GEN\"}]}]}"
     ],
     "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
-    "geographicalZone": [],
+    "geographicalZone": [
+     "20001058"
+    ],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Union Agency for Asylum\",\"link\":\"http://euaa.europa.eu/\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"Government of Montenegro, Ministry of Finance, Directorate for Finance, Contracting and Implementati\",\"link\":\"http://www.gov.me/mif/eu-fondovi\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
-     "2026-12-15T00:00:00"
+     "2026-12-16T00:00:00"
     ],
     "cftEstimatedOverallContractCurrency": [
      "EUR"
@@ -471,34 +481,34 @@
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Provision of ICT supplies for the EUAA. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/0add5b9d-de51-42b0-afbe-ec79099585eb-CN"
+   "citation": "Technical Assistance for Strengthening the Legal Framework, Institutional and Professional Capacities for the Implementation of Gender-Besed Violence Policies in Montenegro. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8eca46c7-d51e-4e70-9bd5-2d430172af4c-CN"
   },
   {
    "apiVersion": "2.161",
-   "reference": "a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA",
+   "reference": "5e01611d-a3bd-45d3-8e4f-fd330d98b4cb-PIN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5e01611d-a3bd-45d3-8e4f-fd330d98b4cb-PIN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Provision of services of a Medical Officer for Cedefop",
+   "summary": "Installation of clean steam generator and circuit in B200",
    "weight": 0,
    "groupById": "2",
-   "content": "Provision of services of a Medical Officer for Cedefop",
+   "content": "Installation of clean steam generator and circuit in B200",
    "accessRestriction": false,
-   "checksum": "467C9B3522FE08E5961D65C207F526BEAC0DA3EB577A147A852E09F8C7966886",
+   "checksum": "B5E65091CA8909C230E24FE2BA4737A53123EDD4D586D8AC960555EC691BBB22",
    "metadata": {
     "es_SortDate": [
-     "2026-12-15T00:00:00.000+0000"
+     "2026-12-16T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352440"
+     "47352548"
     ],
     "cftMaxNumberOfLots": [
      "0"
     ],
     "contractType": [
-     "31095498"
+     "31095499"
     ],
     "awardMethod": [],
     "cftContractingSystems": [],
@@ -513,10 +523,10 @@
      "{}"
     ],
     "callIdentifier": [
-     "CEDEFOP/2027/LVP/0001-EXA"
+     "EC-JRC/GEE/2027/OP/0007-PIN"
     ],
     "cftSubmissionsAllowed": [
-     "true"
+     "false"
     ],
     "DATASOURCE": [
      "SEDIA"
@@ -524,7 +534,7 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+     "5e01611d-a3bd-45d3-8e4f-fd330d98b4cb-PIN"
     ],
     "es_ContentType": [
      "text/plain"
@@ -544,56 +554,59 @@
      "2"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5e01611d-a3bd-45d3-8e4f-fd330d98b4cb-PIN"
     ],
     "esDA_QueueDate": [
-     "2026-12-15T13:08:48.684+0100"
+     "2026-12-16T05:01:56.639+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "85120000"
+     "42163000",
+     "51131000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"85120000\"}"
+     "{\"mainCode\":\"42163000\"}"
     ],
     "startDate": [
-     "2026-12-15T00:00:00.000+0000"
+     "2026-12-16T00:00:00.000+0000"
     ],
     "status": [
      "31094501"
     ],
     "procedureType": [
-     "47396214"
+     "47396222"
     ],
     "sortStatus": [
      "2"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "Provision of services of a Medical Officer for Cedefop"
+     "Replacement of the end of life steam circuit of B200 with one clean steam generator. The steam circuit in B200 exists of a Certuss industrial steam generator and a Spirax Clean steam generator fed with steam from the Certuss. Due to continuous problems with the systems they need to be taken out of use and replaced by one smaller dimensioned, electrically powered clean steam generator. Steam is needed for the operation of the Reference Material (RM) processing and RM production Laboratory activities."
     ],
     "title": [
-     "Provision of services of a Medical Officer for Cedefop"
+     "Installation of clean steam generator and circuit in B200"
     ],
     "esST_checksum": [
-     "467C9B3522FE08E5961D65C207F526BEAC0DA3EB577A147A852E09F8C7966886"
+     "B5E65091CA8909C230E24FE2BA4737A53123EDD4D586D8AC960555EC691BBB22"
     ],
     "cftId": [
-     "a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+     "5e01611d-a3bd-45d3-8e4f-fd330d98b4cb-PIN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+     "5e01611d-a3bd-45d3-8e4f-fd330d98b4cb-PIN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Athens"
+     "Europe/Brussels"
     ],
-    "cftEstimatedTotalProcedureValue": [],
+    "cftEstimatedTotalProcedureValue": [
+     "600000   EUR"
+    ],
     "cftContractNoticeLink": [
-     "[null,null]"
+     "[\"871687-2026\",\"244/2026\",\"2026-12-16T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
@@ -602,167 +615,235 @@
      "ESUBMISSION"
     ],
     "cftProcurementType": [
-     "31095498"
+     "31095499"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "600000"
     ],
     "caName": [
-     "Provision of services of a Medical Officer for Cedefop"
+     "Installation of clean steam generator and circuit in B200"
     ],
     "cftPlannedDate": [
-     "2027-01-29+02:00 Europe/Athens"
+     "19/01/2027"
     ],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-15T13:08:48.689+0100"
+     "2026-12-16T05:01:56.645+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-15T13:08:48.689+0100"
+     "2026-12-16T05:01:56.645+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5e01611d-a3bd-45d3-8e4f-fd330d98b4cb-PIN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"85120000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of services of a Medical Officer for Cedefop\",\"description\":\"Provision of services of a Medical Officer for Cedefop\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"postAwardProcess\":{},\"tenderRecipientParty\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"42163000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":600000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":54},\"procurementTypeCode\":\"supplies\",\"name\":\"Installation of clean steam generator and circuit in B200\",\"description\":\"Replacement of the end of life steam circuit of B200 with one clean steam generator. The steam circuit in B200 exists of a Certuss industrial steam generator and a Spirax Clean steam generator fed with steam from the Certuss. Due to continuous problems with the systems they need to be taken out of use and replaced by one smaller dimensioned, electrically powered clean steam generator. Steam is needed for the operation of the Reference Material (RM) processing and RM production Laboratory activities.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"51131000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
     ],
-    "cftEXARegistrationDeadline": [
-     "2027-01-07T23:59:59+02:00 Europe/Athens"
-    ],
+    "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
     "geographicalZone": [],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Centre for the Development of Vocational Training, CEDEFOP - European Centre for the Develo\",\"link\":\"https://www.cedefop.europa.eu/\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"European Commission, DG JRC - Joint Research Centre\",\"link\":\"https://ec.europa.eu/jrc/\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
-     "2026-12-15+01:00 Europe/Brussels"
+     "2026-12-16T00:00:00"
     ],
-    "cftEstimatedOverallContractCurrency": []
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Provision of services of a Medical Officer for Cedefop. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/a2f41e76-1a86-4850-8c96-d96fb6f3223c-EXA"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "987741b0-46fb-4fea-ad74-facf2689f4a3F4Een",
-   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Integration of the JT-60SA Actively Cooled Divertor",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Integration of the JT-60SA Actively Cooled Divertor",
-   "accessRestriction": false,
-   "checksum": "1E6ED87C4DC536C4C1C5AAE80F5C5EE685D0957A8FBBC1A0057C402897D0FABF",
-   "metadata": {
-    "procedureType": [
-     "NEGOTIATED_COMPETITIVE"
-    ],
-    "es_SortDate": [
-     "2026-12-14T01:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "description": [
-     "The scope of this contract is divided into service and hardware. The service\nencompasses tasks such as storage, assembly, welding, installation, and inspection of the\ndivertor components and diagnostic components. The hardware involves the production and/or\nacquisition of Langmuir probes, Halo current (Rogowski) coils, Thermocouples, Gas injection\npipes, Electrical shunts, Diagnostic connectors, Divertor fasteners, Divertor alignment\ncomponents, Main water pipe caps."
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "Integration of the JT-60SA Actively Cooled Divertor"
-    ],
-    "type": [
-     "0"
-    ],
-    "esST_checksum": [
-     "1E6ED87C4DC536C4C1C5AAE80F5C5EE685D0957A8FBBC1A0057C402897D0FABF"
-    ],
-    "cftId": [
-     "987741b0-46fb-4fea-ad74-facf2689f4a3"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "callIdentifier": [
-     "F4E-OPE-1405"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "REFERENCE": [
-     "987741b0-46fb-4fea-ad74-facf2689f4a3F4Een"
-    ],
-    "additionalCpvs": [
-     "[]"
-    ],
-    "identifier": [
-     "987741b0-46fb-4fea-ad74-facf2689f4a3"
-    ],
-    "caName": [
-     "Fusion for Energy(F4E)"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "esDA_FirstIngestDate": [
-     "2026-11-12T08:54:17.882+0100"
-    ],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2026-12-14T14:00:00.000+0000"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-14T12:00:25.102+0100"
-    ],
-    "closingDate": [
-     "2026-12-14T14:00:00Z"
-    ],
-    "url": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "lots": [
-     "[]"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-14T12:00:25.096+0100"
-    ],
-    "mainCpv": [
-     "71630000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"71630000\",\"supplementaryCode\":[]}"
-    ],
-    "startDate": [
-     "2026-12-14T01:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
     ]
    },
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Integration of the JT-60SA Actively Cooled Divertor. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+   "citation": "Installation of clean steam generator and circuit in B200. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5e01611d-a3bd-45d3-8e4f-fd330d98b4cb-PIN"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "73ff5b11-2288-49de-b36a-657d122975c4-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland",
+   "accessRestriction": false,
+   "checksum": "AA2C4B46FC74F333AF0C0C8D911DCD2A40BAAC038A0AEF323AC59F3219480890",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352504"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53887b794\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender specifications_EC-SANTEGRA2026OP0085_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53887b794\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender specifications EC-SANTEGRA2026OP0085\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53887e4f6\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexes 3 to 5.2. - Administrative documents_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53887e4f6\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annexes 3 to 5.2. - Administrative documents\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b70f\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 1 - List of documents to be submitted_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b70f\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 1 - List of documents to be submitted\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b714\",\"sortKey\":\"00009\",\"documentType\":\"Information for candidates and tenderers\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 8 - EU Commission VAT zero rate_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b714\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 8 - EU Commission VAT zero rate\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b711\",\"sortKey\":\"00005\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Declaration of honour tenders_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b711\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 2 - Declaration of honour tenders\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b712\",\"sortKey\":\"00007\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6 - Financial offer form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b712\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 6 - Financial offer form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b710\",\"sortKey\":\"00011\",\"documentType\":\"Information for candidates and tenderers\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 10 - Weekly Oil Bulletin 2026 data_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b710\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 10 - Weekly Oil Bulletin 2026 data\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b715\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 9 - Identification form - Private Company_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b715\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 9 - Identification form - Private Company\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b718\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation to tender EC-SANTEGRA2026OP0085_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b718\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Invitation to tender EC-SANTEGRA2026OP0085\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b71b\",\"sortKey\":\"00003\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Technical specifications EC-SANTEGRA2026OP0085_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b71b\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Technical specifications EC-SANTEGRA2026OP0085\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b713\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 7 - Draft framework contract for supplies_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b713\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 7 - Draft framework contract for supplies\",\"languageCode\":\"EN\"}]}"
+    ],
+    "callIdentifier": [
+     "EC-SANTE/GRA/2026/OP/0085"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "73ff5b11-2288-49de-b36a-657d122975c4-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-01-19T16:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-01-19T16:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-16T05:02:04.662+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "09135100"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"09135100\"}"
+    ],
+    "startDate": [
+     "2026-12-16T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-01-20T10:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The subject of this call for tenders is the supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, C15 DA39,  Ireland. \n\nProduct required: Marked Gas Oil (MGO) - The product should contain the lowest level of sulphur.\n\nThe procedure will result in the conclusion of multiple framework contracts in cascade with maximum two contractors. The framework contracts resulting from the call for tenders will be concluded for at most 48 months.\n\nThe total estimated consumption of Marked Gas Oil (MGO) over the 4 years of the contract is 400,000 litres. The estimated annual consumption is 100,000 litres per year, divided in 2 deliveries per year. This figure is provided as a possible indication of the requirements of the contracting authority."
+    ],
+    "title": [
+     "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland"
+    ],
+    "esST_checksum": [
+     "AA2C4B46FC74F333AF0C0C8D911DCD2A40BAAC038A0AEF323AC59F3219480890"
+    ],
+    "cftId": [
+     "73ff5b11-2288-49de-b36a-657d122975c4-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "73ff5b11-2288-49de-b36a-657d122975c4-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Dublin"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "580000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"871821-2026\",\"244/2026\",\"2026-12-16T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095499"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "580000"
+    ],
+    "caName": [
+     "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-16T05:02:04.666+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-16T05:02:04.666+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=73ff5b11-2288-49de-b36a-657d122975c4\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-20+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-19+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-11+00:00\",\"endTime\":\"2027-01-11+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-SANTE/GRA/2026/OP/0085\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"09135100\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":580000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"supplies\",\"name\":\"Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland\",\"description\":\"The subject of this call for tenders is the supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, C15 DA39,  Ireland. \\n\\nProduct required: Marked Gas Oil (MGO) - The product should contain the lowest level of sulphur.\\n\\nThe procedure will result in the conclusion of multiple framework contracts in cascade with maximum two contractors. The framework contracts resulting from the call for tenders will be concluded for at most 48 months.\\n\\nThe total estimated consumption of Marked Gas Oil (MGO) over the 4 years of the contract is 400,000 litres. The estimated annual consumption is 100,000 litres per year, divided in 2 deliveries per year. This figure is provided as a possible indication of the requirements of the contracting authority.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 24 (twenty-four)     months, renewable 2 (two) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Commission, DG SANTE - Health and Food Safety\",\"link\":\"http://ec.europa.eu/info/departments/health-and-food-safety_en\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-16T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-CN"
   }
  ]
 }
