@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-16T09:03:37.751Z",
+ "gerado": "2026-12-16T09:58:49.170Z",
  "tipoUsado": "0",
- "total": 1424,
+ "total": 1423,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -105,7 +105,6 @@
   "Commission européenne, DG HR - Human Resources and Security": 2,
   "European Union Agency for the Operational Management of Large-Scale IT Systems in the Area of Freedo": 6,
   "Commission européenne, DG COMM - Communication": 6,
-  "European Commission, DG ESTAT - Eurostat": 2,
   "Europska komisija, DG COMM - Communication": 4,
   "European Agency for Safety and Health at Work (EU-OSHA)": 7,
   "European Institute for Gender Equality": 7,
@@ -123,6 +122,7 @@
   "European Commission, DG SCIC - Interpretation": 1,
   "Government of Montenegro, The Ministry of Finance, The Directorate for Finance, Contracting and Impl": 1,
   "Committee of the Regions of the European Union": 1,
+  "European Commission, DG ESTAT - Eurostat": 1,
   "Court of Justice of the European Union": 1,
   "European Public Prosecutor’s Office": 2,
   "Agence Exécutive du Conseil Européen de la Recherche": 1,
