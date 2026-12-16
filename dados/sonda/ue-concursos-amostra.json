@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-16T07:05:19.334Z",
+ "gerado": "2026-12-16T08:04:04.944Z",
  "tipoUsado": "0",
- "total": 1423,
+ "total": 1424,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -29,10 +29,10 @@
   "127": 2,
   "138": 35,
   "Government of Montenegro, Ministry of Finance, Directorate for Finance, Contracting and Implementati": 1,
-  "European Commission, DG JRC - Joint Research Centre": 95,
-  "European Commission, DG SANTE - Health and Food Safety": 6,
+  "European Commission, DG JRC - Joint Research Centre": 96,
   "European Commission, DG CNECT - Communications Networks, Content and Technology": 10,
   "European Parliament, SG - Directorate-General for Security and Safety": 2,
+  "European Commission, DG SANTE - Health and Food Safety": 6,
   "European Union Agency for Asylum": 16,
   "European Centre for the Development of Vocational Training, CEDEFOP - European Centre for the Develo": 5,
   "Fusion for Energy(F4E)": 6,
@@ -280,6 +280,7 @@
   "JRC": 1
  },
  "escolhidas": {
+  "JRC | European Commission, DG JRC - Joint Research Centre": 1,
   "EEAS | European External Action Service (EEAS)": 1,
   "ENISA | European Union Agency for Cybersecurity (ENISA)": 2,
   "FRONTEX | European Border and Coast Guard Agency (FRONTEX)": 2,
@@ -664,30 +665,30 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "73ff5b11-2288-49de-b36a-657d122975c4-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-CN",
+   "reference": "d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland",
+   "summary": "5GLSP – 5G Large Scale Pilots Support Platform",
    "weight": 0,
    "groupById": "1",
-   "content": "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland",
+   "content": "5GLSP – 5G Large Scale Pilots Support Platform",
    "accessRestriction": false,
-   "checksum": "AA2C4B46FC74F333AF0C0C8D911DCD2A40BAAC038A0AEF323AC59F3219480890",
+   "checksum": "5EB8AE989FB405084F91404A7CEB82319AE33AACEFE7A2D5BB9FAEE6FD408C4C",
    "metadata": {
     "es_SortDate": [
      "2026-12-16T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352504"
+     "47352536"
     ],
     "cftMaxNumberOfLots": [
      "0"
     ],
     "contractType": [
-     "31095499"
+     "31095498"
     ],
     "awardMethod": [],
     "cftContractingSystems": [],
@@ -699,10 +700,10 @@
      "0"
     ],
     "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53887b794\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender specifications_EC-SANTEGRA2026OP0085_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53887b794\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender specifications EC-SANTEGRA2026OP0085\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53887e4f6\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexes 3 to 5.2. - Administrative documents_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53887e4f6\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annexes 3 to 5.2. - Administrative documents\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b70f\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 1 - List of documents to be submitted_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b70f\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 1 - List of documents to be submitted\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b714\",\"sortKey\":\"00009\",\"documentType\":\"Information for candidates and tenderers\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 8 - EU Commission VAT zero rate_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b714\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 8 - EU Commission VAT zero rate\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b711\",\"sortKey\":\"00005\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Declaration of honour tenders_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b711\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 2 - Declaration of honour tenders\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b712\",\"sortKey\":\"00007\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6 - Financial offer form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b712\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 6 - Financial offer form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b710\",\"sortKey\":\"00011\",\"documentType\":\"Information for candidates and tenderers\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 10 - Weekly Oil Bulletin 2026 data_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b710\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 10 - Weekly Oil Bulletin 2026 data\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b715\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 9 - Identification form - Private Company_V1.pdf\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b715\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 9 - Identification form - Private Company\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b718\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation to tender EC-SANTEGRA2026OP0085_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b718\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Invitation to tender EC-SANTEGRA2026OP0085\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b71b\",\"sortKey\":\"00003\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Technical specifications EC-SANTEGRA2026OP0085_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b71b\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Technical specifications EC-SANTEGRA2026OP0085\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53886b713\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 7 - Draft framework contract for supplies_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e53886b705\",\"attachmentID\":\"090166e53886b713\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 7 - Draft framework contract for supplies\",\"languageCode\":\"EN\"}]}"
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e5382ce275\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation_to_tender_EC-CNECT2026OP0207_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e5382ce275\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Invitation to tender EC-CNECT2026OP0207\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e538830293\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"TENDER_SPECIFICATIONS_EC-CNECT2026OP0207_5G CSA_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e538830293\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"TENDER SPECIFICATIONS EC-CNECT2026OP0207\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53710fc75\",\"sortKey\":\"00010\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 1 Security requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e53710fc75\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Appendix 1 Security requirements\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e538331e13\",\"sortKey\":\"00003\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 02 to TS_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e538331e13\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 02 to TS\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e5371369d4\",\"sortKey\":\"00009\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Direct_Service_Contract_EC-CNECT2026OP0207_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e5371369d4\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Direct Service Contract EC-CNECT2026OP0207\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e53711085e\",\"sortKey\":\"00011\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix 2 Security baseline_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e53711085e\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Appendix 2 Security baseline\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e535ae4a2f\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 06 to TS - Financial form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e535ae4a2f\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 06 to TS - Financial form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e535ae3e75\",\"sortKey\":\"00005\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 04 to TS_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e535ae3e75\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 04 to TS\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e535ae3e73\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 03 to TS_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e535ae3e73\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 03 to TS\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e535ae4a2d\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 5.2 to TS_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e535ae4a2d\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 5.2 to TS\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-30T00:00:00\",\"documentPublicationID\":\"090166e535ae4a2b\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 5.1 to TS_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e5359aaf92\",\"attachmentID\":\"090166e535ae4a2b\",\"publicationDate\":\"2026-12-16T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Annex 5.1 to TS\",\"languageCode\":\"EN\"}]}"
     ],
     "callIdentifier": [
-     "EC-SANTE/GRA/2026/OP/0085"
+     "EC-CNECT/2026/OP/0207"
     ],
     "cftSubmissionsAllowed": [
      "true"
@@ -713,7 +714,7 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "73ff5b11-2288-49de-b36a-657d122975c4-CN"
+     "d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN"
     ],
     "es_ContentType": [
      "text/plain"
@@ -727,27 +728,30 @@
      "true"
     ],
     "deadlineDate": [
-     "2027-01-19T16:00:59.000+0000"
+     "2027-02-01T16:00:59.000+0000"
     ],
     "cftCorrigendaList": [],
     "closingDate": [
-     "2027-01-19T16:00:59Z"
+     "2027-02-01T16:00:59Z"
     ],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN"
     ],
     "esDA_QueueDate": [
-     "2026-12-16T05:02:04.662+0100"
+     "2026-12-16T05:01:56.852+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "09135100"
+     "79400000",
+     "79951000",
+     "92111260",
+     "79952000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"09135100\"}"
+     "{\"mainCode\":\"79400000\"}"
     ],
     "startDate": [
      "2026-12-16T00:00:00.000+0000"
@@ -759,39 +763,39 @@
      "47396220"
     ],
     "updateDate": [
-     "2027-01-20T10:00:00.000+0000"
+     "2027-02-02T14:30:00.000+0000"
     ],
     "sortStatus": [
      "1"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "The subject of this call for tenders is the supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, C15 DA39,  Ireland. \n\nProduct required: Marked Gas Oil (MGO) - The product should contain the lowest level of sulphur.\n\nThe procedure will result in the conclusion of multiple framework contracts in cascade with maximum two contractors. The framework contracts resulting from the call for tenders will be concluded for at most 48 months.\n\nThe total estimated consumption of Marked Gas Oil (MGO) over the 4 years of the contract is 400,000 litres. The estimated annual consumption is 100,000 litres per year, divided in 2 deliveries per year. This figure is provided as a possible indication of the requirements of the contracting authority."
+     "This call for tenders concerns a Coordination and Support Action to support 5G/6G connectivity under CEF Digital. The contract will pursue two main objectives: (1) to provide policy support through analysis of future mobile connectivity needs up to 2035, including network capacity, quality of service, investment scenarios, funding gaps and non-financial barriers across key sectors; and (2) to assess the existing CEF Digital 5G portfolio, in particular 5G for Smart Communities and 5G Corridors, with a view to identifying lessons learnt on durability, business models, replicability and scalability, and to disseminating the results.\n \nThe contractor will carry out data collection, stakeholder consultations and market analysis; support working groups and cooperation with relevant EU initiatives; organise annual stakeholder events; and develop and maintain an online knowledge-sharing space, including project repositories, best practices and information on funding opportunities."
     ],
     "title": [
-     "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland"
+     "5GLSP – 5G Large Scale Pilots Support Platform"
     ],
     "esST_checksum": [
-     "AA2C4B46FC74F333AF0C0C8D911DCD2A40BAAC038A0AEF323AC59F3219480890"
+     "5EB8AE989FB405084F91404A7CEB82319AE33AACEFE7A2D5BB9FAEE6FD408C4C"
     ],
     "cftId": [
-     "73ff5b11-2288-49de-b36a-657d122975c4-CN"
+     "d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "73ff5b11-2288-49de-b36a-657d122975c4-CN"
+     "d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Dublin"
+     "Europe/Brussels"
     ],
     "cftEstimatedTotalProcedureValue": [
-     "580000   EUR"
+     "450000   EUR"
     ],
     "cftContractNoticeLink": [
-     "[\"871821-2026\",\"244/2026\",\"2026-12-16T00:00:00\"]"
+     "[\"873720-2026\",\"244/2026\",\"2026-12-16T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
@@ -800,37 +804,37 @@
      "ESUBMISSION"
     ],
     "cftProcurementType": [
-     "31095499"
+     "31095498"
     ],
     "cftEstimatedOverallContractAmount": [
-     "580000"
+     "450000"
     ],
     "caName": [
-     "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland"
+     "5GLSP – 5G Large Scale Pilots Support Platform"
     ],
     "cftPlannedDate": [],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-16T05:02:04.666+0100"
+     "2026-12-16T05:01:56.858+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-16T05:02:04.666+0100"
+     "2026-12-16T05:01:56.858+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=73ff5b11-2288-49de-b36a-657d122975c4\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/7\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-01-20+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-19+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-11+00:00\",\"endTime\":\"2027-01-11+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-SANTE/GRA/2026/OP/0085\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"09135100\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":580000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"supplies\",\"name\":\"Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland\",\"description\":\"The subject of this call for tenders is the supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, C15 DA39,  Ireland. \\n\\nProduct required: Marked Gas Oil (MGO) - The product should contain the lowest level of sulphur.\\n\\nThe procedure will result in the conclusion of multiple framework contracts in cascade with maximum two contractors. The framework contracts resulting from the call for tenders will be concluded for at most 48 months.\\n\\nThe total estimated consumption of Marked Gas Oil (MGO) over the 4 years of the contract is 400,000 litres. The estimated annual consumption is 100,000 litres per year, divided in 2 deliveries per year. This figure is provided as a possible indication of the requirements of the contracting authority.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 24 (twenty-four)     months, renewable 2 (two) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=d3a941ac-4bb8-4696-89a1-b94da4efdac8\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-02+01:00\",\"occurrenceTime\":\"14:30:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-01+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-22+01:00\",\"endTime\":\"2027-01-22+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-CNECT/2026/OP/0207\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79400000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":450000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":18},\"procurementTypeCode\":\"services\",\"name\":\"5GLSP \\u2013 5G Large Scale Pilots Support Platform\",\"description\":\"This call for tenders concerns a Coordination and Support Action to support 5G/6G connectivity under CEF Digital. The contract will pursue two main objectives: (1) to provide policy support through analysis of future mobile connectivity needs up to 2035, including network capacity, quality of service, investment scenarios, funding gaps and non-financial barriers across key sectors; and (2) to assess the existing CEF Digital 5G portfolio, in particular 5G for Smart Communities and 5G Corridors, with a view to identifying lessons learnt on durability, business models, replicability and scalability, and to disseminating the results.\\n \\nThe contractor will carry out data collection, stakeholder consultations and market analysis; support working groups and cooperation with relevant EU initiatives; organise annual stakeholder events; and develop and maintain an online knowledge-sharing space, including project repositories, best practices and information on funding opportunities.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"79951000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"79952000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"92111260\",\"itemClassificationCodeListName\":\"cpv\"}]},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
     ],
     "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
     "geographicalZone": [],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, DG SANTE - Health and Food Safety\",\"link\":\"http://ec.europa.eu/info/departments/health-and-food-safety_en\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"European Commission, DG CNECT - Communications Networks, Content and Technology\",\"link\":\"https://ec.europa.eu/info/departments/communications-networks-content-and-technology_en\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
@@ -843,7 +847,7 @@
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Supply and delivery of Marked Gas Oil (MGO) for the European Commission at its premises in Grange, Dunsany, Co. Meath, Ireland. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/73ff5b11-2288-49de-b36a-657d122975c4-CN"
+   "citation": "5GLSP – 5G Large Scale Pilots Support Platform. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d3a941ac-4bb8-4696-89a1-b94da4efdac8-CN"
   }
  ]
 }
