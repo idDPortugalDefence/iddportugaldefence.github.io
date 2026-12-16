@@ -1,16 +1,16 @@
 {
- "verificado": "2026-12-16T14:05:24.089Z",
+ "verificado": "2026-12-16T14:59:18.418Z",
  "tudoBem": false,
  "problemas": [
-  "NCIA: não é atualizada há 13 horas. O computador pode estar desligado ou a tarefa agendada parou."
+  "NCIA: não é atualizada há 14 horas. O computador pode estar desligado ou a tarefa agendada parou."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 26,
-   "atualizado": "2026-12-16T14:03:28.710Z",
+   "atualizado": "2026-12-16T14:57:20.479Z",
    "captura": {
-    "naOrigem": 20,
-    "lidas": 20,
+    "naOrigem": 21,
+    "lidas": 21,
     "defesa": 0,
     "detalheFalhou": 0
    },
@@ -18,7 +18,7 @@
   },
   "NSPA": {
    "oportunidades": 416,
-   "atualizado": "2026-12-16T14:03:28.710Z",
+   "atualizado": "2026-12-16T14:57:20.479Z",
    "captura": {
     "naOrigem": 6976,
     "lidas": 6976,
@@ -32,7 +32,7 @@
   },
   "NATO": {
    "oportunidades": 512,
-   "atualizado": "2026-12-16T14:03:28.710Z",
+   "atualizado": "2026-12-16T14:57:20.479Z",
    "captura": {
     "naOrigem": 477,
     "lidas": 476,
@@ -43,7 +43,7 @@
   },
   "UE": {
    "oportunidades": 62,
-   "atualizado": "2026-12-16T14:03:28.710Z",
+   "atualizado": "2026-12-16T14:57:20.479Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -54,10 +54,10 @@
   },
   "UE concursos": {
    "oportunidades": 21,
-   "atualizado": "2026-12-16T14:03:28.710Z",
+   "atualizado": "2026-12-16T14:57:20.479Z",
    "captura": {
     "limiteAtingido": false,
-    "naOrigem": 1418,
+    "naOrigem": 1417,
     "semEntidade": 0,
     "semTitulo": 1
    },
@@ -72,7 +72,6 @@
  },
  "historico": {
   "Diário da República": [
-   30,
    31,
    31,
    31,
@@ -142,11 +141,11 @@
    27,
    27,
    27,
+   26,
    26,
    26
   ],
   "NSPA": [
-   277,
    277,
    277,
    277,
@@ -217,10 +216,10 @@
    415,
    414,
    416,
+   416,
    416
   ],
   "NATO": [
-   375,
    375,
    375,
    375,
@@ -291,6 +290,7 @@
    511,
    510,
    512,
+   512,
    512
   ],
   "UE": [
@@ -336,29 +336,29 @@
    62,
    62,
    62,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
    62,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
-   61,
    62,
    62,
    62,
@@ -410,29 +410,29 @@
    21,
    21,
    21,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
    21,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
-   20,
    21,
    21,
    21,
@@ -480,7 +480,6 @@
    42,
    42,
    42,
-   42,
    35,
    35,
    35,
@@ -492,6 +491,7 @@
    35,
    35,
    35,
+   34,
    34,
    34,
    34,
@@ -517,7 +517,9 @@
   ]
  },
  "seguidos": {
-  "NCIA:antigo": 1
+  "NCIA:antigo": 2
  },
- "avisados": {}
+ "avisados": {
+  "NCIA:antigo": "2026-12-16T14:59:18.418Z"
+ }
 }
