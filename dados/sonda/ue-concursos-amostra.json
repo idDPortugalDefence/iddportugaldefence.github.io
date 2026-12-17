@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-17T10:51:33.825Z",
+ "gerado": "2026-12-17T11:47:39.032Z",
  "tipoUsado": "0",
- "total": 1426,
+ "total": 1424,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,6 +28,7 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "Fusion for Energy(F4E)": 5,
   "European Commission, DG JRC - Joint Research Centre": 99,
   "European Maritime Safety Agency": 4,
   "European Commission, FPI - Service for Foreign Policy Instruments": 7,
@@ -41,8 +42,7 @@
   "European Commission, DG SANTE - Health and Food Safety": 6,
   "Euroopa Komisjon, DG COMM - Communication": 5,
   "European Union Agency for Asylum": 15,
-  "European Centre for the Development of Vocational Training, CEDEFOP - European Centre for the Develo": 5,
-  "Fusion for Energy(F4E)": 5,
+  "European Centre for the Development of Vocational Training, CEDEFOP - European Centre for the Develo": 3,
   "European External Action Service (EEAS)": 11,
   "European Foundation for the Improvement of Living and Working Conditions": 4,
   "European Union Agency for Criminal Justice Cooperation (Eurojust)": 5,
@@ -100,8 +100,8 @@
   "Clean Hydrogen Joint Undertaking": 1,
   "Commission européenne, MENA.A.1 - Morocco, Algeria, Tunisia and Libya": 2,
   "European Chemicals Agency": 6,
-  "European High-Performance Computing Joint Undertaking": 2,
   "General Directorate of European Union and Foreign Relations, Ministry of Environment Urbanization an": 2,
+  "European High-Performance Computing Joint Undertaking": 2,
   "Ministry of public works": 1,
   "European Institute of Innovation and Technology": 8,
   "Commission européenne, DG HR - Human Resources and Security": 2,
@@ -292,6 +292,124 @@
   "EDA | European Defence Agency": 3
  },
  "exemplos": [
+  {
+   "apiVersion": "2.161",
+   "reference": "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2F4Een",
+   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "On site support activities and supply of Test Coils",
+   "weight": 0,
+   "groupById": "1",
+   "content": "On site support activities and supply of Test Coils",
+   "accessRestriction": false,
+   "checksum": "B6F8856A88E2D3D35C9C7A0BBDE2624250E39684F481A68960D9175E11EF1639",
+   "metadata": {
+    "procedureType": [
+     "NEGOTIATED_COMPETITIVE"
+    ],
+    "es_SortDate": [
+     "2026-12-17T01:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "description": [
+     "The scope of this procurement is to: \n- provide on site activities on the ITER magnets including support to preservation, preventive maintenance, cold testing and assembly\n- manufacturing of tests coils."
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "On site support activities and supply of Test Coils"
+    ],
+    "type": [
+     "0"
+    ],
+    "esST_checksum": [
+     "B6F8856A88E2D3D35C9C7A0BBDE2624250E39684F481A68960D9175E11EF1639"
+    ],
+    "cftId": [
+     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "callIdentifier": [
+     "F4E-OMF-2074"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "REFERENCE": [
+     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2F4Een"
+    ],
+    "additionalCpvs": [
+     "[]"
+    ],
+    "identifier": [
+     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2"
+    ],
+    "caName": [
+     "Fusion for Energy(F4E)"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-11-12T08:54:17.991+0100"
+    ],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-01-18T16:00:00.000+0000"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-17T12:00:17.670+0100"
+    ],
+    "closingDate": [
+     "2027-01-18T16:00:00Z"
+    ],
+    "url": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "lots": [
+     "[]"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-17T12:00:17.665+0100"
+    ],
+    "mainCpv": [
+     "31630000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"31630000\",\"supplementaryCode\":[]}"
+    ],
+    "startDate": [
+     "2026-12-17T01:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "On site support activities and supply of Test Coils. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+  },
   {
    "apiVersion": "2.161",
    "reference": "55278ebe-d701-48f4-b20a-806b86d57759-CN",
@@ -660,188 +778,6 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Study on Seafarers' Career Mobility. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "cc5ff036-059a-4d94-851b-b4879f3e319a-PIN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5ff036-059a-4d94-851b-b4879f3e319a-PIN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)",
-   "weight": 0,
-   "groupById": "2",
-   "content": "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)",
-   "accessRestriction": false,
-   "checksum": "AB656FB12880208611917FF2490A344C4A1C9A5F826577D827AB00E7F294911F",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-17T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352318"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{}"
-    ],
-    "callIdentifier": [
-     "EC-FPI/2027/EA-OP/0001-PIN"
-    ],
-    "cftSubmissionsAllowed": [
-     "false"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [
-     "31085511"
-    ],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "2"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-17T05:02:02.243+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "79212000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"79212000\"}"
-    ],
-    "startDate": [
-     "2026-12-17T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "procedureType": [
-     "47396222"
-    ],
-    "sortStatus": [
-     "2"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "The subject of the call for tenders is to establish a multiple Framework Contract with maximum three (3) Contractors to provide audit services to the Commission, the EU Special Representatives and CSDP Missions.\nAssignments under the Framework Contract will be of different types: \n-\tFinancial audits requested either by the CSDP missions or the EUSRs\n-\tEx-post financial audits, requested by the European Commission, including on projects implemented in the field of the non-proliferation and disarmament (NPD)\n-\tSystems audits/Compliance audits\n-\tOther types of audits exceptionally requested by the contracting authority (e.g.: performance audits, IT audits, ad hoc audits)"
-    ],
-    "title": [
-     "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)"
-    ],
-    "esST_checksum": [
-     "AB656FB12880208611917FF2490A344C4A1C9A5F826577D827AB00E7F294911F"
-    ],
-    "cftId": [
-     "cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Brussels"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "3200000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"877994-2026\",\"245/2026\",\"2026-12-17T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "3200000"
-    ],
-    "caName": [
-     "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)"
-    ],
-    "cftPlannedDate": [
-     "01/02/2027"
-    ],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-17T05:02:02.247+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-17T05:02:02.247+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79212000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":3200000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)\",\"description\":\"The subject of the call for tenders is to establish a multiple Framework Contract with maximum three (3) Contractors to provide audit services to the Commission, the EU Special Representatives and CSDP Missions.\\nAssignments under the Framework Contract will be of different types: \\n-\\tFinancial audits requested either by the CSDP missions or the EUSRs\\n-\\tEx-post financial audits, requested by the European Commission, including on projects implemented in the field of the non-proliferation and disarmament (NPD)\\n-\\tSystems audits/Compliance audits\\n-\\tOther types of audits exceptionally requested by the contracting authority (e.g.: performance audits, IT audits, ad hoc audits)\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[{\"ccmCode\":\"TPS\",\"ccmTaxonomyTree\":\"31085511\",\"ccmType\":\"OEBenefittingZone\",\"description\":\"All Countries\",\"ccmInternalId\":\"31085511\",\"ccmContext\":\"RELEX\"}],\"procurementProjectLotID\":\"PAR-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [
-     "31085511"
-    ],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, FPI - Service for Foreign Policy Instruments\",\"link\":\"https://ec.europa.eu/fpi/home_en\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-17T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
   }
  ]
 }
