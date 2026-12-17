@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T16:51:24.184Z",
+ "gerado": "2026-12-17T17:44:02.047Z",
  "tipoUsado": "0",
  "total": 1421,
  "entidades": {
@@ -30,12 +30,12 @@
   "138": 35,
   "Fusion for Energy(F4E)": 5,
   "European Commission, DG JRC - Joint Research Centre": 99,
-  "European Maritime Safety Agency": 4,
   "European Commission, FPI - Service for Foreign Policy Instruments": 7,
-  "European Education and Culture Executive Agency (EACEA) , EACEA - European Education and Culture Exe": 2,
   "Europese Commissie, Directoraat-generaal GCO - Gemeenschappelijk Centrum voor Onderzoek": 13,
-  "European Union Agency for the Space Programme": 20,
   "European Defence Agency": 7,
+  "European Maritime Safety Agency": 4,
+  "European Education and Culture Executive Agency (EACEA) , EACEA - European Education and Culture Exe": 2,
+  "European Union Agency for the Space Programme": 20,
   "Government of Montenegro, Ministry of Finance, Directorate for Finance, Contracting and Implementati": 1,
   "European Commission, DG CNECT - Communications Networks, Content and Technology": 10,
   "European Parliament, SG - Directorate-General for Security and Safety": 2,
@@ -280,8 +280,8 @@
   "JRC": 1
  },
  "escolhidas": {
-  "EMSA | European Maritime Safety Agency": 3,
   "FPI | European Commission, FPI - Service for Foreign Policy Instruments": 2,
+  "EMSA | European Maritime Safety Agency": 3,
   "EUSPA | European Union Agency for the Space Programme": 7,
   "JRC | European Commission, DG JRC - Joint Research Centre": 1,
   "EEAS | European External Action Service (EEAS)": 1,
@@ -598,24 +598,24 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "57574540-e14e-4761-8677-2de53bc77c21-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN",
+   "reference": "cc5ff036-059a-4d94-851b-b4879f3e319a-PIN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5ff036-059a-4d94-851b-b4879f3e319a-PIN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Study on Seafarers' Career Mobility",
+   "summary": "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)",
    "weight": 0,
-   "groupById": "1",
-   "content": "Study on Seafarers' Career Mobility",
+   "groupById": "2",
+   "content": "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)",
    "accessRestriction": false,
-   "checksum": "47BA24CB463AD3001311EC84E68EF8E84E49A6A0B178A60D4C5DB7DA5A7BCAF8",
+   "checksum": "AB656FB12880208611917FF2490A344C4A1C9A5F826577D827AB00E7F294911F",
    "metadata": {
     "es_SortDate": [
      "2026-12-17T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352430"
+     "47352318"
     ],
     "cftMaxNumberOfLots": [
      "0"
@@ -633,13 +633,13 @@
      "0"
     ],
     "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538b8e20a\",\"sortKey\":\"00003\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Service Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538b89813\",\"attachmentID\":\"090166e538b8e20a\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Service Contract\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538b8edd1\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to tender (request for offer)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation to tender_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538b89813\",\"attachmentID\":\"090166e538b8edd1\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Invitation to tender\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538b8e20c\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender Specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538b89813\",\"attachmentID\":\"090166e538b8e20c\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tender Specifications\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538b8e20b\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tenderer Checklist_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538b89813\",\"attachmentID\":\"090166e538b8e20b\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tenderer Checklist\"}]}"
+     "{}"
     ],
     "callIdentifier": [
-     "EMSA/2026/OP/0033"
+     "EC-FPI/2027/EA-OP/0001-PIN"
     ],
     "cftSubmissionsAllowed": [
-     "true"
+     "false"
     ],
     "DATASOURCE": [
      "SEDIA"
@@ -647,12 +647,14 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
     ],
     "es_ContentType": [
      "text/plain"
     ],
-    "geographicalZones": [],
+    "geographicalZones": [
+     "31085511"
+    ],
     "programmePeriod": [
      "2014 - 2020",
      "2021 - 2027"
@@ -660,72 +662,65 @@
     "cftSubscriptionsAllowed": [
      "true"
     ],
-    "deadlineDate": [
-     "2027-01-28T16:00:59.000+0000"
-    ],
+    "deadlineDate": [],
     "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-01-28T16:00:59Z"
-    ],
+    "closingDate": [],
     "es_Combine": [
-     "1"
+     "2"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
     ],
     "esDA_QueueDate": [
-     "2026-12-17T05:02:28.893+0100"
+     "2026-12-17T05:02:02.243+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "73200000"
+     "79212000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"73200000\"}"
+     "{\"mainCode\":\"79212000\"}"
     ],
     "startDate": [
      "2026-12-17T00:00:00.000+0000"
     ],
     "status": [
-     "31094502"
+     "31094501"
     ],
     "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-02-01T10:00:00.000+0000"
+     "47396222"
     ],
     "sortStatus": [
-     "1"
+     "2"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "The contract aims at identifying through data analysis, the factors that contribute to merchant marine officers’ careers’ mobility both at sea and between sea and shore positions. In order to acquire the necessary data, cohorts of maritime graduates in selected EU countries since 1990 would need to be identified to understand the reasons/factors underpinning the career decisions taken by them over the years. The results should provide robust evidence indicating factors that are key to a successful maritime career, potentially ranging from candidate profiles conducive to a maritime career and the effectiveness of available training and education, to labour and social conditions on offer and human resource management dynamics of the maritime labour market. This should facilitate further understanding of how the modern maritime labour market operates, instigate potential changes in current education and training programmes, and enrich human resource management practices in the maritime industry, thus facilitating more effective and targeted initiatives by policy makers to promote careers at sea."
+     "The subject of the call for tenders is to establish a multiple Framework Contract with maximum three (3) Contractors to provide audit services to the Commission, the EU Special Representatives and CSDP Missions.\nAssignments under the Framework Contract will be of different types: \n-\tFinancial audits requested either by the CSDP missions or the EUSRs\n-\tEx-post financial audits, requested by the European Commission, including on projects implemented in the field of the non-proliferation and disarmament (NPD)\n-\tSystems audits/Compliance audits\n-\tOther types of audits exceptionally requested by the contracting authority (e.g.: performance audits, IT audits, ad hoc audits)"
     ],
     "title": [
-     "Study on Seafarers' Career Mobility"
+     "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)"
     ],
     "esST_checksum": [
-     "47BA24CB463AD3001311EC84E68EF8E84E49A6A0B178A60D4C5DB7DA5A7BCAF8"
+     "AB656FB12880208611917FF2490A344C4A1C9A5F826577D827AB00E7F294911F"
     ],
     "cftId": [
-     "57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Lisbon"
+     "Europe/Brussels"
     ],
     "cftEstimatedTotalProcedureValue": [
-     "300000   EUR"
+     "3200000   EUR"
     ],
     "cftContractNoticeLink": [
-     "[\"876175-2026\",\"245/2026\",\"2026-12-17T00:00:00\"]"
+     "[\"877994-2026\",\"245/2026\",\"2026-12-17T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
@@ -737,34 +732,38 @@
      "31095498"
     ],
     "cftEstimatedOverallContractAmount": [
-     "300000"
+     "3200000"
     ],
     "caName": [
-     "Study on Seafarers' Career Mobility"
+     "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)"
     ],
-    "cftPlannedDate": [],
+    "cftPlannedDate": [
+     "01/02/2027"
+    ],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-17T05:02:28.898+0100"
+     "2026-12-17T05:02:02.247+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-17T05:02:28.898+0100"
+     "2026-12-17T05:02:02.247+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=57574540-e14e-4761-8677-2de53bc77c21\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-01+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+00:00\",\"endTime\":\"2027-01-20+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EMSA/2026/OP/0033\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73200000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":300000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":19},\"procurementTypeCode\":\"services\",\"name\":\"Study on Seafarers' Career Mobility\",\"description\":\"The contract aims at identifying through data analysis, the factors that contribute to merchant marine officers\\u2019 careers\\u2019 mobility both at sea and between sea and shore positions. In order to acquire the necessary data, cohorts of maritime graduates in selected EU countries since 1990 would need to be identified to understand the reasons/factors underpinning the career decisions taken by them over the years. The results should provide robust evidence indicating factors that are key to a successful maritime career, potentially ranging from candidate profiles conducive to a maritime career and the effectiveness of available training and education, to labour and social conditions on offer and human resource management dynamics of the maritime labour market. This should facilitate further understanding of how the modern maritime labour market operates, instigate potential changes in current education and training programmes, and enrich human resource management practices in the maritime industry, thus facilitating more effective and targeted initiatives by policy makers to promote careers at sea.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79212000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":3200000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP)\",\"description\":\"The subject of the call for tenders is to establish a multiple Framework Contract with maximum three (3) Contractors to provide audit services to the Commission, the EU Special Representatives and CSDP Missions.\\nAssignments under the Framework Contract will be of different types: \\n-\\tFinancial audits requested either by the CSDP missions or the EUSRs\\n-\\tEx-post financial audits, requested by the European Commission, including on projects implemented in the field of the non-proliferation and disarmament (NPD)\\n-\\tSystems audits/Compliance audits\\n-\\tOther types of audits exceptionally requested by the contracting authority (e.g.: performance audits, IT audits, ad hoc audits)\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[{\"ccmCode\":\"TPS\",\"ccmTaxonomyTree\":\"31085511\",\"ccmType\":\"OEBenefittingZone\",\"description\":\"All Countries\",\"ccmInternalId\":\"31085511\",\"ccmContext\":\"RELEX\"}],\"procurementProjectLotID\":\"PAR-0001\"}]}"
     ],
     "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
-    "geographicalZone": [],
+    "geographicalZone": [
+     "31085511"
+    ],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Maritime Safety Agency\",\"link\":\"https://www.emsa.europa.eu/\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"European Commission, FPI - Service for Foreign Policy Instruments\",\"link\":\"https://ec.europa.eu/fpi/home_en\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
@@ -777,7 +776,7 @@
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Study on Seafarers' Career Mobility. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN"
+   "citation": "Provision of audit support services for actions under the Common Foreign and Security Policy (CFSP). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5ff036-059a-4d94-851b-b4879f3e319a-PIN"
   }
  ]
 }
