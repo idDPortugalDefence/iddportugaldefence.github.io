@@ -1,11 +1,11 @@
 {
- "verificado": "2026-12-18T08:15:11.228Z",
+ "verificado": "2026-12-18T09:00:16.577Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 26,
-   "atualizado": "2026-12-18T08:13:03.866Z",
+   "atualizado": "2026-12-18T08:58:08.395Z",
    "captura": {
     "naOrigem": 138,
     "lidas": 138,
@@ -16,8 +16,8 @@
    "ok": true
   },
   "NSPA": {
-   "oportunidades": 419,
-   "atualizado": "2026-12-18T08:13:03.866Z",
+   "oportunidades": 417,
+   "atualizado": "2026-12-18T08:58:08.395Z",
    "captura": {
     "naOrigem": 6982,
     "lidas": 6982,
@@ -30,8 +30,8 @@
    "ok": true
   },
   "NATO": {
-   "oportunidades": 510,
-   "atualizado": "2026-12-18T08:13:03.866Z",
+   "oportunidades": 490,
+   "atualizado": "2026-12-18T08:58:08.395Z",
    "captura": {
     "naOrigem": 479,
     "lidas": 478,
@@ -42,7 +42,7 @@
   },
   "UE": {
    "oportunidades": 65,
-   "atualizado": "2026-12-18T08:13:03.866Z",
+   "atualizado": "2026-12-18T08:58:08.395Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -53,7 +53,7 @@
   },
   "UE concursos": {
    "oportunidades": 24,
-   "atualizado": "2026-12-18T08:13:03.866Z",
+   "atualizado": "2026-12-18T08:58:08.395Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1425,
@@ -64,14 +64,13 @@
   },
   "NCIA": {
    "oportunidades": 33,
-   "atualizado": "2026-12-18T01:12:07.717Z",
+   "atualizado": "2026-12-18T08:40:35.066Z",
    "captura": null,
    "ok": true
   }
  },
  "historico": {
   "Diário da República": [
-   31,
    30,
    30,
    30,
@@ -126,6 +125,7 @@
    27,
    27,
    27,
+   26,
    26,
    26,
    26,
@@ -145,7 +145,6 @@
    26
   ],
   "NSPA": [
-   276,
    276,
    275,
    415,
@@ -216,10 +215,10 @@
    419,
    419,
    419,
-   419
+   419,
+   417
   ],
   "NATO": [
-   352,
    352,
    351,
    491,
@@ -290,10 +289,10 @@
    493,
    493,
    492,
-   510
+   510,
+   490
   ],
   "UE": [
-   62,
    61,
    61,
    61,
@@ -337,6 +336,7 @@
    62,
    62,
    62,
+   65,
    65,
    65,
    65,
@@ -367,7 +367,6 @@
    65
   ],
   "UE concursos": [
-   21,
    20,
    20,
    20,
@@ -411,6 +410,7 @@
    21,
    21,
    21,
+   24,
    24,
    24,
    24,
@@ -448,7 +448,6 @@
    35,
    35,
    35,
-   35,
    34,
    34,
    34,
@@ -476,6 +475,7 @@
    34,
    34,
    34,
+   33,
    33,
    33,
    33,
