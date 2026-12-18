@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-18T10:51:39.563Z",
+ "gerado": "2026-12-18T11:49:17.619Z",
  "tipoUsado": "0",
- "total": 1422,
+ "total": 1423,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,18 +28,18 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "Fusion for Energy(F4E)": 6,
   "European Commission, DG CLIMA - Climate Action": 1,
   "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 5,
   "Clean Hydrogen Joint Undertaking": 2,
   "European Public Prosecutor’s Office": 3,
-  "Fusion for Energy(F4E)": 5,
   "European Commission, DG JRC - Joint Research Centre": 99,
-  "European Commission, FPI - Service for Foreign Policy Instruments": 7,
-  "Europese Commissie, Directoraat-generaal GCO - Gemeenschappelijk Centrum voor Onderzoek": 13,
-  "European Defence Agency": 7,
   "European Maritime Safety Agency": 4,
+  "European Commission, FPI - Service for Foreign Policy Instruments": 7,
   "European Education and Culture Executive Agency (EACEA) , EACEA - European Education and Culture Exe": 2,
+  "Europese Commissie, Directoraat-generaal GCO - Gemeenschappelijk Centrum voor Onderzoek": 13,
   "European Union Agency for the Space Programme": 20,
+  "European Defence Agency": 7,
   "Government of Montenegro, Ministry of Finance, Directorate for Finance, Contracting and Implementati": 1,
   "European Commission, DG CNECT - Communications Networks, Content and Technology": 10,
   "European Parliament, SG - Directorate-General for Security and Safety": 2,
@@ -280,8 +280,8 @@
   "JRC": 1
  },
  "escolhidas": {
-  "FPI | European Commission, FPI - Service for Foreign Policy Instruments": 2,
   "EMSA | European Maritime Safety Agency": 3,
+  "FPI | European Commission, FPI - Service for Foreign Policy Instruments": 2,
   "EUSPA | European Union Agency for the Space Programme": 7,
   "JRC | European Commission, DG JRC - Joint Research Centre": 1,
   "EEAS | European External Action Service (EEAS)": 1,
@@ -292,6 +292,124 @@
   "EDA | European Defence Agency": 3
  },
  "exemplos": [
+  {
+   "apiVersion": "2.161",
+   "reference": "1b33e2c2-c732-458d-af36-4a8bb389116aF4Een",
+   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Provision of Nuclear Safety I&C Consultancy, Design and Qualification Services",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Provision of Nuclear Safety I&C Consultancy, Design and Qualification Services",
+   "accessRestriction": false,
+   "checksum": "41754D8616FC3DA808FDA80BF3A8FF578680155CDFFBCD0A703EA38C35B6DF74",
+   "metadata": {
+    "procedureType": [
+     "OPEN"
+    ],
+    "es_SortDate": [
+     "2026-12-18T01:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "description": [
+     "The scope of this Framework Contract will be the provision of services in the field of Instrumentation and Control System Engineering aiming to provide complete design for Nuclear I&C Systems including commissioning and qualification of equipment."
+    ],
+    "language": [
+     "en"
+    ],
+    "title": [
+     "Provision of Nuclear Safety I&C Consultancy, Design and Qualification Services"
+    ],
+    "type": [
+     "0"
+    ],
+    "esST_checksum": [
+     "41754D8616FC3DA808FDA80BF3A8FF578680155CDFFBCD0A703EA38C35B6DF74"
+    ],
+    "cftId": [
+     "1b33e2c2-c732-458d-af36-4a8bb389116a"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "callIdentifier": [
+     "F4E-OMF-2113"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "REFERENCE": [
+     "1b33e2c2-c732-458d-af36-4a8bb389116aF4Een"
+    ],
+    "additionalCpvs": [
+     "[]"
+    ],
+    "identifier": [
+     "1b33e2c2-c732-458d-af36-4a8bb389116a"
+    ],
+    "caName": [
+     "Fusion for Energy(F4E)"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "esDA_FirstIngestDate": [
+     "2026-12-18T12:00:19.274+0100"
+    ],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "deadlineDate": [
+     "2027-03-15T16:00:00.000+0000"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-18T12:00:19.274+0100"
+    ],
+    "closingDate": [
+     "2027-03-15T16:00:00Z"
+    ],
+    "url": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+    ],
+    "lots": [
+     "[]"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-18T12:00:19.270+0100"
+    ],
+    "mainCpv": [
+     "71300000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"71300000\",\"supplementaryCode\":[]}"
+    ],
+    "startDate": [
+     "2026-12-18T01:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Provision of Nuclear Safety I&C Consultancy, Design and Qualification Services. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
+  },
   {
    "apiVersion": "2.161",
    "reference": "b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN",
@@ -652,189 +770,6 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Training of patients and clinical experts to participate in joint work under the HTA Regulation (HTAR Capacity Building Programme 2) ((EU4H/CP-p-26-44/SANTE). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Project Technical Assistance Services to the Clean Hydrogen JU",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Project Technical Assistance Services to the Clean Hydrogen JU",
-   "accessRestriction": false,
-   "checksum": "590560914A147A7A05142ACB5EF77577AF7484D0A3F76ADB6326A83EA83BA006",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-18T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352416"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a83371\",\"sortKey\":\"00005\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Model Declaration on honour_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a83371\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 2 - Model Declaration on honour\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a7eb82\",\"sortKey\":\"00007\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex V to FWC _ Code of Conduct (ID 14066910)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a7eb82\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex V to FWC -  Code of Conduct (ID 14066910)\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a7eb84\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix III FWC - Security Baseline for External Connections- Rules for Contractors and service providers (incl. acceptable use policy)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a7eb84\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Apendix III Security Baseline for External Connections- Rules for Contractors and service providers (incl. acceptable use policy)\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a7eb85\",\"sortKey\":\"00009\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix II  FWC - Security Requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a7eb85\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix II  FWC - Security Requirements\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a7f814\",\"sortKey\":\"00006\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN_Draft_Service_FWC_CLEANH22026OP0023_1_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a7f814\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN Draft Service FWC CLEANH22026OP0023 1\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538b90e02\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"PTA II - Part 2-Technical specifications - Final_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538b90e02\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"PTA II - Part 2-Technical specifications - Final\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538b90e00\",\"sortKey\":\"00004\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6 - FINANCIAL OFFER MODEL - PTA II - locked_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538b90e00\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 6 - FINANCIAL OFFER MODEL - PTA II - locked\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538bf49e1\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_CLEANH22026OP0023_Project Technical Assistance Services (1)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538bf49e1\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN-Invitation to tender CLEANH22026OP0023 Project Technical Assistance Services (1)\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538cd765c\",\"sortKey\":\"00003\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Part 1 Administrative Specifications final_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538cd765c\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Part 1 Administrative Specifications final\"}]}"
-    ],
-    "callIdentifier": [
-     "CLEANH2/2026/OP/0023"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-02-15T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-02-15T16:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-18T05:01:49.617+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "73000000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"73000000\"}"
-    ],
-    "startDate": [
-     "2026-12-18T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-02-16T10:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "The subject of this contract is the provision of services by in-house and extra muros service providers in the form of a (framework) contract for the purchase of services."
-    ],
-    "title": [
-     "Project Technical Assistance Services to the Clean Hydrogen JU"
-    ],
-    "esST_checksum": [
-     "590560914A147A7A05142ACB5EF77577AF7484D0A3F76ADB6326A83EA83BA006"
-    ],
-    "cftId": [
-     "83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Brussels"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "5250000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"881644-2026\",\"246/2026\",\"2026-12-18T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "5250000"
-    ],
-    "caName": [
-     "Project Technical Assistance Services to the Clean Hydrogen JU"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-18T05:01:49.623+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-18T05:01:49.623+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=83f57d7b-d9c8-4a5f-b59b-67f00b897116\"},\"fundingProgramCode\":\"eu-funds\",\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"CLEANH2/2026/OP/0023\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":5250000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Project Technical Assistance Services to the Clean Hydrogen JU\",\"description\":\"The subject of this contract is the provision of services by in-house and extra muros service providers in the form of a (framework) contract for the purchase of services.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-16+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-15+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-05+01:00\",\"endTime\":\"2027-02-05+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"Clean Hydrogen Joint Undertaking\",\"link\":\"https://www.clean-hydrogen.europa.eu\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-18T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Project Technical Assistance Services to the Clean Hydrogen JU. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
   }
  ]
 }
