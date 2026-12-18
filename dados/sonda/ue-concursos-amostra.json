@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-18T07:08:12.672Z",
+ "gerado": "2026-12-18T08:13:03.866Z",
  "tipoUsado": "0",
  "total": 1425,
  "entidades": {
@@ -30,8 +30,8 @@
   "138": 35,
   "European Commission, DG CLIMA - Climate Action": 1,
   "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 5,
-  "European Public Prosecutor’s Office": 3,
   "Clean Hydrogen Joint Undertaking": 2,
+  "European Public Prosecutor’s Office": 3,
   "Fusion for Energy(F4E)": 5,
   "European Commission, DG JRC - Joint Research Centre": 99,
   "European Commission, FPI - Service for Foreign Policy Instruments": 7,
@@ -656,24 +656,24 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN",
+   "reference": "83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "Provision of Interpretation services",
+   "summary": "Project Technical Assistance Services to the Clean Hydrogen JU",
    "weight": 0,
    "groupById": "1",
-   "content": "Provision of Interpretation services",
+   "content": "Project Technical Assistance Services to the Clean Hydrogen JU",
    "accessRestriction": false,
-   "checksum": "A368F3A03110F31EDF5230D7478612F426040052A63D045B2DAB962E92C82501",
+   "checksum": "590560914A147A7A05142ACB5EF77577AF7484D0A3F76ADB6326A83EA83BA006",
    "metadata": {
     "es_SortDate": [
      "2026-12-18T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352400"
+     "47352416"
     ],
     "cftMaxNumberOfLots": [
      "0"
@@ -691,10 +691,10 @@
      "0"
     ],
     "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e5384e6804\",\"sortKey\":\"00002\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender specifications Part 2 Technical Specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e5384e6804\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tender specifications Part 2 Technical Specifications\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e5384e5208\",\"sortKey\":\"00003\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6 - Financial Offer form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e5384e5208\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 6 - Financial Offer form\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e5384e2ef8\",\"sortKey\":\"00015\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 1 - List of documents_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e5384e2ef8\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 1 - List of documents\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836dd84\",\"sortKey\":\"00011\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 3 - Power of attorney_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836dd84\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 3 - Power of attorney\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836ddba\",\"sortKey\":\"00012\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 4 - List of identified subcontractors_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836ddba\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 4 - List of identified subcontractors\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836df19\",\"sortKey\":\"00013\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 5.1 - Commitment letter by an identified subcontractor_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836df19\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 5.1 - Commitment letter by an identified subcontractor\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369d58\",\"sortKey\":\"00004\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Declaration on honour_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369d58\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 2 - Declaration on honour\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e5383e9ff2\",\"sortKey\":\"00001\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender specifications Part 1 Administrative specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e5383e9ff2\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tender specifications Part 1 Administrative specifications\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836dae0\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 5.2 - Commitment letter by an entity on whose capacity is being relied_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836dae0\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 5.2 - Commitment letter by an entity on whose capacity is being relied\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369dbd\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 8 - Interpreters capacity form_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369dbd\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 8 - Interpreters capacity form\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369dbe\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 9 - Project reference template_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369dbe\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 9 - Project reference template\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369dbc\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 7 - Technical tender form_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369dbc\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 7 - Technical tender form\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836ecd5\",\"sortKey\":\"00014\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 10 - Request for Services_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836ecd5\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 10 - Request for Services\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369dc0\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 11- non-disclosure agreement_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369dc0\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 11- non-disclosure agreement\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538d02a1d\",\"sortKey\":\"00005\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Draft Framework Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538d02a1d\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Draft Framework Contract\"}]}"
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a83371\",\"sortKey\":\"00005\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Model Declaration on honour_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a83371\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 2 - Model Declaration on honour\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a7eb82\",\"sortKey\":\"00007\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex V to FWC _ Code of Conduct (ID 14066910)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a7eb82\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex V to FWC -  Code of Conduct (ID 14066910)\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a7eb84\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix III FWC - Security Baseline for External Connections- Rules for Contractors and service providers (incl. acceptable use policy)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a7eb84\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Apendix III Security Baseline for External Connections- Rules for Contractors and service providers (incl. acceptable use policy)\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a7eb85\",\"sortKey\":\"00009\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix II  FWC - Security Requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a7eb85\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix II  FWC - Security Requirements\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538a7f814\",\"sortKey\":\"00006\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN_Draft_Service_FWC_CLEANH22026OP0023_1_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538a7f814\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN Draft Service FWC CLEANH22026OP0023 1\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538b90e02\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"PTA II - Part 2-Technical specifications - Final_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538b90e02\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"PTA II - Part 2-Technical specifications - Final\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538b90e00\",\"sortKey\":\"00004\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6 - FINANCIAL OFFER MODEL - PTA II - locked_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538b90e00\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 6 - FINANCIAL OFFER MODEL - PTA II - locked\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538bf49e1\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_CLEANH22026OP0023_Project Technical Assistance Services (1)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538bf49e1\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN-Invitation to tender CLEANH22026OP0023 Project Technical Assistance Services (1)\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538cd765c\",\"sortKey\":\"00003\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Part 1 Administrative Specifications final_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538a7d53c\",\"attachmentID\":\"090166e538cd765c\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Part 1 Administrative Specifications final\"}]}"
     ],
     "callIdentifier": [
-     "EPPO/2026/OP/0020"
+     "CLEANH2/2026/OP/0023"
     ],
     "cftSubmissionsAllowed": [
      "true"
@@ -705,7 +705,7 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+     "83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
     ],
     "es_ContentType": [
      "text/plain"
@@ -719,27 +719,27 @@
      "true"
     ],
     "deadlineDate": [
-     "2027-02-25T17:00:59.000+0000"
+     "2027-02-15T16:00:59.000+0000"
     ],
     "cftCorrigendaList": [],
     "closingDate": [
-     "2027-02-25T17:00:59Z"
+     "2027-02-15T16:00:59Z"
     ],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
     ],
     "esDA_QueueDate": [
-     "2026-12-18T05:01:49.062+0100"
+     "2026-12-18T05:01:49.617+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "79540000"
+     "73000000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"79540000\"}"
+     "{\"mainCode\":\"73000000\"}"
     ],
     "startDate": [
      "2026-12-18T00:00:00.000+0000"
@@ -751,39 +751,39 @@
      "47396220"
     ],
     "updateDate": [
-     "2027-02-26T14:30:00.000+0000"
+     "2027-02-16T10:00:00.000+0000"
     ],
     "sortStatus": [
      "1"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "Provision of Interpretation services"
+     "The subject of this contract is the provision of services by in-house and extra muros service providers in the form of a (framework) contract for the purchase of services."
     ],
     "title": [
-     "Provision of Interpretation services"
+     "Project Technical Assistance Services to the Clean Hydrogen JU"
     ],
     "esST_checksum": [
-     "A368F3A03110F31EDF5230D7478612F426040052A63D045B2DAB962E92C82501"
+     "590560914A147A7A05142ACB5EF77577AF7484D0A3F76ADB6326A83EA83BA006"
     ],
     "cftId": [
-     "e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+     "83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+     "83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Luxembourg"
+     "Europe/Brussels"
     ],
     "cftEstimatedTotalProcedureValue": [
-     "400000   EUR"
+     "5250000   EUR"
     ],
     "cftContractNoticeLink": [
-     "[\"880896-2026\",\"246/2026\",\"2026-12-18T00:00:00\"]"
+     "[\"881644-2026\",\"246/2026\",\"2026-12-18T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
@@ -795,34 +795,34 @@
      "31095498"
     ],
     "cftEstimatedOverallContractAmount": [
-     "400000"
+     "5250000"
     ],
     "caName": [
-     "Provision of Interpretation services"
+     "Project Technical Assistance Services to the Clean Hydrogen JU"
     ],
     "cftPlannedDate": [],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-18T05:01:49.069+0100"
+     "2026-12-18T05:01:49.623+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-18T05:01:49.069+0100"
+     "2026-12-18T05:01:49.623+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=e29b7a65-d52e-4c95-80e3-bbe37141e5b9\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EPPO/2026/OP/0020\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79540000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":400000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of Interpretation services\",\"description\":\"Provision of Interpretation services\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-26+01:00\",\"occurrenceTime\":\"14:30:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-25+01:00\",\"endTime\":\"17:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-17+01:00\",\"endTime\":\"2027-02-17+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=83f57d7b-d9c8-4a5f-b59b-67f00b897116\"},\"fundingProgramCode\":\"eu-funds\",\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"CLEANH2/2026/OP/0023\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":5250000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Project Technical Assistance Services to the Clean Hydrogen JU\",\"description\":\"The subject of this contract is the provision of services by in-house and extra muros service providers in the form of a (framework) contract for the purchase of services.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-16+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-15+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-05+01:00\",\"endTime\":\"2027-02-05+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
     ],
     "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
     "geographicalZone": [],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Public Prosecutor’s Office\",\"link\":\"https://www.eppo.europa.eu/en\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"Clean Hydrogen Joint Undertaking\",\"link\":\"https://www.clean-hydrogen.europa.eu\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
@@ -835,7 +835,7 @@
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Provision of Interpretation services. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+   "citation": "Project Technical Assistance Services to the Clean Hydrogen JU. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83f57d7b-d9c8-4a5f-b59b-67f00b897116-CN"
   }
  ]
 }
