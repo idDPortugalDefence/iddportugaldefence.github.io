@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-18T03:53:57.029Z",
+ "gerado": "2026-12-18T04:54:48.507Z",
  "tipoUsado": "0",
- "total": 1421,
+ "total": 1425,
  "entidades": {
   "15": 3,
   "31": 9,
@@ -28,6 +28,10 @@
   "109": 1,
   "127": 2,
   "138": 35,
+  "European Commission, DG CLIMA - Climate Action": 1,
+  "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 5,
+  "European Public Prosecutor’s Office": 3,
+  "Clean Hydrogen Joint Undertaking": 2,
   "Fusion for Energy(F4E)": 5,
   "European Commission, DG JRC - Joint Research Centre": 99,
   "European Maritime Safety Agency": 4,
@@ -51,7 +55,6 @@
   "Single Resolution Board (SRB)": 1,
   "European Union Agency For Law Enforcement Training": 5,
   "European Medicines Agency, MED - European Medicines Agency": 5,
-  "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 4,
   "Central Finance and Contracts Unit on behalf of Government of Turkey": 1,
   "European Union Agency for Cybersecurity (ENISA)": 3,
   "Directorate General of Foreign Relations and European Union in the Ministry of Labour and Social Sec": 1,
@@ -96,7 +99,6 @@
   "European Labour Authority (ELA)": 5,
   "Ministry of Finance": 1,
   "European Commission, DG REGIO - Regional and Urban Policy": 6,
-  "Clean Hydrogen Joint Undertaking": 1,
   "Commission européenne, MENA.A.1 - Morocco, Algeria, Tunisia and Libya": 2,
   "European Chemicals Agency": 6,
   "General Directorate of European Union and Foreign Relations, Ministry of Environment Urbanization an": 2,
@@ -123,7 +125,6 @@
   "Committee of the Regions of the European Union": 1,
   "European Commission, DG ESTAT - Eurostat": 1,
   "Court of Justice of the European Union": 1,
-  "European Public Prosecutor’s Office": 2,
   "Agence Exécutive du Conseil Européen de la Recherche": 1,
   "Agence de Développement de l'Enseignement Technique (ADET)": 1,
   "European Commission, DG GROW - Internal Market, Industry, Entrepreneurship and SMEs": 3,
@@ -294,328 +295,24 @@
  "exemplos": [
   {
    "apiVersion": "2.161",
-   "reference": "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2F4Een",
-   "url": "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E",
+   "reference": "b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN",
    "contentType": "text/plain",
    "language": "en",
    "databaseLabel": "SEDIA",
    "database": "SEDIA",
-   "summary": "On site support activities and supply of Test Coils",
+   "summary": "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE",
    "weight": 0,
    "groupById": "1",
-   "content": "On site support activities and supply of Test Coils",
+   "content": "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE",
    "accessRestriction": false,
-   "checksum": "B6F8856A88E2D3D35C9C7A0BBDE2624250E39684F481A68960D9175E11EF1639",
-   "metadata": {
-    "procedureType": [
-     "NEGOTIATED_COMPETITIVE"
-    ],
-    "es_SortDate": [
-     "2026-12-17T01:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "contractType": [
-     "31095499"
-    ],
-    "description": [
-     "The scope of this procurement is to: \n- provide on site activities on the ITER magnets including support to preservation, preventive maintenance, cold testing and assembly\n- manufacturing of tests coils."
-    ],
-    "language": [
-     "en"
-    ],
-    "title": [
-     "On site support activities and supply of Test Coils"
-    ],
-    "type": [
-     "0"
-    ],
-    "esST_checksum": [
-     "B6F8856A88E2D3D35C9C7A0BBDE2624250E39684F481A68960D9175E11EF1639"
-    ],
-    "cftId": [
-     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "callIdentifier": [
-     "F4E-OMF-2074"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "REFERENCE": [
-     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2F4Een"
-    ],
-    "additionalCpvs": [
-     "[]"
-    ],
-    "identifier": [
-     "d9d0fac5-07bb-4d5e-85e2-04ab73bc23b2"
-    ],
-    "caName": [
-     "Fusion for Energy(F4E)"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "esDA_FirstIngestDate": [
-     "2026-11-12T08:54:17.991+0100"
-    ],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "deadlineDate": [
-     "2027-01-18T16:00:00.000+0000"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-17T12:00:17.670+0100"
-    ],
-    "closingDate": [
-     "2027-01-18T16:00:00Z"
-    ],
-    "url": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-    ],
-    "lots": [
-     "[]"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-17T12:00:17.665+0100"
-    ],
-    "mainCpv": [
-     "31630000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"31630000\",\"supplementaryCode\":[]}"
-    ],
-    "startDate": [
-     "2026-12-17T01:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "On site support activities and supply of Test Coils. Available at: https://eu.eu-supply.com/ctm/supplier/publictenders?B=F4E"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "55278ebe-d701-48f4-b20a-806b86d57759-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/55278ebe-d701-48f4-b20a-806b86d57759-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Lease, Rent, and Hire Purchase of Instrumentation for Electrical Measurements",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Lease, Rent, and Hire Purchase of Instrumentation for Electrical Measurements",
-   "accessRestriction": false,
-   "checksum": "B06374D8C7D7DC72589F9439C59160C990FA7E33345C85B2B50B1185FF92B9BE",
+   "checksum": "9F8AF7036BC5F23CFA955920AEB10B743EF5B94B25AA8F6ACDD305EB9A45EDEF",
    "metadata": {
     "es_SortDate": [
-     "2026-12-17T00:00:00.000+0000"
+     "2026-12-18T00:00:00.000+0000"
     ],
     "cftPartyLegalEntityId": [
-     "47352548"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095499"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538aed78e\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"01. Invitation letter_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538aed78e\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"01. Invitation letter\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538c48173\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"08. Annex V_Procedure_to_introduce_goods_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538c48173\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"08. Annex V Procedure to introduce goods\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538c46f93\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"02.TENDER_SPECIFICATIONS_PART 1 Administrative_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538c46f93\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"02.TENDER SPECIFICATIONS PART 1 Administrative\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538c45adb\",\"sortKey\":\"00005\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"05. Draft framework contrac_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538c45adb\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"05. Draft framework contrac\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538aed34c\",\"sortKey\":\"00009\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"09. Annex VI VAT shares _V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538aed34c\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"09. Annex VI VAT shares\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538aed790\",\"sortKey\":\"00004\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"04. TENDER_SPECIFICATIONS_PART 2 Technical_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538aed790\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"04. TENDER SPECIFICATIONS PART 2 Technical\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538aee0a5\",\"sortKey\":\"00006\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"06. Financial offer (Rental_Rates_Template_v10_locked)_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538aee0a5\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"06. Financial offer (Rental Rates Template v10 locked)\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538aee118\",\"sortKey\":\"00003\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"03. Declaration-of-honour-EC-JRCIPR2026OP3268_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538aee118\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"03. Declaration-of-honour-EC-JRCIPR2026OP3268\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538aee11b\",\"sortKey\":\"00007\",\"documentType\":\"Draft contract annex\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"07. Annex IV - Certificate of conformity_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538aed70e\",\"attachmentID\":\"090166e538aee11b\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"07. Annex IV - Certificate of conformity\",\"languageCode\":\"EN\"}]}"
-    ],
-    "callIdentifier": [
-     "EC-JRC/IPR/2026/OP/3268"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "55278ebe-d701-48f4-b20a-806b86d57759-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-02-04T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [
-     "2027-02-04T16:00:59Z"
-    ],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/55278ebe-d701-48f4-b20a-806b86d57759-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-17T05:02:02.117+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "31682210",
-     "31600000",
-     "38000000",
-     "50433000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"38000000\"}"
-    ],
-    "startDate": [
-     "2026-12-17T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396220"
-    ],
-    "updateDate": [
-     "2027-02-05T10:00:00.000+0000"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Establishment of a multi-annual framework contract for the leasing, rental or hire purchase, with or without option to buy, of new and used electrical measurement equipment, particularly radio frequency and microwave test and measurement equipment. This contract is required for mitigation of project-management risks such as: 1) the need for specialised equipment for short- or fixed-duration projects; 2) asset downtime from failure, repair, or calibration; 3) increased needs for test and measurement capacity."
-    ],
-    "title": [
-     "Lease, Rent, and Hire Purchase of Instrumentation for Electrical Measurements"
-    ],
-    "esST_checksum": [
-     "B06374D8C7D7DC72589F9439C59160C990FA7E33345C85B2B50B1185FF92B9BE"
-    ],
-    "cftId": [
-     "55278ebe-d701-48f4-b20a-806b86d57759-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "55278ebe-d701-48f4-b20a-806b86d57759-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Rome"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "4000000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"878453-2026\",\"245/2026\",\"2026-12-17T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095499"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "4000000"
-    ],
-    "caName": [
-     "Lease, Rent, and Hire Purchase of Instrumentation for Electrical Measurements"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-17T05:02:02.122+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-17T05:02:02.122+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/55278ebe-d701-48f4-b20a-806b86d57759-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=55278ebe-d701-48f4-b20a-806b86d57759\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-05+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-04+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-27+01:00\",\"endTime\":\"2027-01-27+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-JRC/IPR/2026/OP/3268\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"38000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":4000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"supplies\",\"name\":\"Lease, Rent, and Hire Purchase of Instrumentation for Electrical Measurements\",\"description\":\"Establishment of a multi-annual framework contract for the leasing, rental or hire purchase, with or without option to buy, of new and used electrical measurement equipment, particularly radio frequency and microwave test and measurement equipment. This contract is required for mitigation of project-management risks such as: 1) the need for specialised equipment for short- or fixed-duration projects; 2) asset downtime from failure, repair, or calibration; 3) increased needs for test and measurement capacity.\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 24 (twenty-four)     months, renewable 1 (one) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"50433000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"31600000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"31682210\",\"itemClassificationCodeListName\":\"cpv\"}]},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, DG JRC - Joint Research Centre\",\"link\":\"https://ec.europa.eu/jrc/\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-17T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Lease, Rent, and Hire Purchase of Instrumentation for Electrical Measurements. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/55278ebe-d701-48f4-b20a-806b86d57759-CN"
-  },
-  {
-   "apiVersion": "2.161",
-   "reference": "57574540-e14e-4761-8677-2de53bc77c21-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Study on Seafarers' Career Mobility",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Study on Seafarers' Career Mobility",
-   "accessRestriction": false,
-   "checksum": "47BA24CB463AD3001311EC84E68EF8E84E49A6A0B178A60D4C5DB7DA5A7BCAF8",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-17T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352430"
+     "47352496"
     ],
     "cftMaxNumberOfLots": [
      "0"
@@ -633,10 +330,10 @@
      "0"
     ],
     "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538b8e20a\",\"sortKey\":\"00003\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Service Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538b89813\",\"attachmentID\":\"090166e538b8e20a\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Service Contract\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538b8edd1\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to tender (request for offer)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Invitation to tender_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538b89813\",\"attachmentID\":\"090166e538b8edd1\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Invitation to tender\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538b8e20c\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender Specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538b89813\",\"attachmentID\":\"090166e538b8e20c\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tender Specifications\"},{\"considerChangedUntilDate\":\"2026-12-31T00:00:00\",\"documentPublicationID\":\"090166e538b8e20b\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tenderer Checklist_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538b89813\",\"attachmentID\":\"090166e538b8e20b\",\"publicationDate\":\"2026-12-17T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tenderer Checklist\"}]}"
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538e21216\",\"sortKey\":\"00002\",\"documentType\":\"Tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN_TENDER_SPECIFICATIONS_EC-CLIMA2026OP0119_Legal support for enlargement FINALv2_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538e209c1\",\"attachmentID\":\"090166e538e21216\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tender specifications\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538e238e3\",\"sortKey\":\"00004\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538e209c1\",\"attachmentID\":\"090166e538e238e3\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 2 - Declaration on Honour on exclusion and selection criteria\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538e20abc\",\"sortKey\":\"00003\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN_Direct_Service_Contract_EC-CLIMA2026OP0119_FINAL_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538e209c1\",\"attachmentID\":\"090166e538e20abc\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Draft contract\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538e23c95\",\"sortKey\":\"00005\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538e209c1\",\"attachmentID\":\"090166e538e23c95\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 6 - Financial tender form\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538e208e5\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_EC-CLIMA2026OP0119_Legal support for enlargement_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538e209c1\",\"attachmentID\":\"090166e538e208e5\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Invitation\"}]}"
     ],
     "callIdentifier": [
-     "EMSA/2026/OP/0033"
+     "EC-CLIMA/2026/OP/0119"
     ],
     "cftSubmissionsAllowed": [
      "true"
@@ -647,7 +344,7 @@
     "frameworkProgramme": [],
     "cftPublicationDisplayStatus": [],
     "identifier": [
-     "57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN"
     ],
     "es_ContentType": [
      "text/plain"
@@ -661,30 +358,30 @@
      "true"
     ],
     "deadlineDate": [
-     "2027-01-28T16:00:59.000+0000"
+     "2027-01-29T16:00:59.000+0000"
     ],
     "cftCorrigendaList": [],
     "closingDate": [
-     "2027-01-28T16:00:59Z"
+     "2027-01-29T16:00:59Z"
     ],
     "es_Combine": [
      "1"
     ],
     "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN"
     ],
     "esDA_QueueDate": [
-     "2026-12-17T05:02:28.893+0100"
+     "2026-12-18T05:01:37.250+0100"
     ],
     "programmeDivisionProspect": [],
     "mainCpv": [
-     "73200000"
+     "90000000"
     ],
     "mainCpvCode": [
-     "{\"mainCode\":\"73200000\"}"
+     "{\"mainCode\":\"90000000\"}"
     ],
     "startDate": [
-     "2026-12-17T00:00:00.000+0000"
+     "2026-12-18T00:00:00.000+0000"
     ],
     "status": [
      "31094502"
@@ -693,39 +390,39 @@
      "47396220"
     ],
     "updateDate": [
-     "2027-02-01T10:00:00.000+0000"
+     "2027-02-01T11:00:00.000+0000"
     ],
     "sortStatus": [
      "1"
     ],
     "conditionOfParticipation": [],
     "description": [
-     "The contract aims at identifying through data analysis, the factors that contribute to merchant marine officers’ careers’ mobility both at sea and between sea and shore positions. In order to acquire the necessary data, cohorts of maritime graduates in selected EU countries since 1990 would need to be identified to understand the reasons/factors underpinning the career decisions taken by them over the years. The results should provide robust evidence indicating factors that are key to a successful maritime career, potentially ranging from candidate profiles conducive to a maritime career and the effectiveness of available training and education, to labour and social conditions on offer and human resource management dynamics of the maritime labour market. This should facilitate further understanding of how the modern maritime labour market operates, instigate potential changes in current education and training programmes, and enrich human resource management practices in the maritime industry, thus facilitating more effective and targeted initiatives by policy makers to promote careers at sea."
+     "Enlargement is a priority for the European Union. It is a geostrategic investment in peace, security, stability and prosperity. At the same time, it remains a fully merit-based process, where progress is dependent on the level of preparedness and the ability of the candidate countries to meet the accession criteria, including the ability to effectively implement the entire body of existing EU laws known as the EU acquis communautaire, by the time of accession. \nEU climate legislation is covered by Chapter 27 of the acquis. A considerable amount of legal approximation is required to align the national systems of the candidate countries with the body of EU legislation under this chapter. \nCandidate countries need to progressively align with the EU climate acquis – the assessment under Chapter 27 is not limited to adopting legislation , as countries also need to put in place administrative capacity, credible planning, financing and enforcement. \nA central need is alignment with the objectives of the European Climate Law, including the long-term climate neutrality 2050 target and the intermediate 2040 framework. Another major need is gradual integration into the EU’s wider “Fit for 55” architecture. This includes readiness for implementing carbon pricing and emissions trading, stronger rules on renewable energy, energy efficiency and land use, and coherence with industrial, transport and fiscal policies. Countries also need institutions capable of managing state aid rules, public investment and social fairness aspects of the transition, especially where coal, heavy industry or energy poverty remain significant. Climate alignment increasingly interacts with other accession chapters, notably energy, transport, environment, agriculture and competition.\nThe present contract should cover all the candidate countries under the EU enlargement process, with strong priority given to the countries that are most advanced   - Montenegro, Albania, Republic of Moldova, Ukraine, Serbia and North Macedonia.\nThe objectives of the contract are as follows:\nTo support the European Commission in its task to establish whether the candidate countries have made sufficient progress as required under the accession process. This includes inter alia assessing:\na)\twhether the candidate countries have  fully and properly transposed the EU climate acquis into national law by the accession date, and that the national measures for their application are fully in place. \nb)\twhether the candidate countries are able to apply the afore-mentioned  measures. \nThis encompasses legal and technical assessments of candidate countries’ compliance with the EU climate acquis.\nThe specific objectives of the contract are as follows:\n(i)\tDrafting of legal assessments (hereinafter ‘conformity studies’) analysing the level of conformity and/or application of national measures in relation to specific climate legislation. The Commission will use these studies as supporting information in its function to assess whether the climate-specific legislation under the EU environmental acquis is fully and correctly transposed in the candidate countries. The volume and subject matter of the legislation involved depends on what candidate countries are able to put forward.\n(ii)\tAssessment of candidate countries’ level of preparedness to comply with the applicable European Union climate legislation and/or linked to any transitional period requests in the EU accession process. Such technical assessments may include scientific and legal information on the proposed introduction of regulatory measures pre-accession, assessment of justification for the additional time requested under Chapter 27 accession negotiations for the implementation of climate acquis (transitional arrangements), submitted by the candidate countries in the form of the Directive/Regulation Specific Implementation Plans (DSIP/RSIPs), and additional supporting documents, such as implementation questionnaires."
     ],
     "title": [
-     "Study on Seafarers' Career Mobility"
+     "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE"
     ],
     "esST_checksum": [
-     "47BA24CB463AD3001311EC84E68EF8E84E49A6A0B178A60D4C5DB7DA5A7BCAF8"
+     "9F8AF7036BC5F23CFA955920AEB10B743EF5B94B25AA8F6ACDD305EB9A45EDEF"
     ],
     "cftId": [
-     "57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN"
     ],
     "esST_FileName": [
      "file.txt"
     ],
     "REFERENCE": [
-     "57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN"
     ],
     "cftTendersMayBeSubmitted": [],
     "cftTimezone": [
-     "Europe/Lisbon"
+     "Europe/Brussels"
     ],
     "cftEstimatedTotalProcedureValue": [
-     "300000   EUR"
+     "200000   EUR"
     ],
     "cftContractNoticeLink": [
-     "[\"876175-2026\",\"245/2026\",\"2026-12-17T00:00:00\"]"
+     "[\"883021-2026\",\"246/2026\",\"2026-12-18T00:00:00\"]"
     ],
     "cftRepublish": [
      "true"
@@ -737,38 +434,38 @@
      "31095498"
     ],
     "cftEstimatedOverallContractAmount": [
-     "300000"
+     "200000"
     ],
     "caName": [
-     "Study on Seafarers' Career Mobility"
+     "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE"
     ],
     "cftPlannedDate": [],
     "cftPublishedPinReference": [],
     "esDA_FirstIngestDate": [
-     "2026-12-17T05:02:28.898+0100"
+     "2026-12-18T05:01:37.256+0100"
     ],
     "esDA_IngestDate": [
-     "2026-12-17T05:02:28.898+0100"
+     "2026-12-18T05:01:37.256+0100"
     ],
     "cftInterinstitutional": [],
     "cftQuestionsAnswersAllowed": [
      "true"
     ],
     "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN"
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN"
     ],
     "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"documentStatusCode\":\"official\",\"documentStatusCodelistName\":\"document-status\",\"languageID\":\"ENG\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=57574540-e14e-4761-8677-2de53bc77c21\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/5\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-01+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-28+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-20+00:00\",\"endTime\":\"2027-01-20+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EMSA/2026/OP/0033\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73200000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":300000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":19},\"procurementTypeCode\":\"services\",\"name\":\"Study on Seafarers' Career Mobility\",\"description\":\"The contract aims at identifying through data analysis, the factors that contribute to merchant marine officers\\u2019 careers\\u2019 mobility both at sea and between sea and shore positions. In order to acquire the necessary data, cohorts of maritime graduates in selected EU countries since 1990 would need to be identified to understand the reasons/factors underpinning the career decisions taken by them over the years. The results should provide robust evidence indicating factors that are key to a successful maritime career, potentially ranging from candidate profiles conducive to a maritime career and the effectiveness of available training and education, to labour and social conditions on offer and human resource management dynamics of the maritime labour market. This should facilitate further understanding of how the modern maritime labour market operates, instigate potential changes in current education and training programmes, and enrich human resource management practices in the maritime industry, thus facilitating more effective and targeted initiatives by policy makers to promote careers at sea.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"9\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/b\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-CLIMA/2026/OP/0119\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"90000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":200000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":12},\"procurementTypeCode\":\"services\",\"name\":\"LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE\",\"description\":\"Enlargement is a priority for the European Union. It is a geostrategic investment in peace, security, stability and prosperity. At the same time, it remains a fully merit-based process, where progress is dependent on the level of preparedness and the ability of the candidate countries to meet the accession criteria, including the ability to effectively implement the entire body of existing EU laws known as the EU acquis communautaire, by the time of accession. \\nEU climate legislation is covered by Chapter 27 of the acquis. A considerable amount of legal approximation is required to align the national systems of the candidate countries with the body of EU legislation under this chapter. \\nCandidate countries need to progressively align with the EU climate acquis \\u2013 the assessment under Chapter 27 is not limited to adopting legislation , as countries also need to put in place administrative capacity, credible planning, financing and enforcement. \\nA central need is alignment with the objectives of the European Climate Law, including the long-term climate neutrality 2050 target and the intermediate 2040 framework. Another major need is gradual integration into the EU\\u2019s wider \\u201cFit for 55\\u201d architecture. This includes readiness for implementing carbon pricing and emissions trading, stronger rules on renewable energy, energy efficiency and land use, and coherence with industrial, transport and fiscal policies. Countries also need institutions capable of managing state aid rules, public investment and social fairness aspects of the transition, especially where coal, heavy industry or energy poverty remain significant. Climate alignment increasingly interacts with other accession chapters, notably energy, transport, environment, agriculture and competition.\\nThe present contract should cover all the candidate countries under the EU enlargement process, with strong priority given to the countries that are most advanced   - Montenegro, Albania, Republic of Moldova, Ukraine, Serbia and North Macedonia.\\nThe objectives of the contract are as follows:\\nTo support the European Commission in its task to establish whether the candidate countries have made sufficient progress as required under the accession process. This includes inter alia assessing:\\na)\\twhether the candidate countries have  fully and properly transposed the EU climate acquis into national law by the accession date, and that the national measures for their application are fully in place. \\nb)\\twhether the candidate countries are able to apply the afore-mentioned  measures. \\nThis encompasses legal and technical assessments of candidate countries\\u2019 compliance with the EU climate acquis.\\nThe specific objectives of the contract are as follows:\\n(i)\\tDrafting of legal assessments (hereinafter \\u2018conformity studies\\u2019) analysing the level of conformity and/or application of national measures in relation to specific climate legislation. The Commission will use these studies as supporting information in its function to assess whether the climate-specific legislation under the EU environmental acquis is fully and correctly transposed in the candidate countries. The volume and subject matter of the legislation involved depends on what candidate countries are able to put forward.\\n(ii)\\tAssessment of candidate countries\\u2019 level of preparedness to comply with the applicable European Union climate legislation and/or linked to any transitional period requests in the EU accession process. Such technical assessments may include scientific and legal information on the proposed introduction of regulatory measures pre-accession, assessment of justification for the additional time requested under Chapter 27 accession negotiations for the implementation of climate acquis (transitional arrangements), submitted by the candidate countries in the form of the Directive/Regulation Specific Implementation Plans (DSIP/RSIPs), and additional supporting documents, such as implementation questionnaires.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/b\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-01+01:00\",\"occurrenceTime\":\"11:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-01-29+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-21+01:00\",\"endTime\":\"2027-01-21+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
     ],
     "cftEXARegistrationDeadline": [],
     "indicativeLaunch": [],
     "geographicalZone": [],
     "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Maritime Safety Agency\",\"link\":\"https://www.emsa.europa.eu/\",\"isLeadAuthority\":true}]"
+     "[{\"name\":\"European Commission, DG CLIMA - Climate Action\",\"link\":\"https://ec.europa.eu/info/departments/climate-action_en\",\"isLeadAuthority\":true}]"
     ],
     "cftBuyerProfileUrl": [],
     "cftPublicationDateEForm": [
-     "2026-12-17T00:00:00"
+     "2026-12-18T00:00:00"
     ],
     "cftEstimatedOverallContractCurrency": [
      "EUR"
@@ -777,7 +474,368 @@
    "enrichedMetadata": {},
    "children": [],
    "highlightedFragments": [],
-   "citation": "Study on Seafarers' Career Mobility. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/57574540-e14e-4761-8677-2de53bc77c21-CN"
+   "citation": "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Training of patients and clinical experts to participate in joint work under the HTA Regulation (HTAR Capacity Building Programme 2) ((EU4H/CP-p-26-44/SANTE)",
+   "weight": 0,
+   "groupById": "2",
+   "content": "Training of patients and clinical experts to participate in joint work under the HTA Regulation (HTAR Capacity Building Programme 2) ((EU4H/CP-p-26-44/SANTE)",
+   "accessRestriction": false,
+   "checksum": "37C74A3DFF46A1929FCEB9A8566633B6C548AB6666F660F96E1B9233D5B42DF0",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-18T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352360"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{}"
+    ],
+    "callIdentifier": [
+     "HADEA/2027/OP/0002-PIN"
+    ],
+    "cftSubmissionsAllowed": [
+     "false"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [],
+    "cftCorrigendaList": [],
+    "closingDate": [],
+    "es_Combine": [
+     "2"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-18T05:01:32.500+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "80521000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"80521000\"}"
+    ],
+    "startDate": [
+     "2026-12-18T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094501"
+    ],
+    "procedureType": [
+     "47396222"
+    ],
+    "sortStatus": [
+     "2"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The action supports the implementation of the HTA Regulation through training activities. This project specifically targets the involvement in joint work under the HTAR of patients (and their carers) and clinical experts. It builds up on a previous project that target the involvement in joint work under the HTAR of assessors and co-assessors.\n\nRegulation (EU) 2021/2282 of the European Parliament and of the Council of 15 December 2021 on health technology assessment (‘the HTA Regulation’) applies since 12 January 2025, starting with medicinal products for the treatment of cancer and advanced therapy\nmedicinal products. From 2026, a selection of high-risk medical devices and in-vitro diagnostic medical devices are also subject to the joint work. The rules will be extended to orphan medicinal products in January 2028 and will, as of 2030, cover all new medicinal products.\n\nPatient training programmes were made available under the EU4Health Programme in 2022 as grants (action HS-g-22-20.01/20.02) and ended in 2025. As the HTA Regulation is now in application and sees its scope expanding, there is a need to adapt and boost the training of patients for their involvement in JCAs and JSCs. Training has not yet been provided for clinical experts, and it is paramount that appropriate training is made available for them to participate in the joint work. \n\nThis action implements the EU4Health Programme’s general objective of strengthening health systems (Article 3, point (d), of Regulation (EU) 2021/522) through the specific objectives defined in Article 4, points (c), (g) and (i), of Regulation (EU) 2021/522."
+    ],
+    "title": [
+     "Training of patients and clinical experts to participate in joint work under the HTA Regulation (HTAR Capacity Building Programme 2) ((EU4H/CP-p-26-44/SANTE)"
+    ],
+    "esST_checksum": [
+     "37C74A3DFF46A1929FCEB9A8566633B6C548AB6666F660F96E1B9233D5B42DF0"
+    ],
+    "cftId": [
+     "4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Brussels"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "1000000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"883335-2026\",\"246/2026\",\"2026-12-18T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "1000000"
+    ],
+    "caName": [
+     "Training of patients and clinical experts to participate in joint work under the HTA Regulation (HTAR Capacity Building Programme 2) ((EU4H/CP-p-26-44/SANTE)"
+    ],
+    "cftPlannedDate": [
+     "29/01/2027"
+    ],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-18T05:01:32.506+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-18T05:01:32.506+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"80521000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":1000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":24},\"procurementTypeCode\":\"services\",\"name\":\"Training of patients and clinical experts to participate in joint work under the HTA Regulation (HTAR Capacity Building Programme 2) ((EU4H/CP-p-26-44/SANTE)\",\"description\":\"The action supports the implementation of the HTA Regulation through training activities. This project specifically targets the involvement in joint work under the HTAR of patients (and their carers) and clinical experts. It builds up on a previous project that target the involvement in joint work under the HTAR of assessors and co-assessors.\\n\\nRegulation (EU) 2021/2282 of the European Parliament and of the Council of 15 December 2021 on health technology assessment (\\u2018the HTA Regulation\\u2019) applies since 12 January 2025, starting with medicinal products for the treatment of cancer and advanced therapy\\nmedicinal products. From 2026, a selection of high-risk medical devices and in-vitro diagnostic medical devices are also subject to the joint work. The rules will be extended to orphan medicinal products in January 2028 and will, as of 2030, cover all new medicinal products.\\n\\nPatient training programmes were made available under the EU4Health Programme in 2022 as grants (action HS-g-22-20.01/20.02) and ended in 2025. As the HTA Regulation is now in application and sees its scope expanding, there is a need to adapt and boost the training of patients for their involvement in JCAs and JSCs. Training has not yet been provided for clinical experts, and it is paramount that appropriate training is made available for them to participate in the joint work. \\n\\nThis action implements the EU4Health Programme\\u2019s general objective of strengthening health systems (Article 3, point (d), of Regulation (EU) 2021/522) through the specific objectives defined in Article 4, points (c), (g) and (i), of Regulation (EU) 2021/522.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency\",\"link\":\"https://hadea.ec.europa.eu\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-18T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Training of patients and clinical experts to participate in joint work under the HTA Regulation (HTAR Capacity Building Programme 2) ((EU4H/CP-p-26-44/SANTE). Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4e31e597-9eda-495e-b463-62a71f0dd0ef-PIN"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Provision of Interpretation services",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Provision of Interpretation services",
+   "accessRestriction": false,
+   "checksum": "A368F3A03110F31EDF5230D7478612F426040052A63D045B2DAB962E92C82501",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-18T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352400"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e5384e6804\",\"sortKey\":\"00002\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender specifications Part 2 Technical Specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e5384e6804\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tender specifications Part 2 Technical Specifications\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e5384e5208\",\"sortKey\":\"00003\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 6 - Financial Offer form_V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e5384e5208\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 6 - Financial Offer form\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e5384e2ef8\",\"sortKey\":\"00015\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 1 - List of documents_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e5384e2ef8\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 1 - List of documents\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836dd84\",\"sortKey\":\"00011\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 3 - Power of attorney_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836dd84\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 3 - Power of attorney\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836ddba\",\"sortKey\":\"00012\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 4 - List of identified subcontractors_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836ddba\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 4 - List of identified subcontractors\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836df19\",\"sortKey\":\"00013\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 5.1 - Commitment letter by an identified subcontractor_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836df19\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 5.1 - Commitment letter by an identified subcontractor\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369d58\",\"sortKey\":\"00004\",\"documentType\":\"Declaration on honour (tender)\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 2 - Declaration on honour_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369d58\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 2 - Declaration on honour\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e5383e9ff2\",\"sortKey\":\"00001\",\"documentType\":\"Tender specifications - adm. part\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Tender specifications Part 1 Administrative specifications_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e5383e9ff2\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Tender specifications Part 1 Administrative specifications\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836dae0\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 5.2 - Commitment letter by an entity on whose capacity is being relied_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836dae0\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 5.2 - Commitment letter by an entity on whose capacity is being relied\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369dbd\",\"sortKey\":\"00007\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 8 - Interpreters capacity form_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369dbd\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 8 - Interpreters capacity form\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369dbe\",\"sortKey\":\"00008\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 9 - Project reference template_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369dbe\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 9 - Project reference template\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369dbc\",\"sortKey\":\"00006\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 7 - Technical tender form_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369dbc\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 7 - Technical tender form\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e53836ecd5\",\"sortKey\":\"00014\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 10 - Request for Services_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e53836ecd5\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 10 - Request for Services\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538369dc0\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annex 11- non-disclosure agreement_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538369dc0\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annex 11- non-disclosure agreement\"},{\"considerChangedUntilDate\":\"2027-01-01T00:00:00\",\"documentPublicationID\":\"090166e538d02a1d\",\"sortKey\":\"00005\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Draft Framework Contract_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538360ad8\",\"attachmentID\":\"090166e538d02a1d\",\"publicationDate\":\"2026-12-18T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Draft Framework Contract\"}]}"
+    ],
+    "callIdentifier": [
+     "EPPO/2026/OP/0020"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-02-25T17:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-02-25T17:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-18T05:01:49.062+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "79540000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"79540000\"}"
+    ],
+    "startDate": [
+     "2026-12-18T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-02-26T14:30:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "Provision of Interpretation services"
+    ],
+    "title": [
+     "Provision of Interpretation services"
+    ],
+    "esST_checksum": [
+     "A368F3A03110F31EDF5230D7478612F426040052A63D045B2DAB962E92C82501"
+    ],
+    "cftId": [
+     "e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Luxembourg"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "400000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"880896-2026\",\"246/2026\",\"2026-12-18T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "400000"
+    ],
+    "caName": [
+     "Provision of Interpretation services"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-18T05:01:49.069+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-18T05:01:49.069+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"6\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e\",\"documentStatusCode\":\"official\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=e29b7a65-d52e-4c95-80e3-bbe37141e5b9\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"70\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"30\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EPPO/2026/OP/0020\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79540000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":400000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Provision of Interpretation services\",\"description\":\"Provision of Interpretation services\",\"contractExtension\":{\"renewal\":{\"period\":{\"descriptionLanguageID\":\"ENG\",\"description\":\"The framework contract is concluded for an initial period of 12 (twelve)     months, renewable 3 (three) time(s). Please consult the draft framework contract in the procurement documents.\"}}},\"smeSuitableIndicator\":false},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"fa-wo-rc\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-26+01:00\",\"occurrenceTime\":\"14:30:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-25+01:00\",\"endTime\":\"17:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-17+01:00\",\"endTime\":\"2027-02-17+01:00\"},\"participationRequestReceptionPeriod\":{}},\"benefittingZones\":[],\"procurementProjectLotID\":\"LOT-0001\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Public Prosecutor’s Office\",\"link\":\"https://www.eppo.europa.eu/en\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-18T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Provision of Interpretation services. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29b7a65-d52e-4c95-80e3-bbe37141e5b9-CN"
   }
  ]
 }
