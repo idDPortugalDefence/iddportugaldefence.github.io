@@ -1,11 +1,11 @@
 {
- "verificado": "2026-12-19T03:50:49.832Z",
+ "verificado": "2026-12-19T04:50:32.146Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 27,
-   "atualizado": "2026-12-19T03:48:43.206Z",
+   "atualizado": "2026-12-19T04:48:33.865Z",
    "captura": {
     "naOrigem": 111,
     "lidas": 111,
@@ -17,7 +17,7 @@
   },
   "NSPA": {
    "oportunidades": 416,
-   "atualizado": "2026-12-19T03:48:43.206Z",
+   "atualizado": "2026-12-19T04:48:33.865Z",
    "captura": {
     "naOrigem": 6983,
     "lidas": 6983,
@@ -31,7 +31,7 @@
   },
   "NATO": {
    "oportunidades": 489,
-   "atualizado": "2026-12-19T03:48:43.206Z",
+   "atualizado": "2026-12-19T04:48:33.865Z",
    "captura": {
     "naOrigem": 479,
     "lidas": 478,
@@ -42,7 +42,7 @@
   },
   "UE": {
    "oportunidades": 64,
-   "atualizado": "2026-12-19T03:48:43.206Z",
+   "atualizado": "2026-12-19T04:48:33.865Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -53,7 +53,7 @@
   },
   "UE concursos": {
    "oportunidades": 23,
-   "atualizado": "2026-12-19T03:48:43.206Z",
+   "atualizado": "2026-12-19T04:48:33.865Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1419,
@@ -78,7 +78,6 @@
    27,
    27,
    27,
-   27,
    26,
    26,
    26,
@@ -138,6 +137,7 @@
    28,
    28,
    28,
+   27,
    27,
    27,
    27,
@@ -145,7 +145,6 @@
    27
   ],
   "NSPA": [
-   413,
    413,
    413,
    412,
@@ -216,10 +215,10 @@
    416,
    416,
    416,
+   416,
    416
   ],
   "NATO": [
-   488,
    488,
    489,
    508,
@@ -290,12 +289,12 @@
    489,
    489,
    489,
+   489,
    489
   ],
   "UE": [
    61,
    61,
-   61,
    62,
    62,
    62,
@@ -350,6 +349,7 @@
    65,
    65,
    65,
+   64,
    64,
    64,
    64,
@@ -369,7 +369,6 @@
   "UE concursos": [
    20,
    20,
-   20,
    21,
    21,
    21,
@@ -424,6 +423,7 @@
    24,
    24,
    24,
+   23,
    23,
    23,
    23,
@@ -455,7 +455,7 @@
    34,
    34,
    34,
-   34,
+   33,
    33,
    33,
    33,
