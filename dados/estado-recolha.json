@@ -1,11 +1,11 @@
 {
- "verificado": "2026-12-19T08:49:33.558Z",
+ "verificado": "2026-12-19T09:46:13.061Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 27,
-   "atualizado": "2026-12-19T08:47:33.524Z",
+   "atualizado": "2026-12-19T09:44:19.375Z",
    "captura": {
     "naOrigem": 111,
     "lidas": 111,
@@ -17,7 +17,7 @@
   },
   "NSPA": {
    "oportunidades": 416,
-   "atualizado": "2026-12-19T08:47:33.524Z",
+   "atualizado": "2026-12-19T09:44:19.375Z",
    "captura": {
     "naOrigem": 6983,
     "lidas": 6983,
@@ -31,7 +31,7 @@
   },
   "NATO": {
    "oportunidades": 509,
-   "atualizado": "2026-12-19T08:47:33.524Z",
+   "atualizado": "2026-12-19T09:44:19.375Z",
    "captura": {
     "naOrigem": 477,
     "lidas": 476,
@@ -42,7 +42,7 @@
   },
   "UE": {
    "oportunidades": 64,
-   "atualizado": "2026-12-19T08:47:33.524Z",
+   "atualizado": "2026-12-19T09:44:19.375Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -53,7 +53,7 @@
   },
   "UE concursos": {
    "oportunidades": 23,
-   "atualizado": "2026-12-19T08:47:33.524Z",
+   "atualizado": "2026-12-19T09:44:19.375Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1419,
@@ -73,7 +73,6 @@
   "Diário da República": [
    27,
    27,
-   27,
    26,
    26,
    26,
@@ -133,6 +132,7 @@
    28,
    28,
    28,
+   27,
    27,
    27,
    27,
@@ -145,7 +145,6 @@
    27
   ],
   "NSPA": [
-   413,
    415,
    414,
    416,
@@ -216,10 +215,10 @@
    416,
    416,
    416,
+   416,
    416
   ],
   "NATO": [
-   509,
    511,
    510,
    512,
@@ -290,6 +289,7 @@
    489,
    491,
    509,
+   509,
    509
   ],
   "UE": [
@@ -311,7 +311,6 @@
    62,
    62,
    62,
-   62,
    65,
    65,
    65,
@@ -345,6 +344,7 @@
    65,
    65,
    65,
+   64,
    64,
    64,
    64,
@@ -385,7 +385,6 @@
    21,
    21,
    21,
-   21,
    24,
    24,
    24,
@@ -419,6 +418,7 @@
    24,
    24,
    24,
+   23,
    23,
    23,
    23,
@@ -450,7 +450,7 @@
    34,
    34,
    34,
-   34,
+   33,
    33,
    33,
    33,
