@@ -1,11 +1,13 @@
 {
- "verificado": "2026-12-19T04:50:32.146Z",
- "tudoBem": true,
- "problemas": [],
+ "verificado": "2026-12-19T05:45:39.430Z",
+ "tudoBem": false,
+ "problemas": [
+  "NSPA: não foi possível ler a página de origem (fetch failed · o site demorou demasiado a responder · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: eportal.nspa.nato.int:443, timeout: 10000ms) (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior."
+ ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 27,
-   "atualizado": "2026-12-19T04:48:33.865Z",
+   "atualizado": "2026-12-19T05:44:13.206Z",
    "captura": {
     "naOrigem": 111,
     "lidas": 111,
@@ -18,20 +20,12 @@
   "NSPA": {
    "oportunidades": 416,
    "atualizado": "2026-12-19T04:48:33.865Z",
-   "captura": {
-    "naOrigem": 6983,
-    "lidas": 6983,
-    "malformadas": 0,
-    "semTitulo": 0,
-    "semPrazo": 0,
-    "paginas": 35,
-    "limiteAtingido": false
-   },
-   "ok": true
+   "captura": null,
+   "ok": false
   },
   "NATO": {
    "oportunidades": 489,
-   "atualizado": "2026-12-19T04:48:33.865Z",
+   "atualizado": "2026-12-19T05:44:13.206Z",
    "captura": {
     "naOrigem": 479,
     "lidas": 478,
@@ -42,7 +36,7 @@
   },
   "UE": {
    "oportunidades": 64,
-   "atualizado": "2026-12-19T04:48:33.865Z",
+   "atualizado": "2026-12-19T05:44:13.206Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -53,7 +47,7 @@
   },
   "UE concursos": {
    "oportunidades": 23,
-   "atualizado": "2026-12-19T04:48:33.865Z",
+   "atualizado": "2026-12-19T05:44:13.206Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1419,
@@ -77,7 +71,6 @@
    27,
    27,
    27,
-   27,
    26,
    26,
    26,
@@ -137,6 +130,7 @@
    28,
    28,
    28,
+   27,
    27,
    27,
    27,
@@ -145,7 +139,6 @@
    27
   ],
   "NSPA": [
-   413,
    413,
    412,
    412,
@@ -216,10 +209,10 @@
    416,
    416,
    416,
+   416,
    416
   ],
   "NATO": [
-   488,
    489,
    508,
    508,
@@ -290,11 +283,11 @@
    489,
    489,
    489,
+   489,
    489
   ],
   "UE": [
    61,
-   61,
    62,
    62,
    62,
@@ -349,6 +342,7 @@
    65,
    65,
    65,
+   64,
    64,
    64,
    64,
@@ -368,7 +362,6 @@
   ],
   "UE concursos": [
    20,
-   20,
    21,
    21,
    21,
@@ -423,6 +416,7 @@
    24,
    24,
    24,
+   23,
    23,
    23,
    23,
@@ -454,7 +448,7 @@
    34,
    34,
    34,
-   34,
+   33,
    33,
    33,
    33,
@@ -515,6 +509,8 @@
    33
   ]
  },
- "seguidos": {},
+ "seguidos": {
+  "NSPA:erro": 1
+ },
  "avisados": {}
 }
