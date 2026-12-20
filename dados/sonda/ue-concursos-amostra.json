@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T05:43:06.914Z",
+ "gerado": "2026-12-20T06:58:33.381Z",
  "tipoUsado": "0",
  "total": 1419,
  "entidades": {
@@ -34,12 +34,12 @@
   "Clean Hydrogen Joint Undertaking": 2,
   "European Public Prosecutor’s Office": 3,
   "European Commission, DG JRC - Joint Research Centre": 97,
-  "European Maritime Safety Agency": 4,
   "European Commission, FPI - Service for Foreign Policy Instruments": 6,
-  "European Education and Culture Executive Agency (EACEA) , EACEA - European Education and Culture Exe": 2,
   "Europese Commissie, Directoraat-generaal GCO - Gemeenschappelijk Centrum voor Onderzoek": 13,
-  "European Union Agency for the Space Programme": 20,
   "European Defence Agency": 7,
+  "European Maritime Safety Agency": 4,
+  "European Education and Culture Executive Agency (EACEA) , EACEA - European Education and Culture Exe": 2,
+  "European Union Agency for the Space Programme": 20,
   "Government of Montenegro, Ministry of Finance, Directorate for Finance, Contracting and Implementati": 1,
   "European Commission, DG CNECT - Communications Networks, Content and Technology": 10,
   "European Parliament, SG - Directorate-General for Security and Safety": 2,
@@ -280,8 +280,8 @@
   "JRC": 1
  },
  "escolhidas": {
-  "EMSA | European Maritime Safety Agency": 3,
   "FPI | European Commission, FPI - Service for Foreign Policy Instruments": 1,
+  "EMSA | European Maritime Safety Agency": 3,
   "EUSPA | European Union Agency for the Space Programme": 7,
   "JRC | European Commission, DG JRC - Joint Research Centre": 1,
   "EEAS | European External Action Service (EEAS)": 1,
