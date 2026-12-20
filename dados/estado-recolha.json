@@ -1,5 +1,5 @@
 {
- "verificado": "2026-12-20T11:42:14.330Z",
+ "verificado": "2026-12-20T12:58:25.856Z",
  "tudoBem": false,
  "problemas": [
   "NSPA: não foi possível ler a página de origem (fetch failed · o site demorou demasiado a responder · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: eportal.nspa.nato.int:443, timeout: 10000ms) (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior."
@@ -7,7 +7,7 @@
  "fontes": {
   "Diário da República": {
    "oportunidades": 26,
-   "atualizado": "2026-12-20T11:40:46.905Z",
+   "atualizado": "2026-12-20T12:56:54.233Z",
    "captura": {
     "naOrigem": 111,
     "lidas": 111,
@@ -25,7 +25,7 @@
   },
   "NATO": {
    "oportunidades": 510,
-   "atualizado": "2026-12-20T11:40:46.905Z",
+   "atualizado": "2026-12-20T12:56:54.233Z",
    "captura": {
     "naOrigem": 478,
     "lidas": 477,
@@ -36,7 +36,7 @@
   },
   "UE": {
    "oportunidades": 64,
-   "atualizado": "2026-12-20T11:40:46.905Z",
+   "atualizado": "2026-12-20T12:56:54.233Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -47,7 +47,7 @@
   },
   "UE concursos": {
    "oportunidades": 23,
-   "atualizado": "2026-12-20T11:40:46.905Z",
+   "atualizado": "2026-12-20T12:56:54.233Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1419,
@@ -67,7 +67,6 @@
   "Diário da República": [
    27,
    27,
-   27,
    26,
    26,
    26,
@@ -115,6 +114,7 @@
    27,
    27,
    27,
+   26,
    26,
    26,
    26,
@@ -139,7 +139,6 @@
    26
   ],
   "NSPA": [
-   420,
    420,
    420,
    420,
@@ -210,10 +209,10 @@
    416,
    416,
    416,
+   416,
    416
   ],
   "NATO": [
-   494,
    494,
    494,
    494,
@@ -284,6 +283,7 @@
    492,
    492,
    510,
+   510,
    510
   ],
   "UE": [
@@ -311,7 +311,7 @@
    65,
    65,
    65,
-   65,
+   64,
    64,
    64,
    64,
@@ -385,7 +385,7 @@
    24,
    24,
    24,
-   24,
+   23,
    23,
    23,
    23,
@@ -510,7 +510,9 @@
   ]
  },
  "seguidos": {
-  "NSPA:erro": 1
+  "NSPA:erro": 2
  },
- "avisados": {}
+ "avisados": {
+  "NSPA:erro": "2026-12-20T12:58:25.856Z"
+ }
 }
