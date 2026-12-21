@@ -35,19 +35,18 @@
 
   /* Conteúdo do menu: u vazio = página ainda em construção ("Em breve") */
   var M = [
-    { k: 'idd', t: 'A idD', eb: 'idD Portugal Defence', h: 'Quem somos', d: 'Gerimos as participações do Estado em empresas de Defesa e aproximamos a indústria de Defesa portuguesa das Forças Armadas.',
+    { k: 'idd', t: 'A idD', eb: 'idD Portugal Defence', h: 'Quem somos', d: 'A idD gere as participações do Estado em empresas de Defesa e aproxima a indústria de Defesa portuguesa das Forças Armadas.',
       it: [
-        { n: 'Grupo idD', d: 'As empresas participadas, incluindo a desmilitarização', u: 'entidades/?grupo=1', ic: 'rede' },
+        { n: 'Grupo idD', d: 'As empresas participadas, incluindo a desmilitarização', u: '/a-idd/participadas/', ic: 'rede' },
         { n: 'Órgãos Sociais', d: 'Administração e fiscalização', u: '/a-idd/orgaos-sociais/', ic: 'pessoas' },
         { n: 'Transparência', d: 'Informação de gestão e documentos', u: '/a-idd/informacao-de-gestao/', ic: 'doc' },
         { n: 'Recrutamento', d: 'Oportunidades para trabalhar na idD', u: '/recrutamento/', ic: 'mala' }
       ],
-      f: { eb: 'Grupo idD', t: 'Um grupo multidomínio', d: 'Naval, aeronáutica, simulação e treino, comunicações e sistemas críticos.', u: 'entidades/?grupo=1', c: 'Ver empresas do grupo' } },
+      f: { eb: 'Grupo idD', t: 'Um grupo multidomínio', d: 'Naval, aeronáutica, simulação e treino, comunicações e sistemas críticos.', u: '/a-idd/participadas/', c: 'Ver empresas do grupo' } },
     { k: 'ind', t: 'Indústria', eb: 'Indústria de Defesa', h: 'A indústria de Defesa portuguesa', d: 'Entidades, números e o caminho para quem quer entrar no setor.',
       it: [
         { n: 'Entidades', d: 'Empresas, I&D, academia e associações, com mapa', u: 'entidades/', ic: 'fabrica' },
         { n: 'Entrar no setor', d: 'Licenciamento, credenciação e primeiros passos', u: 'entrar-no-setor/', ic: 'seta' },
-        { n: 'Marcas de Qualificação', d: 'Exército e Marinha: candidatura e produtos qualificados', u: 'marcas-de-qualificacao/', ic: 'seta' },
         { n: 'Legislação', d: 'Enquadramento legal e fontes oficiais', u: 'legislacao/', ic: 'lei' },
         { n: 'Números e estudos', d: 'A indústria em dados', u: 'numeros/', ic: 'grafico' }
       ],
@@ -57,7 +56,8 @@
         { n: 'NATO', d: 'NSPA, NCIA, sede e comandos', u: 'oportunidades/#nato', ic: 'globo' },
         { n: 'UE', d: 'FED, EDIP e concursos das agências', u: 'oportunidades/#ue', ic: 'estrelas' },
         { n: 'Nacionais', d: 'Forças Armadas e Ministério da Defesa', u: 'oportunidades/#nacionais', ic: 'pt' },
-        { n: 'Agências, programas e guias', d: 'NFDI, NSPA, FED e outros, e guias de procurement', u: 'oportunidades/#guias', ic: 'livro' }
+        { n: 'Agências, programas e guias', d: 'NFDI, NSPA, FED e outros, e guias de procurement', u: 'oportunidades/#guias', ic: 'livro' },
+        { n: 'Marcas de Qualificação', d: 'Exército e Marinha: candidatura e produtos qualificados', u: 'marcas-de-qualificacao/', ic: 'seta' }
       ],
       f: { eb: 'Guia', t: 'Concorrer na NATO', d: 'Entidades, registo, Declaração de Elegibilidade e procedimentos.', u: 'https://www.iddportugal.pt/wp-content/uploads/2026/05/Guia-Aquisicao-NATO-2023.pdf', c: 'Abrir o guia (PDF)' } },
     { k: 'at', t: 'Atualidade', eb: 'Atualidade', h: 'Notícias e agenda', d: 'O que a idD está a fazer e os próximos eventos para a indústria.',
@@ -198,7 +198,7 @@
     'transparencia': 'relatorio e contas contas plano de atividades orcamento documentos governo societario informacao de gestao',
     'recrutamento': 'emprego vagas carreiras trabalhar candidatura estagio',
     'entidades': 'empresas diretorio mapa catalogo industria fornecedores distrito setor dominio academia associacoes centros de investigacao',
-    'entrar no setor': 'licenciamento licenca credenciacao seguranca ncage primeiros passos certificacao certificado aqap dgapdn gns marcas de qualificacao',
+    'entrar no setor': 'licenciamento licenca credenciacao seguranca ncage primeiros passos certificacao certificado aqap dgapdn gns',
     'legislacao': 'lei decreto-lei diretiva portaria regulamento contratacao publica exportacao exportar controlo transferencias diplomas',
     'numeros e estudos': 'estatisticas dados volume de negocios emprego exportacoes estudos factsheet economia de defesa',
     'nato': 'nspa ncia concursos procurement nopo act aco declaracao de elegibilidade',
@@ -287,7 +287,7 @@
   var FALAR = BASE + 'falar-com-a-idd/';
   var fl = document.createElement('div'); fl.className = 'iddm-fl'; fl.hidden = true;
   fl.innerHTML = '<div class="iddm-fl-bg" data-flx></div><div class="iddm-fl-d" role="dialog" aria-modal="true" aria-labelledby="iddm-fl-t">' +
-    '<div class="iddm-fl-hd"><span class="iddm-fl-ey">idD Portugal Defence</span><h2 id="iddm-fl-t">Falar com a idD</h2><p>Escolha o assunto e deixe a sua mensagem. Respondemos por e-mail.</p>' +
+    '<div class="iddm-fl-hd"><span class="iddm-fl-ey">idD Portugal Defence</span><h2 id="iddm-fl-t">Falar com a idD</h2><p>Escolha o assunto e deixe a sua mensagem. A idD responde por e-mail.</p>' +
     '<button type="button" class="iddm-fl-x" data-flx aria-label="Fechar">×</button></div>' +
     '<div class="iddm-fl-b"><div class="iddm-fl-ld">A carregar o formulário…</div><iframe class="fitvidsignore" title="Formulário Falar com a idD" scrolling="no"></iframe></div></div>';
   document.body.appendChild(fl);
@@ -298,7 +298,8 @@
     if (t.closest('[data-bd="procurar"]')) return 'Procurar empresas';
     if (/\/registo\//.test(p)) return 'Registo';
     if (/\/oportunidades\//.test(p)) return 'Oportunidades';
-    if (/\/(entrar-no-setor|legislacao|marcas-de-qualificacao)\//.test(p)) return 'Entrar no setor';
+    if (/\/marcas-de-qualificacao\//.test(p)) return 'Oportunidades';
+    if (/\/(entrar-no-setor|legislacao)\//.test(p)) return 'Entrar no setor';
     if (/\/agenda\//.test(p)) return 'Eventos';
     if (/\/entidades\//.test(p)) return 'Procurar empresas';
     return '';
@@ -332,7 +333,7 @@
   window.addEventListener('message', function (e) { if (e.origin !== location.origin || !e.data || !e.data.iddFalar) return; ifr.style.height = Math.max(200, e.data.iddFalar) + 'px'; fl.classList.add('iddm-fl-ok'); });
   fl.addEventListener('click', function (e) { if (e.target.closest('[data-flx]')) falar(false); });
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-falar], a[href$="#falar"], a[href^="mailto:geral@iddportugal.pt"]'); if (!t || fl.contains(t) || t.closest('.wpforms-container')) return;
+    var t = e.target.closest('[data-falar], a[href$="#falar"], a[href^="mailto:geral@iddportugal.pt"]:not([href*="subject="])'); if (!t || fl.contains(t) || t.closest('.wpforms-container')) return;
     e.preventDefault(); falar(true, t.hasAttribute('data-falar') ? t.getAttribute('data-falar') : /^mailto:/i.test(t.getAttribute('href')) ? assuntoDe(t) : '');
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !fl.hidden) falar(false); });
