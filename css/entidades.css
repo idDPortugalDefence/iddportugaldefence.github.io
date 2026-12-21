@@ -571,3 +571,9 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 #pde-print .fx-p{font-size:9px;line-height:1.62}
 #pde-print .fx-sets span{font-size:7px;letter-spacing:0;text-transform:none;background:none;border:1px solid #dfe6db}
 #pde-print .fx-dt em{font-size:5.6px;letter-spacing:0;text-transform:none}
+
+.pde-bs{display:flex;gap:8px;align-items:center}
+.pde-bs > span{font-size:12px;font-weight:800;color:var(--l)}
+.pde-band .pde-lic{padding:2px 8px;border-radius:20px;background:rgba(140,198,63,.16);font-size:12px;font-weight:700;color:var(--l)}
+.pde-st-lic{margin-left:6px;border-color:#cfe3b4}
+.pde-st-lic.pde-on{background:var(--g);border-color:var(--g);color:#fff}

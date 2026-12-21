@@ -27,7 +27,10 @@
 
   var TIPN = { empresa: 'Empresas', assoc: 'Associações e clusters', ens: 'Ensino e investigação', pub: 'Entidades públicas' }, TEMT = false;
   function tipo(e) { return e.tipo || 'empresa'; }
-  var S = { lista: [], dom: [], set: [], tipo: '', setAll: false, dist: null, q: '', soSel: false, grp: false };
+  var S = { lista: [], dom: [], set: [], tipo: '', setAll: false, dist: null, q: '', soSel: false, grp: false, lic: false };
+  var MESL = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+  function lic(e) { return !!e.lic; }
+  function licData(e) { var m = String(e.lic || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? +m[3] + ' de ' + MESL[+m[2] - 1] + ' de ' + m[1] : ''; }
   var SK = 'idd-entidades-selecao', OK = 'idd-entidades-catalogo', SEL = {}, OPT = { num: true, grp: true, idx: true };
   try { (JSON.parse(localStorage.getItem(SK) || '[]') || []).forEach(function (x) { SEL[x] = 1; }); } catch (e) {}
   try { var oo = JSON.parse(localStorage.getItem(OK) || 'null'); if (oo) OPT = oo; } catch (e) {}
@@ -54,9 +57,9 @@
 
   function filtradas(semDist) {
     return S.lista.filter(function (e) {
-      return (!S.soSel || SEL[e.id]) && (!S.grp || part(e)) && (!S.tipo || tipo(e) === S.tipo) && (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) && (!S.set.length || (SETE ? S.set.every(function (x) { return e.setores.indexOf(x) > -1; }) : S.set.some(function (x) { return e.setores.indexOf(x) > -1; }))) &&
+      return (!S.soSel || SEL[e.id]) && (!S.grp || part(e)) && (!S.lic || lic(e)) && (!S.tipo || tipo(e) === S.tipo) && (!S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; })) && (!S.set.length || (SETE ? S.set.every(function (x) { return e.setores.indexOf(x) > -1; }) : S.set.some(function (x) { return e.setores.indexOf(x) > -1; }))) &&
         (semDist || !S.dist || e.distrito === S.dist) &&
-        (!S.q || norm([e.nome, e.curto, e.tag, e.setores.join(' '), e.concelho, e.distrito, e.resumo].join(' ')).indexOf(norm(S.q)) > -1);
+        (!S.q || norm([e.nome, e.curto, e.tag, e.setores.join(' '), e.concelho, e.distrito, e.resumo, lic(e) ? 'licenciada licenciamento DGAPDN' : ''].join(' ')).indexOf(norm(S.q)) > -1);
     });
   }
 
@@ -76,7 +79,7 @@
     if (!TEMT) { box.hidden = true; return; } box.hidden = false;
     var base = S.lista.filter(function (e) { return !S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; }); }), c = {};
     base.forEach(function (e) { c[tipo(e)] = (c[tipo(e)] || 0) + 1; });
-    box.innerHTML = '<span class="pde-sets-t">Tipo de entidade</span><div class="pde-sets-l">' + Object.keys(TIPN).map(function (k) { var on = S.tipo === k; return '<button type="button" class="pde-st' + (on ? ' pde-on' : '') + '" data-tipo="' + k + '" aria-pressed="' + on + '">' + TIPN[k] + '<span>' + (c[k] || 0) + '</span></button>'; }).join('') + '</div>';
+    box.innerHTML = '<span class="pde-sets-t">Tipo de entidade</span><div class="pde-sets-l">' + Object.keys(TIPN).map(function (k) { var on = S.tipo === k; return '<button type="button" class="pde-st' + (on ? ' pde-on' : '') + '" data-tipo="' + k + '" aria-pressed="' + on + '">' + TIPN[k] + '<span>' + (c[k] || 0) + '</span></button>'; }).join('') + (S.lista.some(lic) ? '<button type="button" class="pde-st pde-st-lic' + (S.lic ? ' pde-on' : '') + '" data-lic aria-pressed="' + S.lic + '" title="Segundo a lista pública de entidades habilitadas da DGAPDN">Licenciadas pela DGAPDN<span>' + base.filter(lic).length + '</span></button>' : '') + '</div>';
   }
   function renderSets() {
     var box = $('[data-sets]'); if (!box) return;
@@ -150,7 +153,7 @@
       return '<span class="pde-dt' + (a ? ' pde-dt-on' : '') + '" title="' + esc(d.nome) + (a ? '' : ' (não)') + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + d.ic + '</svg><em>' + DCUR[d.id] + '</em></span>';
     }).join('');
     return '<div class="pde-cw' + (on ? ' pde-picked' : '') + '">' +
-      '<div class="pde-band"><button type="button" class="pde-pick' + (on ? ' pde-on' : '') + '" data-pick="' + e.id + '" aria-pressed="' + !!on + '">' + (on ? '✓ Selecionada' : '+ Selecionar') + '</button>' + (part(e) ? '<span>Grupo idD</span>' : '') + '</div>' +
+      '<div class="pde-band"><button type="button" class="pde-pick' + (on ? ' pde-on' : '') + '" data-pick="' + e.id + '" aria-pressed="' + !!on + '">' + (on ? '✓ Selecionada' : '+ Selecionar') + '</button>' + '<div class="pde-bs">' + (lic(e) ? '<span class="pde-lic" title="Licenciada pela DGAPDN, segundo a lista de ' + licData(e) + '">Licenciada DGAPDN</span>' : '') + (part(e) ? '<span>Grupo idD</span>' : '') + '</div></div>' +
       '<button type="button" class="pde-c" data-ent="' + e.id + '" aria-label="Ver ' + esc(e.curto) + '">' +
       '<span class="pde-ph' + (e.foto ? ' pde-ph-img' : '') + '"' + (e.foto ? ' style="background-image:url(\'' + BASE + 'assets/' + esc(e.foto) + '\')"' : '') + '>' + (e.foto ? '' : '<em class="pde-ph-w">' + esc(e.tag) + '</em>') + '</span>' +
       '<span class="pde-cb">' + logoBox(e) + '<b>' + esc(e.curto) + '</b><small>' + esc(e.resumo) + '</small>' +
@@ -173,6 +176,7 @@
     var act = [];
     if (S.grp) act.push('<button type="button" class="pde-fc" data-ungrp>Só o Grupo idD ×</button>');
     if (S.tipo) act.push('<button type="button" class="pde-fc" data-untipo>' + TIPN[S.tipo] + ' ×</button>');
+    if (S.lic) act.push('<button type="button" class="pde-fc" data-unlic>Licenciadas pela DGAPDN ×</button>');
     S.dom.forEach(function (d) { var x = DOMS.filter(function (y) { return y.id === d; })[0]; act.push('<button type="button" class="pde-fc" data-undom="' + d + '">' + x.nome + ' ×</button>'); });
     S.set.forEach(function (x) { act.push('<button type="button" class="pde-fc" data-unset="' + esc(x) + '">' + esc(setNome(x)) + ' ×</button>'); });
     if (S.dist) act.push('<button type="button" class="pde-fc" data-dist="">' + esc(S.dist) + ' ×</button>');
@@ -205,6 +209,7 @@
       '<div class="pde-db"><div class="pde-db-m">' + (ps.length ? '<h3>Sobre a entidade</h3>' + ps.map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') : '') + '</div>' +
       '<aside class="pde-db-s">' +
       (e.tipo ? bloco('Tipo', esc(e.tag)) : '') +
+      (lic(e) ? bloco('Licenciamento', '<b>Licenciada pela DGAPDN</b><small>Segundo a lista de entidades habilitadas de ' + licData(e) + '</small>') : '') +
       bloco('Localização', '<b>' + esc(e.concelho) + '</b>' + (e.distrito && e.distrito !== e.concelho ? '<small>' + esc(e.distrito) + '</small>' : '')) +
       bloco('Domínios', chips(dob, true)) +
       bloco('Setores', chips(e.setores, false)) +
@@ -234,7 +239,7 @@
     var IMG = function (p) { return BASE + 'assets/' + p; }, logo = function (e) { return e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<i>' + esc(inic(e.curto)) + '</i>'; };
     var secs = {}, dist = {}; L.forEach(function (e) { e.setores.forEach(function (x) { secs[x] = (secs[x] || 0) + 1; }); if (e.distrito) dist[e.distrito] = 1; });
     var partes = S.dom.map(function (d) { return ['Domínio', DOMS.filter(function (y) { return y.id === d; })[0].nome]; })
-      .concat(S.tipo ? [['Tipo', TIPN[S.tipo]]] : []).concat(S.set.map(function (x) { return ['Setor', setNome(x)]; })).concat(S.grp ? [['Filtro', 'Grupo idD']] : []).concat(S.dist ? [['Distrito', S.dist]] : []).concat(S.q ? [['Pesquisa', S.q]] : []);
+      .concat(S.tipo ? [['Tipo', TIPN[S.tipo]]] : []).concat(S.set.map(function (x) { return ['Setor', setNome(x)]; })).concat(S.grp ? [['Filtro', 'Grupo idD']] : []).concat(S.lic ? [['Filtro', 'Licenciadas pela DGAPDN']] : []).concat(S.dist ? [['Distrito', S.dist]] : []).concat(S.q ? [['Pesquisa', S.q]] : []);
     var cab = partes[0], resto = partes.slice(1), ano = new Date().getFullYear();
     var ic = cab && cab[0] === 'Domínio' ? '<i class="cv-ic">' + svg(DOMS.filter(function (y) { return y.nome === cab[1]; })[0].ic) + '</i>' : '';
     var BG = '<img class="cat-bg" src="' + IMG('cat-fundo.jpg') + '" alt="">';
@@ -269,7 +274,7 @@
       var doms = DOMS.map(function (dd) { var on = e.dominios.indexOf(dd.id) > -1; return '<span class="fx-dt' + (on ? ' on' : '') + '">' + svg(dd.ic) + '<em>' + DCUR[dd.id] + '</em></span>'; }).join('');
       return '<div class="fx-u">' + div + '<article id="fx-' + e.id + '" class="fx' + ((d || '').length < 1300 ? ' fx-short' : '') + '">' +
         '<div class="fx-hd"><div class="fx-lg">' + (e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<b>' + esc(inic(e.curto)) + '</b>') + '</div>' +
-          '<div class="fx-ttl"><span>' + esc(e.tag) + (part(e) ? ' <em>Grupo idD · ' + pct(e.pctIdD) + '</em>' : '') + '</span><h2>' + esc(e.nome) + '</h2></div><div class="fx-dts">' + doms + '</div></div>' +
+          '<div class="fx-ttl"><span>' + esc(e.tag) + (part(e) ? ' <em>Grupo idD · ' + pct(e.pctIdD) + '</em>' : '') + (lic(e) ? ' <em>Licenciada DGAPDN</em>' : '') + '</span><h2>' + esc(e.nome) + '</h2></div><div class="fx-dts">' + doms + '</div></div>' +
         '<p class="fx-p' + (d ? '' : ' nd') + '">' + esc(d || 'Descrição não disponível.') + '</p>' +
         '<div class="fx-ft"><div class="fx-sets">' + e.setores.map(function (x) { return '<span>' + esc(setNome(x)) + '</span>'; }).join('') + '</div>' +
           '<div class="fx-mt">' + (loc ? '<span>' + esc(loc) + '</span>' : '') + (e.url ? '<a href="' + esc(e.url) + '">' + esc(host(e.url)) + '</a>' : '') + (e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') + '</div></div></article></div>';
@@ -347,6 +352,8 @@
     var d = t.closest('[data-dom]'); if (d) { var id = d.getAttribute('data-dom'), i = S.dom.indexOf(id); if (i > -1) S.dom.splice(i, 1); else S.dom.push(id); S.lim = 0; render(); return; }
     var tp = t.closest('[data-tipo]'); if (tp) { var tv = tp.getAttribute('data-tipo'); S.tipo = S.tipo === tv ? '' : tv; if (S.tipo && S.tipo !== 'empresa') S.set = []; S.lim = 0; render(); return; }
     if (t.closest('[data-untipo]')) { S.tipo = ''; S.lim = 0; render(); return; }
+    if (t.closest('[data-lic]')) { S.lic = !S.lic; S.lim = 0; render(); return; }
+    if (t.closest('[data-unlic]')) { S.lic = false; S.lim = 0; render(); return; }
     var st = t.closest('[data-set]'); if (st) { var sv = st.getAttribute('data-set'), si = S.set.indexOf(sv); if (si > -1) S.set.splice(si, 1); else S.set.push(sv); S.lim = 0; render(); return; }
     if (t.closest('[data-setall]')) { S.setAll = !S.setAll; renderSets(); return; }
     if (t.closest('[data-setclr]')) { S.set = []; S.lim = 0; render(); return; }
@@ -354,7 +361,7 @@
     var u = t.closest('[data-undom]'); if (u) { S.dom = S.dom.filter(function (x) { return x !== u.getAttribute('data-undom'); }); render(); return; }
     var di = t.closest('[data-dist]'); if (di) { var k = di.getAttribute('data-dist'); S.dist = k && S.dist !== k ? k : null; S.lim = 0; fixo(t, render); return; }
     if (t.closest('[data-ungrp]')) { S.grp = false; S.lim = 0; render(); try { history.replaceState(null, '', location.pathname + location.hash); } catch (x) {} return; }
-    if (t.closest('[data-clear]')) { S.grp = false; S.tipo = ''; S.dom = []; S.set = []; S.dist = null; S.q = ''; $('[data-q]').value = ''; render(); return; }
+    if (t.closest('[data-clear]')) { S.grp = false; S.lic = false; S.tipo = ''; S.dom = []; S.set = []; S.dist = null; S.q = ''; $('[data-q]').value = ''; render(); return; }
     var pk = t.closest('[data-pick]'); if (pk) { var pid = pk.getAttribute('data-pick'); if (SEL[pid]) delete SEL[pid]; else SEL[pid] = 1; guarda(); render(); return; }
     if (t.closest('[data-pickall]')) { filtradas().forEach(function (x) { SEL[x.id] = 1; }); guarda(); render(); return; }
     if (t.closest('[data-selclear]')) { SEL = {}; S.soSel = false; guarda(); render(); return; }
@@ -372,6 +379,7 @@
 
   var dq = new URLSearchParams(location.search).get('dominio');
   S.grp = new URLSearchParams(location.search).has('grupo') || /^#grupo$/.test(location.hash);
+  S.lic = new URLSearchParams(location.search).has('licenciadas');
   var pImg = window.PDE_IMG ? Promise.resolve(window.PDE_IMG) : fetch(BASE + 'dados/imagens.js', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { var i = t.indexOf('{'), k = t.lastIndexOf('}'); return i > -1 ? JSON.parse(t.slice(i, k + 1)) : {}; }).catch(function () { return {}; });
   var pDados = window.PDE_DADOS ? Promise.resolve(window.PDE_DADOS) : fetch(BASE + 'dados/' + FICH, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
   Promise.all([pDados, pImg]).then(function (res) {
