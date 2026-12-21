@@ -79,7 +79,7 @@
     if (!TEMT) { box.hidden = true; return; } box.hidden = false;
     var base = S.lista.filter(function (e) { return !S.dom.length || S.dom.some(function (d) { return e.dominios.indexOf(d) > -1; }); }), c = {};
     base.forEach(function (e) { c[tipo(e)] = (c[tipo(e)] || 0) + 1; });
-    box.innerHTML = '<span class="pde-sets-t">Tipo de entidade</span><div class="pde-sets-l">' + Object.keys(TIPN).map(function (k) { var on = S.tipo === k; return '<button type="button" class="pde-st' + (on ? ' pde-on' : '') + '" data-tipo="' + k + '" aria-pressed="' + on + '">' + TIPN[k] + '<span>' + (c[k] || 0) + '</span></button>'; }).join('') + (S.lista.some(lic) ? '<button type="button" class="pde-st pde-st-lic' + (S.lic ? ' pde-on' : '') + '" data-lic aria-pressed="' + S.lic + '" title="Segundo a lista pública de entidades habilitadas da DGAPDN">Licenciadas pela DGAPDN<span>' + base.filter(lic).length + '</span></button>' : '') + '</div>';
+    box.innerHTML = '<span class="pde-sets-t">Tipo de entidade</span><div class="pde-sets-l">' + Object.keys(TIPN).map(function (k) { var on = S.tipo === k; return '<button type="button" class="pde-st' + (on ? ' pde-on' : '') + '" data-tipo="' + k + '" aria-pressed="' + on + '">' + TIPN[k] + '<span>' + (c[k] || 0) + '</span></button>'; }).join('') + (S.lista.some(lic) ? '<button type="button" class="pde-st pde-st-lic' + (S.lic ? ' pde-on' : '') + '" data-lic aria-pressed="' + S.lic + '" title="Segundo a lista pública de entidades habilitadas da DGAPDN">Licenciadas pela DGAPDN<span>' + base.filter(lic).length + '</span></button>' : '') + (S.lista.some(part) ? '<button type="button" class="pde-st pde-st-lic' + (S.grp ? ' pde-on' : '') + '" data-grp aria-pressed="' + S.grp + '" title="Empresas participadas do Grupo idD">Grupo idD<span>' + base.filter(part).length + '</span></button>' : '') + '</div>';
   }
   function renderSets() {
     var box = $('[data-sets]'); if (!box) return;
@@ -352,6 +352,7 @@
     var d = t.closest('[data-dom]'); if (d) { var id = d.getAttribute('data-dom'), i = S.dom.indexOf(id); if (i > -1) S.dom.splice(i, 1); else S.dom.push(id); S.lim = 0; render(); return; }
     var tp = t.closest('[data-tipo]'); if (tp) { var tv = tp.getAttribute('data-tipo'); S.tipo = S.tipo === tv ? '' : tv; if (S.tipo && S.tipo !== 'empresa') S.set = []; S.lim = 0; render(); return; }
     if (t.closest('[data-untipo]')) { S.tipo = ''; S.lim = 0; render(); return; }
+    if (t.closest('[data-grp]')) { S.grp = !S.grp; S.lim = 0; render(); return; }
     if (t.closest('[data-lic]')) { S.lic = !S.lic; S.lim = 0; render(); return; }
     if (t.closest('[data-unlic]')) { S.lic = false; S.lim = 0; render(); return; }
     var st = t.closest('[data-set]'); if (st) { var sv = st.getAttribute('data-set'), si = S.set.indexOf(sv); if (si > -1) S.set.splice(si, 1); else S.set.push(sv); S.lim = 0; render(); return; }
