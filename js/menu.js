@@ -51,7 +51,7 @@
         { n: 'Legislação', d: 'Enquadramento legal e fontes oficiais', u: 'legislacao/', ic: 'lei' },
         { n: 'Números e estudos', d: 'A indústria em dados', u: 'numeros/', ic: 'grafico' }
       ],
-      f: { eb: 'Para as empresas', t: 'A sua entidade ainda não aparece?', d: 'Registe-a e passe a constar da página e do catálogo da indústria de Defesa.', u: 'entidades/registo/', c: 'Registar entidade' } },
+      f: { eb: 'Para as empresas', t: 'A sua entidade ainda não aparece?', d: 'Registe-a para aparecer no diretório e no catálogo, ou peça só para receber as comunicações da idD.', u: 'entidades/registo/', c: 'Registar entidade' } },
     { k: 'op', t: 'Oportunidades', eb: 'Oportunidades', h: 'Concursos e financiamento', d: 'Oportunidades da NATO, da UE e nacionais, atualizadas de hora a hora.',
       it: [
         { n: 'NATO', d: 'NSPA, NCIA, sede e comandos', u: 'oportunidades/#nato', ic: 'globo' },
@@ -209,10 +209,11 @@
     'agenda': 'eventos feiras conferencias missoes pavilhao',
     'marcas de qualificacao': 'army tested combat proven navy tested navy mission proved selo selos qualificacao qualificado produtos qualificados exercito marinha ramos',
     'falar com a idd': 'contacto contactos contactar pergunta duvida mensagem ajuda apoio email telefone',
-    'registar entidade': 'registar registo entidade inscrever aparecer atualizar dados formulario'
+    'registar entidade': 'registar registo entidade inscrever aparecer atualizar dados formulario',
+    'receber as comunicacoes da idd': 'newsletter newsletters comunicacoes oportunidades convites email subscrever receber entidades lista'
   };
   function paginas() {
-    var L = [{ n: 'Página inicial', d: 'idD Portugal Defence', u: '' }, { n: 'Registar entidade', d: 'Registo e atualização de dados da entidade', u: 'entidades/registo/' }, { n: 'Falar com a idD', d: 'Envie uma mensagem à idD', u: '#falar' }];
+    var L = [{ n: 'Página inicial', d: 'idD Portugal Defence', u: '' }, { n: 'Registar entidade', d: 'Registo e atualização de dados da entidade', u: 'entidades/registo/' }, { n: 'Receber as comunicações da idD', d: 'Newsletters para entidades, oportunidades e convites, sem aparecer no diretório', u: 'entidades/registo/#comunicacoes' }, { n: 'Falar com a idD', d: 'Envie uma mensagem à idD', u: '#falar' }];
     M.forEach(function (s) { s.it.forEach(function (x) { if (x.u) L.push({ n: x.n, d: s.t + ' · ' + (x.d || ''), u: x.u }); }); });
     return L.map(function (x) { return { t: x.n, s: x.d, h: x.u === '#falar' ? '#falar' : x.u ? url(x.u) : BASE, k: norm(x.n + ' ' + x.d + ' ' + (PAL[norm(x.n)] || '')) }; });
   }
