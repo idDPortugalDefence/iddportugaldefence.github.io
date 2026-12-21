@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T10:59:02.142Z",
+ "gerado": "2026-12-21T11:53:23.819Z",
  "tipoUsado": "0",
  "total": 1428,
  "entidades": {
@@ -29,7 +29,6 @@
   "127": 2,
   "138": 35,
   "Fusion for Energy(F4E)": 6,
-  "European Commission, DG SANTE - Health and Food Safety": 7,
   "Commission européenne, OIB - Office for Infrastructure and Logistics in Brussels": 13,
   "European Commission, INTPA - International Partnerships": 13,
   "European Environment Agency (EEA)": 6,
@@ -39,6 +38,7 @@
   "European Union Agency for Asylum": 16,
   "Commissione europea, DG COMM - Communication": 1,
   "Secrétariat général du Conseil de l'Union européenne": 3,
+  "European Commission, DG SANTE - Health and Food Safety": 7,
   "European Commission, DG CLIMA - Climate Action": 1,
   "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 5,
   "European Public Prosecutor’s Office": 3,
@@ -413,185 +413,6 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "c3d624d3-867b-4c92-990b-997bfa7aa4b2-PIN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c3d624d3-867b-4c92-990b-997bfa7aa4b2-PIN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Multi Country Secure Processing Environment",
-   "weight": 0,
-   "groupById": "2",
-   "content": "Multi Country Secure Processing Environment",
-   "accessRestriction": false,
-   "checksum": "F8F6F48E84A475D06AB4CBFC3F76214587170046E8BC4E48D586E5FC08A3AC11",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-21T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352504"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e538d6ffeb\",\"sortKey\":\"00001\",\"documentType\":\"PIN - Draft tender specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"MC_SPE_PMC_Notice_v1.0_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e538d6f500\",\"attachmentID\":\"090166e538d6ffeb\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"MC SPE PMC Notice v1.0\",\"languageCode\":\"EN\"}]}"
-    ],
-    "callIdentifier": [
-     "EC-SANTE/2027/OP/0001-PIN"
-    ],
-    "cftSubmissionsAllowed": [
-     "false"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "c3d624d3-867b-4c92-990b-997bfa7aa4b2-PIN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "2"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c3d624d3-867b-4c92-990b-997bfa7aa4b2-PIN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-21T09:29:12.534+0100"
-    ],
-    "programmeDivisionProspect": [],
-    "mainCpv": [
-     "72222300",
-     "48810000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"72222300\"}"
-    ],
-    "startDate": [
-     "2026-12-21T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094501"
-    ],
-    "procedureType": [
-     "47396222"
-    ],
-    "sortStatus": [
-     "2"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "Procurement of a Multi Country Secure Processing Environment to be made available by the Commission under Article 75(9) of Regulation (EU) 2025/327 (the Multi Country (MC) SPE)."
-    ],
-    "title": [
-     "Multi Country Secure Processing Environment"
-    ],
-    "esST_checksum": [
-     "F8F6F48E84A475D06AB4CBFC3F76214587170046E8BC4E48D586E5FC08A3AC11"
-    ],
-    "cftId": [
-     "c3d624d3-867b-4c92-990b-997bfa7aa4b2-PIN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "c3d624d3-867b-4c92-990b-997bfa7aa4b2-PIN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Europe/Brussels"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "4000000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"887643-2026\",\"247/2026\",\"2026-12-21T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "4000000"
-    ],
-    "caName": [
-     "Multi Country Secure Processing Environment"
-    ],
-    "cftPlannedDate": [
-     "02/03/2027"
-    ],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-21T09:29:12.540+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-21T09:29:12.540+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c3d624d3-867b-4c92-990b-997bfa7aa4b2-PIN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{}},\"tenderValidityPeriod\":{},\"callForTendersDocumentReference\":{},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{},\"postAwardProcess\":{},\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"72222300\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":4000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":48},\"procurementTypeCode\":\"services\",\"name\":\"Multi Country Secure Processing Environment\",\"description\":\"Procurement of a Multi Country Secure Processing Environment to be made available by the Commission under Article 75(9) of Regulation (EU) 2025/327 (the Multi Country (MC) SPE).\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"48810000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"benefittingZones\":[],\"procurementProjectLotID\":\"PAR-0001\"}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, DG SANTE - Health and Food Safety\",\"link\":\"http://ec.europa.eu/info/departments/health-and-food-safety_en\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-21T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Multi Country Secure Processing Environment. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c3d624d3-867b-4c92-990b-997bfa7aa4b2-PIN"
-  },
-  {
-   "apiVersion": "2.161",
    "reference": "9429a7ce-5abb-476a-9500-e3f15a525c5b-PIN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/9429a7ce-5abb-476a-9500-e3f15a525c5b-PIN",
    "contentType": "text/plain",
@@ -768,6 +589,200 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Fourniture de consommables, matériels et équipements techniques. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/9429a7ce-5abb-476a-9500-e3f15a525c5b-PIN"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "83e53d0c-64dd-4b61-b325-b88c8aef8e15-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83e53d0c-64dd-4b61-b325-b88c8aef8e15-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Supply of Laboratory and Information Technology Equipment - Ghana",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Supply of Laboratory and Information Technology Equipment - Ghana",
+   "accessRestriction": false,
+   "checksum": "B766D04BE826B6EB0E5229DE0C9A358346CDBF7E0F356947862FD6B616E95F4B",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-21T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352462"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095499"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e530dd4bce\",\"sortKey\":\"00011\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4o2_ifind_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e530dd4bce\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Identification form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e530dd4bb8\",\"sortKey\":\"00007\",\"documentType\":\"Draft contract: special conditions\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4d_specialconditions_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e530dd4bb8\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4d specialconditions en\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e538e6170c\",\"sortKey\":\"00013\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4j_admingrid_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e538e6170c\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4j admingrid en\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e530dd4bba\",\"sortKey\":\"00008\",\"documentType\":\"Draft contract: general conditions\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4e_annex_i_gc_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e530dd4bba\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4e annex i gc en\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e530dd4bc0\",\"sortKey\":\"00009\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4h_annex_v_perfguarantee_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e530dd4bc0\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4h annex v perfguarantee en\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e538f7fca0\",\"sortKey\":\"00002\",\"documentType\":\"Information for candidates and tenderers\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4b_itt_en Final_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e538f7fca0\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4b itt en Final\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e530ddbcc4\",\"sortKey\":\"00006\",\"documentType\":\"Draft contract\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4c_mainconditions_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e530ddbcc4\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4c mainconditions en\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e538f84b93\",\"sortKey\":\"00004\",\"documentType\":\"Technical specifications\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Technical_Specifications_Ghana_Final_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e538f84b93\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Technical Specifications Ghana Final\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e538fcdf1d\",\"sortKey\":\"00005\",\"documentType\":\"Financial offer form\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4g_annex_iv_finoffer_en_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e538fcdf1d\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4g annex iv finoffer en\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e538e61cdc\",\"sortKey\":\"00014\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4k_evalgrid_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e538e61cdc\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4k evaluationgrid en\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e530dd4bc2\",\"sortKey\":\"00010\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4i_annex_v_prefinanceguarantee_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e530dd4bc2\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4i annex v prefinanceguarantee en\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e538fcdf1b\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4a_invit_en(1)_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e538fcdf1b\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"c4a invit en(1)\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e535314af5\",\"sortKey\":\"00012\",\"documentType\":\"Other invitation to tender document\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"c4l_tenderform_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e535314af5\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Tender form\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-04T00:00:00\",\"documentPublicationID\":\"090166e538fb16cb\",\"sortKey\":\"00003\",\"documentType\":\"Information for candidates and tenderers\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"a5f_additional_information_contract_notice_Final_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e521d4de09\",\"attachmentID\":\"090166e538fb16cb\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-21T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0003\"},{\"procurementProjectLotID\":\"LOT-0002\"},{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"a5f additional information contract notice Final\",\"languageCode\":\"EN\"}]}"
+    ],
+    "callIdentifier": [
+     "EC-INTPA/ACC/2026/EA-OP/0099"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "83e53d0c-64dd-4b61-b325-b88c8aef8e15-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [
+     "31085111",
+     "31085496",
+     "20000896"
+    ],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-02-25T16:00:59.000+0000",
+     "2027-02-25T16:00:59.000+0000",
+     "2027-02-25T16:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-02-25T16:00:59Z",
+     "2027-02-25T16:00:59Z",
+     "2027-02-25T16:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83e53d0c-64dd-4b61-b325-b88c8aef8e15-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-21T09:29:30.748+0100"
+    ],
+    "programmeDivisionProspect": [
+     "44995760",
+     "44995760",
+     "44995760"
+    ],
+    "mainCpv": [
+     "30000000",
+     "38000000",
+     "30200000"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"38000000\"}"
+    ],
+    "startDate": [
+     "2026-12-21T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-02-26T10:00:00.000+0000",
+     "2027-02-26T10:00:00.000+0000",
+     "2027-02-26T10:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "The Team Europe Initiative (TEI) Manufacturing and access to vaccines, medicines and health technologies in Africa (MAV+) as part of its outputs within the scope of action is anchored in a policy framework’s three dimensions: a) supply side, b) demand side and the c) enabling environment for pharmaceutical systems and its six work streams: 1) industrial development, supply chains and private sector, 2) market shaping, demand and trade facilitation, 3) regulatory strengthening, 4) technology transfer and intellectual property management, 5) access to finance, 6) R&D, higher education and skills. \nThe Government of Ghana since 2021 has continued to show notable commitments and progress towards becoming the pharmaceutical manufacturing hub in the sub-region with a focus to developing local pharma manufacturing, with vaccines declared high priority coupled with its strong and collaborative research and development (R&D) base for the region/continent, especially biological research, clinical trials and plant-based medicine and Stable, predictable political environment. \nFOOD AND DRUGS AUTHORITY \nThe Food and Drugs Authority (FDA) is mandated by Parts 6, 7 & 8 of the Public Health Act 2012, Act 851 to protect public health and safety through the implementation of regulations for food, allopathic, herbal and veterinary medicines, biological products, medical devices, cosmetics, household chemical substances, tobacco, tobacco products and substances of abuse. The Authority also has a mandate to regulate and provide oversight for all clinical trials for the products described under the Act with the institution having evolved over the years in response to emerging threats to public health and safety, as well as technologies in product development and manufacturing.  \nThe Authority has been an AUDA-NEPAD designated Regional Centre of Regulatory Excellence (RCORE) for medicines, vigilance and clinical trials since 2014, and RCORE for Vaccine Regulatory Oversight for eight (8) out of nine (9) regulatory functions since 2023. This signifies that the FDA has the capacity and competency to train its peers in these regulatory function areas. The FDA is getting stronger as it takes on a prominent regional role in the network of ML3 agencies, including training. Locally, the FDA is now exerting strong  pressure for Good Manufacturing Practices (GMP) compliance while working with manufacturers to support necessary improvements.\nNATIONAL BIOSAFETY AUTHORITY  \nThe National Biosafety Authority (NBA) is a regulatory agency mandated by the Biosafety Law, 2011 (Act 831) to ensure the safety and effectiveness of genetically modified organisms (including plants, animals, microorganisms and their derivatives), during their development, transportation, handling and use to safeguard public health and the environment. The NBA serves as the national focal point for the Cartagena Protocol on Biosafety (CPB), the contact point for Biosafety Clearing House and the contact for Emergency Measures under the CPB. \nThe passage of the National Vaccine Institute bill in 2022 demonstrates Government of Ghana’s resolve to make Ghana a vaccine manufacturing hub for Africa. This not only calls for strong regulatory systems to ensure quality, safe and efficacious locally manufactured vaccines but also ensure the research and development of applicable vaccines does not pose threats to public health and safety through the maintenance of biosafety and biosecurity measures. \nThis requires the NBA to strengthen its capacity in several respects including revision of its enabling act, Act 831, infrastructure development (offices and laboratories), office and laboratory equipment, vehicles, personal protective equipment, strengthening staff capacity and implementation of digitalized systems and structures to improve process efficiency and productivity."
+    ],
+    "title": [
+     "Supply of Laboratory and Information Technology Equipment - Ghana"
+    ],
+    "esST_checksum": [
+     "B766D04BE826B6EB0E5229DE0C9A358346CDBF7E0F356947862FD6B616E95F4B"
+    ],
+    "cftId": [
+     "83e53d0c-64dd-4b61-b325-b88c8aef8e15-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "83e53d0c-64dd-4b61-b325-b88c8aef8e15-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Africa/Accra"
+    ],
+    "cftEstimatedTotalProcedureValue": [],
+    "cftContractNoticeLink": [
+     "[\"888827-2026\",\"247/2026\",\"2026-12-21T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095499"
+    ],
+    "caName": [
+     "Supply of Laboratory and Information Technology Equipment - Ghana"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-21T09:29:30.754+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-21T09:29:30.754+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83e53d0c-64dd-4b61-b325-b88c8aef8e15-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"DAY\",\"durationMeasure\":\"90\"},\"languages\":[{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=83e53d0c-64dd-4b61-b325-b88c8aef8e15\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[{\"ccmCode\":\"SSA\",\"ccmTaxonomyTree\":\"45091444.45091456.44995760\",\"ccmType\":\"Program\",\"description\":\"Sub-Saharan Africa\",\"ccmInternalId\":\"44995760\",\"ccmContext\":\"RELEX\"}],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-26+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-25+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-04+00:00\",\"endTime\":\"2027-02-04+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-INTPA/ACC/2026/EA-OP/0099-LOT-1\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"38000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":24},\"procurementTypeCode\":\"supplies\",\"name\":\"Supply of Analytical and General Laboratory Equipment for Ghana\\u2019s Food and Drugs Authority\",\"description\":\"The tenderer shall supply, deliver, install, commission, qualify and provide other related after-sales services of analytical and general laboratory equipment to the Food and Drugs Authority for its Vaccines and Biopharmaceuticals Control (VBQC) and Microbiology Laboratories.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[{\"ccmCode\":\"GH\",\"ccmTaxonomyTree\":\"31085111.31085496.20000896\",\"ccmType\":\"Country\",\"description\":\"Ghana\",\"ccmInternalId\":\"20000896\",\"ccmContext\":\"GEN\"}],\"procurementProjectLotID\":\"LOT-0001\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"DAY\",\"durationMeasure\":\"90\"},\"languages\":[{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=83e53d0c-64dd-4b61-b325-b88c8aef8e15\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[{\"ccmCode\":\"SSA\",\"ccmTaxonomyTree\":\"45091444.45091456.44995760\",\"ccmType\":\"Program\",\"description\":\"Sub-Saharan Africa\",\"ccmInternalId\":\"44995760\",\"ccmContext\":\"RELEX\"}],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-26+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-25+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-04+00:00\",\"endTime\":\"2027-02-04+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-INTPA/ACC/2026/EA-OP/0099-LOT-2\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"38000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":24},\"procurementTypeCode\":\"supplies\",\"name\":\"Supply of Microbiology, Cold-Chain and Sterilisation Equipment for Ghana\\u2019s Food and Drugs Authority\",\"description\":\"The tenderer shall supply, deliver, install, commission, qualify and provide other related after-sales services of Microbiology, Cold-Chain and Sterilisation Equipment for Ghana\\u2019s Food and Drugs Authority\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false},\"benefittingZones\":[{\"ccmCode\":\"GH\",\"ccmTaxonomyTree\":\"31085111.31085496.20000896\",\"ccmType\":\"Country\",\"description\":\"Ghana\",\"ccmInternalId\":\"20000896\",\"ccmContext\":\"GEN\"}],\"procurementProjectLotID\":\"LOT-0002\"},{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"DAY\",\"durationMeasure\":\"90\"},\"languages\":[{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=83e53d0c-64dd-4b61-b325-b88c8aef8e15\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"100\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[{\"ccmCode\":\"SSA\",\"ccmTaxonomyTree\":\"45091444.45091456.44995760\",\"ccmType\":\"Program\",\"description\":\"Sub-Saharan Africa\",\"ccmInternalId\":\"44995760\",\"ccmContext\":\"RELEX\"}],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8\",\"governmentAgreementConstraintIndicator\":false,\"submissionMethodCodeListName\":\"esubmission\",\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-26+00:00\",\"occurrenceTime\":\"10:00:00+00:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-25+00:00\",\"endTime\":\"16:00:59+00:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-02-04+00:00\",\"endTime\":\"2027-02-04+00:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProject\":{\"procurementProjectID\":\"EC-INTPA/ACC/2026/EA-OP/0099-LOT-3\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"30000000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":24},\"procurementTypeCode\":\"supplies\",\"name\":\"Supply of IT equipment for Ghana\\u2019s National Biosafety Authority\",\"description\":\"The tenderer shall supply, deliver, install, and provide after sales services training and maintenance of laptops (complete with all accessories) including Operating and Application Software (both proprietary and tailor-made) with appropriate hands on training to the National Biosafety Authority. \\n\\nThe laptops will support the NBA in the performance of its statutory functions under the Biosafety Act, 2011 (Act 831), particularly in relation to the regulation, monitoring, and enforcement of biosafety requirements in Ghana. They will enable scientific officers and regulatory staff to review, assess, and process applications relating to the development, transfer, handling, confined use, release, and commercialisation of genetically modified organisms (GMOs) and related products, while also supporting risk assessments, review of confined trial reports, and preparation of evidence-based recommendations for regulatory decisions.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"30200000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"benefittingZones\":[{\"ccmCode\":\"GH\",\"ccmTaxonomyTree\":\"31085111.31085496.20000896\",\"ccmType\":\"Country\",\"description\":\"Ghana\",\"ccmInternalId\":\"20000896\",\"ccmContext\":\"GEN\"}],\"procurementProjectLotID\":\"LOT-0003\"}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [
+     "20000896"
+    ],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Commission, INTPA - International Partnerships\",\"link\":\"https://international-partnerships.ec.europa.eu/index_en\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-21T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": []
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Supply of Laboratory and Information Technology Equipment - Ghana. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/83e53d0c-64dd-4b61-b325-b88c8aef8e15-CN"
   }
  ]
 }
