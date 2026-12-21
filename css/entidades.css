@@ -577,3 +577,4 @@ html.pde-lock,html.pde-lock body{overflow:hidden}
 .pde-band .pde-lic{padding:2px 8px;border-radius:20px;background:rgba(140,198,63,.16);font-size:12px;font-weight:700;color:var(--l)}
 .pde-st-lic{margin-left:6px;border-color:#cfe3b4}
 .pde-st-lic.pde-on{background:var(--g);border-color:var(--g);color:#fff}
+.pde-db-m p.pde-nd{font-size:15px;color:var(--mut)}

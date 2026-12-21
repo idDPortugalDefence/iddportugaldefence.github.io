@@ -156,7 +156,7 @@
       '<div class="pde-band"><button type="button" class="pde-pick' + (on ? ' pde-on' : '') + '" data-pick="' + e.id + '" aria-pressed="' + !!on + '">' + (on ? '✓ Selecionada' : '+ Selecionar') + '</button>' + '<div class="pde-bs">' + (lic(e) ? '<span class="pde-lic" title="Licenciada pela DGAPDN, segundo a lista de ' + licData(e) + '">Licenciada DGAPDN</span>' : '') + (part(e) ? '<span>Grupo idD</span>' : '') + '</div></div>' +
       '<button type="button" class="pde-c" data-ent="' + e.id + '" aria-label="Ver ' + esc(e.curto) + '">' +
       '<span class="pde-ph' + (e.foto ? ' pde-ph-img' : '') + '"' + (e.foto ? ' style="background-image:url(\'' + BASE + 'assets/' + esc(e.foto) + '\')"' : '') + '>' + (e.foto ? '' : '<em class="pde-ph-w">' + esc(e.tag) + '</em>') + '</span>' +
-      '<span class="pde-cb">' + logoBox(e) + '<b>' + esc(e.curto) + '</b><small>' + esc(e.resumo) + '</small>' +
+      '<span class="pde-cb">' + logoBox(e) + '<b>' + esc(e.curto) + '</b>' + (e.resumo ? '<small>' + esc(e.resumo) + '</small>' : '') +
       '<span class="pde-kvs"><span><i>' + (e.tipo ? 'Tipo' : 'Setor') + '</i><u></u><strong>' + esc(e.tag) + '</strong></span><span><i>Sede</i><u></u><strong title="' + esc(e.concelho) + '">' + esc(curtoLocal(e.concelho)) + '</strong></span>' + (part(e) ? '<span><i>Participação idD</i><u></u><strong>' + pct(e.pctIdD) + '</strong></span>' : '<span><i>Website</i><u></u><strong>' + (e.url ? esc(host(e.url)) : '—') + '</strong></span>') + '</span>' +
       '<span class="pde-dts" aria-label="Domínios: ' + esc(e.dominios.map(function (d) { return DCUR[d]; }).join(', ')) + '">' + doms + '</span></span></button></div>';
   }
@@ -206,7 +206,7 @@
     fr.forEach(function (f) { cur = cur ? cur + ' ' + f : f; if (cur.length > 220) { ps.push(cur); cur = ''; } }); if (cur) ps.push(cur);
     if (ps.length > 1 && ps[ps.length - 1].length < 90) { ps[ps.length - 2] += ' ' + ps.pop(); }
     $('[data-body]').innerHTML = '<div class="pde-dh"' + (e.foto ? ' style="background-image:linear-gradient(0deg,rgba(20,48,30,.95),rgba(20,48,30,.35)),url(\'' + BASE + 'assets/' + esc(e.foto) + '\')"' : '') + '>' + logoBox(e) + '<span class="pde-tg">' + esc(e.tag) + (part(e) ? ' · Grupo idD' : '') + '</span><h2>' + esc(e.nome) + '</h2></div>' +
-      '<div class="pde-db"><div class="pde-db-m">' + (ps.length ? '<h3>Sobre a entidade</h3>' + ps.map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') : '') + '</div>' +
+      '<div class="pde-db"><div class="pde-db-m">' + '<h3>Sobre a entidade</h3>' + (ps.length ? ps.map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') : '<p class="pde-nd">Descrição em atualização.</p>') + '</div>' +
       '<aside class="pde-db-s">' +
       (e.tipo ? bloco('Tipo', esc(e.tag)) : '') +
       (lic(e) ? bloco('Licenciamento', '<b>Licenciada pela DGAPDN</b><small>Segundo a lista de entidades habilitadas de ' + licData(e) + '</small>') : '') +
@@ -261,7 +261,7 @@
         '<div class="pg-nums">' + GRP.map(function (k) { return '<div><b>' + k[0] + (k[1] ? '<small>' + k[1] + '</small>' : '') + '</b><span>' + k[2] + '</span></div>'; }).join('') + '</div>' +
         '<h3 class="pg-sub">Empresas <b>participadas</b></h3><div class="pg-parts">' + P.map(function (e) {
           return '<div class="pp"><div class="pp-ph' + (e.foto ? '' : ' noimg') + '">' + (e.foto ? '<img class="pp-im" src="' + IMG(e.foto) + '" alt=""><img class="pp-sh" src="' + IMG('cat-sombra.png') + '" alt="">' : '') + '<span>' + esc(e.tag) + '</span><b>' + esc(e.curto) + '</b></div>' +
-            '<p>' + esc(e.resumo) + '</p><div class="pp-s"><b>' + pct(e.pctIdD) + '</b><small>idD Portugal Defence</small></div><i><em style="width:' + e.pctIdD + '%"></em></i>' + (e.outros ? '<div class="pp-o">' + esc(e.outros) + '</div>' : '') + '</div>'; }).join('') + '</div>' +
+            (e.resumo ? '<p>' + esc(e.resumo) + '</p>' : '') + '<div class="pp-s"><b>' + pct(e.pctIdD) + '</b><small>idD Portugal Defence</small></div><i><em style="width:' + e.pctIdD + '%"></em></i>' + (e.outros ? '<div class="pp-o">' + esc(e.outros) + '</div>' : '') + '</div>'; }).join('') + '</div>' +
         '<div class="pg-foot dark"><img src="' + IMG('logo-idd.png') + '" alt=""></div></div></section>';
     }
     var IX = [];
@@ -275,7 +275,7 @@
       return '<div class="fx-u">' + div + '<article id="fx-' + e.id + '" class="fx' + ((d || '').length < 1300 ? ' fx-short' : '') + '">' +
         '<div class="fx-hd"><div class="fx-lg">' + (e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<b>' + esc(inic(e.curto)) + '</b>') + '</div>' +
           '<div class="fx-ttl"><span>' + esc(e.tag) + (part(e) ? ' <em>Grupo idD · ' + pct(e.pctIdD) + '</em>' : '') + (lic(e) ? ' <em>Licenciada DGAPDN</em>' : '') + '</span><h2>' + esc(e.nome) + '</h2></div><div class="fx-dts">' + doms + '</div></div>' +
-        '<p class="fx-p' + (d ? '' : ' nd') + '">' + esc(d || 'Descrição não disponível.') + '</p>' +
+        (d ? '<p class="fx-p">' + esc(d) + '</p>' : '') +
         '<div class="fx-ft"><div class="fx-sets">' + e.setores.map(function (x) { return '<span>' + esc(setNome(x)) + '</span>'; }).join('') + '</div>' +
           '<div class="fx-mt">' + (loc ? '<span>' + esc(loc) + '</span>' : '') + (e.url ? '<a href="' + esc(e.url) + '">' + esc(host(e.url)) + '</a>' : '') + (e.email ? '<a href="mailto:' + esc(e.email) + '">' + esc(e.email) + '</a>' : '') + '</div></div></article></div>';
     });
