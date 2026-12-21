@@ -92,6 +92,7 @@ function natoItem(r){if('projectTitle' in r||'detailsUrl' in r)return natoJson(r
 function natoBuild(rows){const seen=new Set();return (rows||[]).map(natoItem).filter(o=>o.titulo&&!seen.has(o.id)&&seen.add(o.id));}
 const strip=h=>String(h||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/&#39;|&rsquo;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 function ueItem(r){const m=r.metadata||{},g=k=>(m[k]||[])[0];const id=g('identifier');if(!id)return null;
+  if(g('type')==='8')return ueCascata(m,g);
   const prog=/^EDF-EDIP-USI/.test(id)?'EDIP':/^EDF-EDIP/.test(id)?'EDIP':/^EDF-.*(ASAP)/.test(id)?'ASAP':/^EDF-.*EDIRPA/.test(id)?'EDIRPA':/^EDF/.test(id)?'FED':(id.split('-')[0]);
   const hoje=new Date().toISOString().slice(0,10);
   const prazos=(m.deadlineDate||[]).map(d=>String(d).slice(0,10)).filter(Boolean).sort();
@@ -103,6 +104,17 @@ function ueItem(r){const m=r.metadata||{},g=k=>(m[k]||[])[0];const id=g('identif
     prazo:prox?prox+'T23:59:00':null,prazos,multi:prazos.length>1,orcamento:orc||null,objetivo:obj.slice(0,600),
     estado:g('status')==='31094501'?'previsto':'aberto',
     link:'https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/'+id};}
+// Chamadas em cascata (financiamento a terceiros) de projetos do FED: no portal vêm com o título do tópico de origem; usa-se o título da própria chamada.
+function ueCascata(m,g){const cid=g('ccm2Id')||g('callccm2Id');if(!cid)return null;
+  const prazos=(m.deadlineDate||[]).map(d=>String(d).slice(0,10)).filter(Boolean).sort();
+  const hoje=new Date().toISOString().slice(0,10),prox=(m.deadlineDate||[]).map(String).sort().find(d=>d.slice(0,10)>=hoje)||null;
+  const ac=clean(g('projectAcronym')||''),pn=clean(g('projectName')||''),b=+g('budget');
+  return {id:'CASCATA-'+cid,fonte:'ue',programa:'EUDIS',usi:false,titulo:clean(g('callTitle')||g('caName')||g('title')),
+    concurso:(ac?ac+(pn?': '+pn:''):'')+'. '+(strip(g('furtherInformation')).slice(0,320).match(/^.*[.!?](?=\s|$)/)||[''])[0],call:ac?ac+' (cascata)':'',
+    tipoAcao:'Financiamento em cascata',abertura:g('startDate')?String(g('startDate')).slice(0,10):null,
+    prazo:prox?prox.slice(0,19):null,prazos,multi:prazos.length>1,orcamento:isNaN(b)||!b?null:b,objetivo:strip(g('description')).slice(0,600),
+    estado:g('status')==='31094501'?'previsto':'aberto',origem:g('identifier')||'',
+    link:g('url')||('https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/'+cid)};}
 function ueBuild(results){const seen=new Set();return (results||[]).map(ueItem).filter(o=>o&&!seen.has(o.id)&&seen.add(o.id));}
 const api={norm,parse,build,setores,csv,natoBuild,ueBuild};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.OPCORE=api;

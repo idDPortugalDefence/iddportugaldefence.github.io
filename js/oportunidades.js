@@ -131,7 +131,7 @@
           obj: o.objetivo ? o.objetivo + (o.objetivo.length >= 600 ? '…' : '') : '',
           linhas: row('Código do tópico', esc(o.id)) + row('Concurso', esc(o.call)) + row('Tipo de ação', esc(o.tipoAcao)) + row('Abertura', esc(dfmt(o.abertura))) +
             row(o.multi ? 'Datas de candidatura' : 'Prazo de candidatura', esc((o.prazos || []).map(function (d) { return dfmt(d + 'T12:00:00') + (d < hoje ? ' (passou)' : ''); }).join(' · '))),
-          botao: o.manual ? 'Ver a chamada' : 'Ver no portal Funding & Tenders', nota: eudis(o) ? 'Chamada do EUDIS, o esquema de inovação na defesa da UE, pensado sobretudo para PME, start-ups e centros de investigação. Mais apoios do EUDIS (aceleração, coaching, hackathons) em eudis.europa.eu.' : '',
+          botao: o.manual || o.programa === 'EUDIS' ? 'Ver a chamada' : 'Ver no portal Funding & Tenders', nota: eudis(o) ? 'Chamada do EUDIS, o esquema de inovação na defesa da UE, pensado sobretudo para PME, start-ups e centros de investigação. Mais apoios do EUDIS (aceleração, coaching, hackathons) em eudis.europa.eu.' : '',
           chips: [o.tipoAcao ? o.tipoAcao.replace(/^EDF\s*/, '') : '', o.multi ? 'Várias datas de candidatura' : '', o.estado === 'previsto' ? 'Previsto' : ''], valSub: o.call || '',
           grupos: grupo('Identificação', row('Código do tópico', esc(o.id)) + row('Concurso', esc(o.call)) + row('Tipo de ação', esc(o.tipoAcao))) +
             grupo('Datas', row(o.multi ? 'Datas de candidatura' : 'Prazo de candidatura', esc((o.prazos || []).map(function (d) { return dfmt(d + 'T12:00:00') + (d < hoje ? ' (passou)' : ''); }).join(' · ')))) };
