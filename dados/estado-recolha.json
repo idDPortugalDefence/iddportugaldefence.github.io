@@ -1,14 +1,16 @@
 {
- "verificado": "2026-12-21T15:02:07.134Z",
- "tudoBem": true,
- "problemas": [],
+ "verificado": "2026-12-21T15:57:51.548Z",
+ "tudoBem": false,
+ "problemas": [
+  "NCIA: não é atualizada há 13 horas. O computador pode estar desligado ou a tarefa agendada parou."
+ ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 29,
-   "atualizado": "2026-12-21T14:59:50.597Z",
+   "atualizado": "2026-12-21T15:55:47.147Z",
    "captura": {
-    "naOrigem": 81,
-    "lidas": 81,
+    "naOrigem": 82,
+    "lidas": 82,
     "defesa": 2,
     "detalheFalhou": 0,
     "versoes": "OmP184EIb1UotlVQ5+SItg / zArGTO0Cl4zl9FelceDBVQ"
@@ -16,11 +18,11 @@
    "ok": true
   },
   "NSPA": {
-   "oportunidades": 412,
-   "atualizado": "2026-12-21T14:59:50.597Z",
+   "oportunidades": 414,
+   "atualizado": "2026-12-21T15:55:47.147Z",
    "captura": {
-    "naOrigem": 6983,
-    "lidas": 6983,
+    "naOrigem": 6985,
+    "lidas": 6985,
     "malformadas": 0,
     "semTitulo": 0,
     "semPrazo": 0,
@@ -30,8 +32,8 @@
    "ok": true
   },
   "NATO": {
-   "oportunidades": 506,
-   "atualizado": "2026-12-21T14:59:50.597Z",
+   "oportunidades": 508,
+   "atualizado": "2026-12-21T15:55:47.147Z",
    "captura": {
     "naOrigem": 478,
     "lidas": 477,
@@ -42,7 +44,7 @@
   },
   "UE": {
    "oportunidades": 64,
-   "atualizado": "2026-12-21T14:59:50.597Z",
+   "atualizado": "2026-12-21T15:55:47.147Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -53,10 +55,10 @@
   },
   "UE concursos": {
    "oportunidades": 23,
-   "atualizado": "2026-12-21T14:59:50.597Z",
+   "atualizado": "2026-12-21T15:55:47.147Z",
    "captura": {
     "limiteAtingido": false,
-    "naOrigem": 1428,
+    "naOrigem": 1427,
     "semEntidade": 0,
     "semTitulo": 1
    },
@@ -66,12 +68,11 @@
    "oportunidades": 33,
    "atualizado": "2026-12-21T03:12:07.627Z",
    "captura": null,
-   "ok": true
+   "ok": false
   }
  },
  "historico": {
   "Diário da República": [
-   27,
    26,
    27,
    28,
@@ -136,6 +137,7 @@
    26,
    26,
    26,
+   29,
    29,
    29,
    29,
@@ -209,14 +211,14 @@
    416,
    416,
    416,
-   416,
    415,
    415,
    415,
    412,
    412,
    412,
-   412
+   412,
+   414
   ],
   "NATO": [
    489,
@@ -235,7 +237,6 @@
    489,
    489,
    489,
-   489,
    491,
    509,
    509,
@@ -290,7 +291,8 @@
    506,
    506,
    506,
-   506
+   506,
+   508
   ],
   "UE": [
    64,
@@ -515,6 +517,8 @@
    33
   ]
  },
- "seguidos": {},
+ "seguidos": {
+  "NCIA:antigo": 1
+ },
  "avisados": {}
 }
