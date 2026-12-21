@@ -328,4 +328,27 @@ for (const [nome, f] of [['Diário da República', dr], ['NSPA', nspa], ['NATO',
   try { const r = await f(); execucao[nome] = { ok: true, resultado: String(r) }; console.log(`${nome}: ${r} oportunidades`); }
   catch (e) { erros++; execucao[nome] = { ok: false, erro: causa(e) }; console.error(`${nome}: erro (${causa(e)}); mantém-se a recolha anterior`); }
 }
+// Oportunidades acrescentadas à mão (P36): dados/manuais.json. Junta-as ao ficheiro de cada fonte e tira as que estão em "esconder".
+function manuais() {
+  let m;
+  try { m = JSON.parse(fs.readFileSync(path.join(saida, 'manuais.json'), 'utf8')); } catch (e) { return 'sem ficheiro'; }
+  const esc = new Set((m.esconder || []).map(String));
+  const fora = o => [o.id, o.ref, o.link].some(v => v != null && esc.has(String(v)));
+  const FICH = { nacionais: 'oportunidades.json', nato: 'nato.json', ue: 'ue.json' };
+  let juntas = 0, escondidas = 0;
+  for (const [fonte, fich] of Object.entries(FICH)) {
+    let j;
+    try { j = JSON.parse(fs.readFileSync(path.join(saida, fich), 'utf8')); } catch (e) { continue; }
+    const auto = (j.lista || []).filter(o => !o.manual);
+    const base = auto.filter(o => !fora(o));
+    escondidas += auto.length - base.length;
+    const extra = (m.acrescentar || []).filter(o => o.fonte === fonte && !fora(o)).map(o => Object.assign({}, o, { manual: true }));
+    juntas += extra.length;
+    j.lista = base.concat(extra);
+    grava(fich, j);
+  }
+  return juntas + ' acrescentadas, ' + escondidas + ' escondidas';
+}
+try { const r = manuais(); execucao['Manuais'] = { ok: true, resultado: r }; console.log('Manuais: ' + r); }
+catch (e) { execucao['Manuais'] = { ok: false, erro: String(e && e.message || e) }; console.error('Manuais: erro ' + e); }
 try { fs.writeFileSync('recolha-execucao.json', JSON.stringify({ quando: new Date().toISOString(), execucao, captura: CAPTURA }, null, 1)); } catch (e) {}

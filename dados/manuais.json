@@ -1,0 +1,23 @@
+{
+  "_leia": "Oportunidades acrescentadas à mão (P36). A recolha junta-as ao ficheiro da fonte (nacionais, nato ou ue) e marca-as com manual:true. Saem sozinhas quando o prazo passa. 'esconder' tem ids, referências ou links de oportunidades que entraram por engano.",
+  "acrescentar": [
+    {
+      "fonte": "ue",
+      "id": "D-STORM-FSTP-CALL1",
+      "programa": "EUDIS",
+      "titulo": "D-STORM: munições de vaguear e UCAS, casos de uso, cenários e conceitos de operação (financiamento em cascata, 1.ª chamada)",
+      "concurso": "Chamada aberta do projeto D-STORM, financiado pelo Fundo Europeu de Defesa, para PME e start-ups da UE, da Noruega ou da Ucrânia. Até 10 mil euros por entidade, com acompanhamento técnico e mentoria.",
+      "call": "D-STORM FSTP Call 1",
+      "tipoAcao": "Financiamento em cascata",
+      "abertura": "2026-11-09",
+      "prazo": "2027-01-11T10:00:00",
+      "prazos": ["2027-01-11"],
+      "multi": false,
+      "orcamento": null,
+      "objetivo": "",
+      "estado": "aberto",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47790029"
+    }
+  ],
+  "esconder": []
+}

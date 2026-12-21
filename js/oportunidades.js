@@ -23,7 +23,7 @@
   function money(v, m) { return v == null ? '' : (m === 'EUR' || !m ? eur.format(v) : v.toLocaleString('pt-PT') + ' ' + m); }
   function eurK(v) { return v >= 1e6 ? (v / 1e6).toLocaleString('pt-PT', { maximumFractionDigits: 1 }) + ' M€' : v >= 1e4 ? Math.round(v / 1e3).toLocaleString('pt-PT') + ' mil €' : eur.format(v); }
   function cap(s) { s = String(s || ''); return s === s.toUpperCase() && s.length > 6 ? s.charAt(0) + s.slice(1).toLowerCase() : s; }
-  function eudis(o) { return o.programa === 'FED' && /-(SMERO|SME|DIS|CHALLENGE)(-|$)/.test(o.id || ''); }
+  function eudis(o) { return o.programa === 'EUDIS' || (o.programa === 'FED' && /-(SMERO|SME|DIS|CHALLENGE)(-|$)/.test(o.id || '')); }
   function novo(p) { return p && (Date.now() - new Date(p)) / 864e5 <= 3; }
   function prazoHtml(o) {
     if (!o.prazo) return '<span class="pdx-dl"><b>Prazo no anúncio</b><small>Consulte a fonte oficial</small></span>';
@@ -104,14 +104,14 @@
     },
     ue: {
       fich: 'ue.json', nome: 'UE', sub: 'FED, EDIP e concursos', cor: '#003399',
-      ents: ['FED', 'EDIP', 'Concurso'], ent: function (o) { return o.programa; }, entNome: { FED: 'Fundo Europeu de Defesa (FED)', EDIP: 'EDIP', Concurso: 'Concursos das agências da UE' },
+      ents: ['FED', 'EDIP', 'EUDIS', 'Concurso'], ent: function (o) { return o.programa; }, entNome: { FED: 'Fundo Europeu de Defesa (FED)', EDIP: 'EDIP', EUDIS: 'EUDIS (cascata)', Concurso: 'Concursos das agências da UE' },
       ordens: [['prazo', 'Prazo mais próximo'], ['valor', 'Maior orçamento'], ['recentes', 'Abertura mais recente']],
       ordenar: function (L, s) { if (s === 'valor') L.sort(function (a, b) { return (b.orcamento || 0) - (a.orcamento || 0); }); else if (s === 'recentes') L.sort(function (a, b) { return String(b.abertura || '').localeCompare(String(a.abertura || '')); }); else L.sort(function (a, b) { return String(a.prazo || '9').localeCompare(String(b.prazo || '9')); }); },
       pesquisa: function (o) { return [o.titulo, o.concurso, o.id, o.call, o.programa, eudis(o) ? 'EUDIS inovação PME start-ups' : '', o.objetivo, o.tipoAcao, o.entidade, o.entidadeNome, o.ref, o.cpv]; },
       cartao: function (o) {
         if (o.programa === 'Concurso') return { tag: o.entidade, extra: novo(o.abertura) ? 'Novo' : (o.estado === 'previsto' ? 'Previsto' : ''), ref: o.ref || 'Concurso', titulo: o.titulo,
           meta: [PROC[o.procedimento] || ''], valL: 'Publicado', val: o.abertura ? dfmt(o.abertura) : '—' };
-        return { tag: o.programa + (eudis(o) ? ' · EUDIS' : '') + (o.usi ? ' · Ucrânia (USI)' : ''), extra: o.estado === 'previsto' ? 'Previsto' : '', ref: o.id, titulo: o.titulo,
+        return { tag: o.programa + (eudis(o) && o.programa !== 'EUDIS' ? ' · EUDIS' : '') + (o.usi ? ' · Ucrânia (USI)' : ''), extra: o.estado === 'previsto' ? 'Previsto' : '', ref: o.id, titulo: o.titulo,
           meta: [o.tipoAcao ? o.tipoAcao.replace(/^EDF\s*/, '') : '', o.multi ? 'Várias datas de candidatura' : ''],
           valL: o.orcamento ? 'Orçamento indicativo' : 'Abertura', val: o.orcamento ? eurK(o.orcamento) : (o.abertura ? dfmt(o.abertura) : '—') };
       },
@@ -126,12 +126,12 @@
             grupo('Submissão', row('Modalidade', (o.dps || /\bDPS\b|dynamic purchasing/i.test(o.titulo || '')) ? 'Sistema de aquisição dinâmico: as empresas podem pedir a admissão a qualquer momento até ao fim do prazo' : '') + row('Plataforma de submissão', o.plataforma && !/funding-tenders/.test(o.plataforma) ? '<a href="' + esc(o.plataforma) + '" target="_blank" rel="noopener">' + esc((o.plataforma.match(/^https?:\/\/([^/]+)/) || [])[1] || o.plataforma) + '</a>' : '')),
           botao: 'Ver no portal Funding & Tenders', nota: 'Os concursos das agências e serviços da UE estão abertos a empresas estabelecidas na UE, isoladas ou em agrupamento. A documentação e a submissão estão indicadas no anúncio.' };
         var hoje = new Date().toISOString().slice(0, 10);
-        return { tag: (o.programa === 'FED' ? 'Fundo Europeu de Defesa' + (eudis(o) ? ' · EUDIS' : '') : 'EDIP · Programa para a Indústria de Defesa') + (o.usi ? ' · Ucrânia (USI)' : ''), titulo: o.titulo, texto: o.concurso,
+        return { tag: (o.programa === 'FED' ? 'Fundo Europeu de Defesa' + (eudis(o) ? ' · EUDIS' : '') : o.programa === 'EUDIS' ? 'EUDIS · Financiamento em cascata' : 'EDIP · Programa para a Indústria de Defesa') + (o.usi ? ' · Ucrânia (USI)' : ''), titulo: o.titulo, texto: o.concurso,
           valL: 'Orçamento indicativo', val: o.orcamento ? eur.format(o.orcamento) : '—',
           obj: o.objetivo ? o.objetivo + (o.objetivo.length >= 600 ? '…' : '') : '',
           linhas: row('Código do tópico', esc(o.id)) + row('Concurso', esc(o.call)) + row('Tipo de ação', esc(o.tipoAcao)) + row('Abertura', esc(dfmt(o.abertura))) +
             row(o.multi ? 'Datas de candidatura' : 'Prazo de candidatura', esc((o.prazos || []).map(function (d) { return dfmt(d + 'T12:00:00') + (d < hoje ? ' (passou)' : ''); }).join(' · '))),
-          botao: 'Ver no portal Funding & Tenders', nota: eudis(o) ? 'Chamada do EUDIS, o esquema de inovação na defesa da UE, pensado sobretudo para PME, start-ups e centros de investigação. Mais apoios do EUDIS (aceleração, coaching, hackathons) em eudis.europa.eu.' : '',
+          botao: o.manual ? 'Ver a chamada' : 'Ver no portal Funding & Tenders', nota: eudis(o) ? 'Chamada do EUDIS, o esquema de inovação na defesa da UE, pensado sobretudo para PME, start-ups e centros de investigação. Mais apoios do EUDIS (aceleração, coaching, hackathons) em eudis.europa.eu.' : '',
           chips: [o.tipoAcao ? o.tipoAcao.replace(/^EDF\s*/, '') : '', o.multi ? 'Várias datas de candidatura' : '', o.estado === 'previsto' ? 'Previsto' : ''], valSub: o.call || '',
           grupos: grupo('Identificação', row('Código do tópico', esc(o.id)) + row('Concurso', esc(o.call)) + row('Tipo de ação', esc(o.tipoAcao))) +
             grupo('Datas', row(o.multi ? 'Datas de candidatura' : 'Prazo de candidatura', esc((o.prazos || []).map(function (d) { return dfmt(d + 'T12:00:00') + (d < hoje ? ' (passou)' : ''); }).join(' · ')))) };
@@ -228,7 +228,7 @@
     }
     var abertas = S.dados[k].filter(aberta);
     $('[data-chips]').innerHTML = '<button type="button" class="pdx-chip' + (!f.ent ? ' pdx-on' : '') + '" data-ent="">Todas <i>' + abertas.length + '</i></button>' +
-      F.ents.map(function (e) { var n = abertas.filter(function (o) { return F.ent(o) === e; }).length; return '<button type="button" class="pdx-chip' + (f.ent === e ? ' pdx-on' : '') + '" data-ent="' + esc(e) + '">' + esc((F.entNome && F.entNome[e]) || e) + ' <i>' + n + '</i></button>'; }).join('');
+      F.ents.map(function (e) { var n = abertas.filter(function (o) { return F.ent(o) === e; }).length; if (!n && e === 'EUDIS' && f.ent !== e) return ''; return '<button type="button" class="pdx-chip' + (f.ent === e ? ' pdx-on' : '') + '" data-ent="' + esc(e) + '">' + esc((F.entNome && F.entNome[e]) || e) + ' <i>' + n + '</i></button>'; }).join('');
     var L = lista(k); F.ordenar(L, f.sort); ATUAL = L;
     $('[data-res]').textContent = L.length === 1 ? '1 oportunidade em aberto' : L.length + ' oportunidades em aberto';
     var g = S.gerado[k]; $('[data-upd]').textContent = g ? 'Atualizado a ' + new Date(g).toLocaleDateString('pt-PT') + ', ' + tfmt(g) : '';
