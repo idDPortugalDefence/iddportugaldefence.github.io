@@ -104,6 +104,13 @@ for (const p of problemas) {
 }
 const resolvidos = [...new Set(Object.keys(avisados).filter((k) => !problemas.some((p) => p.chave === k)).map((k) => k.split(':')[0]))];
 
+// 5) Aviso no site: fontes que não se conseguem ler. Em manutenção avisa logo; outros erros só à segunda recolha seguida.
+for (const [nome, e] of Object.entries(exec)) {
+  if (e.ok || !resumo[nome]) continue;
+  const manutencao = /manuten/i.test(e.erro || '');
+  if (manutencao || seguidos[nome + ':erro'] >= 2) resumo[nome].indisponivel = manutencao ? 'manutencao' : 'erro';
+}
+
 fs.writeFileSync(path.join(dados, 'estado-recolha.json'), JSON.stringify({
   verificado: agora.toISOString(), tudoBem: problemas.length === 0, problemas: problemas.map((p) => p.texto),
   fontes: resumo, historico: novoHist, seguidos, avisados: avisos

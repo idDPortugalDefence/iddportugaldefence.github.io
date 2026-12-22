@@ -152,7 +152,10 @@ async function nspa() {
     if (process.env.NSPA_FIXTURE) { if (pg > 1) break; h = fs.readFileSync(process.env.NSPA_FIXTURE, 'utf8'); }
     else {
       const r = await pedeComTentativas(feed(pg), { headers: { 'User-Agent': UA, 'X-Requested-With': 'XMLHttpRequest', Accept: 'text/html, */*; q=0.01', Referer: B + '/eProcurement5G/Opportunities/OpportunitiesList' } });
-      if (!r.ok) throw new Error('NSPA ' + r.status);
+      if (!r.ok) {
+        const corpo = await r.text().catch(() => '');
+        throw new Error('NSPA ' + r.status + (/maintenance/i.test(corpo) ? ', em manutenção' : ''));
+      }
       h = await r.text();
     }
     const linhas = [...h.matchAll(/<tr[^>]*row-id="([^"]+)"[^>]*>([\s\S]*?)<\/tr>/g)];

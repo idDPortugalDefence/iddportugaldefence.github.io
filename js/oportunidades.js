@@ -180,6 +180,7 @@
     '<div class="pdx-como" data-como></div>' +
     '<div class="pdx-stk-ph" data-stkph></div><div class="pdx-stk" data-stk><div class="pdx-mt" role="tablist">' + ORDEM.map(function (k) { var F = FONTES[k]; return '<button type="button" class="pdx-mtb" data-tab="' + k + '" style="--c:' + F.cor + '">' + F.nome + ' <i data-cnt="' + k + '">…</i></button>'; }).join('') + '</div>' +
     '<div class="pdx-bar"><div class="pdx-chips" data-chips></div><div class="pdx-tools"><label class="pdx-q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Pesquisar por palavra, referência, CPV…" data-q aria-label="Pesquisar"></label><select data-sort aria-label="Ordenar"></select></div></div></div>' +
+    '<div data-indisp role="status"></div>' +
     '<div class="pdx-info"><span><span data-res></span><button type="button" class="pdx-lnk" data-pickall></button></span><span data-upd></span></div>' +
     '<div class="pdx-list" data-list></div>' +
     '<div class="pdx-more"><button type="button" class="pdx-btn pdx-btn-o" data-more hidden>Mostrar mais</button></div>' +
@@ -214,8 +215,20 @@
       (COMOF ? '' : '<ol class="pdx-como-l">' + COMO[k].map(function (t, i) { return '<li><span>' + (i + 1) + '</span>' + esc(t) + '</li>'; }).join('') + '</ol>' +
         (k === 'nato' ? '<a class="pdx-como-a" href="' + GUIA_NATO + '" target="_blank" rel="noopener">Guia da idD de participação em concursos NATO ↗</a>' : '') + (k === 'nacionais' ? '<a class="pdx-como-a" href="' + location.pathname.replace(/oportunidades\/?$/, '') + 'marcas-de-qualificacao/">Tem produtos para o Exército ou a Marinha? Conheça as Marcas de Qualificação →</a>' : ''));
   }
+  /* Fontes que a recolha não conseguiu ler (dados/estado-recolha.json): [fonte, separador, entidade, nome no aviso] */
+  var INDISP = [['NSPA', 'nato', 'NSPA', 'portal da NSPA'], ['NATO', 'nato', '', 'portal de oportunidades da NATO'], ['Diário da República', 'nacionais', '', 'Diário da República'], ['UE', 'ue', '', 'portal de financiamento da UE'], ['UE concursos', 'ue', '', 'portal de concursos da UE']];
+  function indisp(k) { return INDISP.filter(function (x) { var e = S.estado && S.estado[x[0]]; return x[1] === k && e && e.indisponivel; }); }
+  function renderIndisp() {
+    var k = S.tab, ent = S.f[k].ent;
+    $('[data-indisp]').innerHTML = !S.dados[k] ? '' : indisp(k).filter(function (x) { return !x[2] || !ent || ent === x[2]; }).map(function (x) {
+      var e = S.estado[x[0]], man = e.indisponivel === 'manutencao';
+      return '<div class="pdx-man"><b>' + esc(x[3].charAt(0).toUpperCase() + x[3].slice(1)) + (man ? ' em manutenção' : ' temporariamente indisponível') + '</b>' +
+        (S.verificado ? '<span>Verificado a ' + esc(dfmt(S.verificado)) + ', ' + tfmt(S.verificado) + '</span>' : '') + '</div>';
+    }).join('');
+  }
   function render() {
     renderComo();
+    renderIndisp();
     var k = S.tab, F = FONTES[k], f = S.f[k];
     mount.style.setProperty('--c', F.cor);
     Array.prototype.forEach.call(mount.querySelectorAll('[data-tab]'), function (b) { var on = b.getAttribute('data-tab') === k; b.classList.toggle('pdx-on', on); b.setAttribute('aria-selected', on); });
@@ -228,7 +241,7 @@
     }
     var abertas = S.dados[k].filter(aberta);
     $('[data-chips]').innerHTML = '<button type="button" class="pdx-chip' + (!f.ent ? ' pdx-on' : '') + '" data-ent="">Todas <i>' + abertas.length + '</i></button>' +
-      F.ents.map(function (e) { var n = abertas.filter(function (o) { return F.ent(o) === e; }).length; if (!n && e === 'EUDIS' && f.ent !== e) return ''; return '<button type="button" class="pdx-chip' + (f.ent === e ? ' pdx-on' : '') + '" data-ent="' + esc(e) + '">' + esc((F.entNome && F.entNome[e]) || e) + ' <i>' + n + '</i></button>'; }).join('');
+      F.ents.map(function (e) { var n = abertas.filter(function (o) { return F.ent(o) === e; }).length; if (!n && e === 'EUDIS' && f.ent !== e) return ''; return '<button type="button" class="pdx-chip' + (f.ent === e ? ' pdx-on' : '') + '" data-ent="' + esc(e) + '">' + esc((F.entNome && F.entNome[e]) || e) + ' <i>' + n + '</i>' + (indisp(k).some(function (x) { return x[2] === e; }) ? '<span class="pdx-man-p" title="Fonte indisponível de momento"></span>' : '') + '</button>'; }).join('');
     var L = lista(k); F.ordenar(L, f.sort); ATUAL = L;
     $('[data-res]').textContent = L.length === 1 ? '1 oportunidade em aberto' : L.length + ' oportunidades em aberto';
     var g = S.gerado[k]; $('[data-upd]').textContent = g ? 'Atualizado a ' + new Date(g).toLocaleDateString('pt-PT') + ', ' + tfmt(g) : '';
@@ -386,6 +399,7 @@
   window.addEventListener('scroll', agenda, { passive: true }); window.addEventListener('resize', agenda);
   var mm = document.querySelector('.iddm'); if (mm && window.MutationObserver) new MutationObserver(agenda).observe(mm, { attributes: true, attributeFilter: ['class'] }); if (mm) mm.addEventListener('transitionend', agenda);
   render();
+  fetch(BASE + 'estado-recolha.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { S.estado = j.fontes || {}; S.verificado = j.verificado; render(); }).catch(function () {});
   ORDEM.forEach(function (k) {
     fetch(BASE + FONTES[k].fich, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
       S.dados[k] = j.lista || []; S.gerado[k] = j.gerado;
