@@ -1,11 +1,11 @@
 {
- "verificado": "2026-12-22T05:57:58.705Z",
+ "verificado": "2026-12-22T07:15:36.923Z",
  "tudoBem": true,
  "problemas": [],
  "fontes": {
   "Diário da República": {
    "oportunidades": 28,
-   "atualizado": "2026-12-22T05:55:59.584Z",
+   "atualizado": "2026-12-22T07:13:37.459Z",
    "captura": {
     "naOrigem": 138,
     "lidas": 138,
@@ -17,7 +17,7 @@
   },
   "NSPA": {
    "oportunidades": 415,
-   "atualizado": "2026-12-22T05:55:59.584Z",
+   "atualizado": "2026-12-22T07:13:37.459Z",
    "captura": {
     "naOrigem": 6987,
     "lidas": 6987,
@@ -30,8 +30,8 @@
    "ok": true
   },
   "NATO": {
-   "oportunidades": 490,
-   "atualizado": "2026-12-22T05:55:59.584Z",
+   "oportunidades": 508,
+   "atualizado": "2026-12-22T07:13:37.459Z",
    "captura": {
     "naOrigem": 478,
     "lidas": 477,
@@ -42,7 +42,7 @@
   },
   "UE": {
    "oportunidades": 65,
-   "atualizado": "2026-12-22T05:55:59.584Z",
+   "atualizado": "2026-12-22T07:13:37.459Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -53,7 +53,7 @@
   },
   "UE concursos": {
    "oportunidades": 24,
-   "atualizado": "2026-12-22T05:55:59.584Z",
+   "atualizado": "2026-12-22T07:13:37.459Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1437,
@@ -80,7 +80,6 @@
    27,
    27,
    27,
-   27,
    26,
    26,
    26,
@@ -130,6 +129,7 @@
    29,
    29,
    29,
+   28,
    28,
    28,
    28,
@@ -145,7 +145,6 @@
    28
   ],
   "NSPA": [
-   416,
    416,
    416,
    416,
@@ -216,10 +215,10 @@
    415,
    415,
    415,
+   415,
    415
   ],
   "NATO": [
-   489,
    489,
    491,
    509,
@@ -290,10 +289,10 @@
    490,
    490,
    490,
-   490
+   490,
+   508
   ],
   "UE": [
-   64,
    64,
    64,
    64,
@@ -364,10 +363,10 @@
    63,
    63,
    65,
+   65,
    65
   ],
   "UE concursos": [
-   23,
    23,
    23,
    23,
@@ -438,6 +437,7 @@
    22,
    22,
    24,
+   24,
    24
   ],
   "NCIA": [
@@ -499,7 +499,7 @@
    33,
    33,
    33,
-   33,
+   32,
    32,
    32,
    32,
