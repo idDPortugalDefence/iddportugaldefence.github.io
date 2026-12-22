@@ -1,14 +1,14 @@
 {
- "verificado": "2026-12-22T23:45:32.802Z",
+ "verificado": "2026-12-22T23:53:46.174Z",
  "tudoBem": false,
  "problemas": [
-  "NSPA: não foi possível ler a página de origem (NSPA 503). O site continua a mostrar a recolha anterior.",
+  "NSPA: não foi possível ler a página de origem (NSPA 503, em manutenção). O site continua a mostrar a recolha anterior.",
   "NSPA: não é atualizada há 8 horas."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 29,
-   "atualizado": "2026-12-22T23:44:31.087Z",
+   "atualizado": "2026-12-22T23:52:46.180Z",
    "captura": {
     "naOrigem": 86,
     "lidas": 86,
@@ -22,11 +22,12 @@
    "oportunidades": 416,
    "atualizado": "2026-12-22T15:55:31.483Z",
    "captura": null,
-   "ok": false
+   "ok": false,
+   "indisponivel": "manutencao"
   },
   "NATO": {
    "oportunidades": 505,
-   "atualizado": "2026-12-22T23:44:31.087Z",
+   "atualizado": "2026-12-22T23:52:46.180Z",
    "captura": {
     "naOrigem": 455,
     "lidas": 454,
@@ -37,7 +38,7 @@
   },
   "UE": {
    "oportunidades": 65,
-   "atualizado": "2026-12-22T23:44:31.087Z",
+   "atualizado": "2026-12-22T23:52:46.180Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -48,7 +49,7 @@
   },
   "UE concursos": {
    "oportunidades": 24,
-   "atualizado": "2026-12-22T23:44:31.087Z",
+   "atualizado": "2026-12-22T23:52:46.180Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1431,
@@ -66,7 +67,6 @@
  },
  "historico": {
   "Diário da República": [
-   26,
    26,
    26,
    26,
@@ -137,10 +137,10 @@
    29,
    29,
    29,
+   29,
    29
   ],
   "NSPA": [
-   416,
    416,
    416,
    416,
@@ -211,10 +211,10 @@
    416,
    416,
    416,
+   416,
    416
   ],
   "NATO": [
-   491,
    491,
    491,
    491,
@@ -285,6 +285,7 @@
    488,
    488,
    505,
+   505,
    505
   ],
   "UE": [
@@ -336,11 +337,11 @@
    64,
    64,
    64,
-   64,
    63,
    63,
    63,
    63,
+   65,
    65,
    65,
    65,
@@ -410,11 +411,11 @@
    23,
    23,
    23,
-   23,
    22,
    22,
    22,
    22,
+   24,
    24,
    24,
    24,
@@ -477,7 +478,6 @@
    33,
    33,
    33,
-   33,
    32,
    32,
    32,
@@ -497,6 +497,7 @@
    32,
    32,
    32,
+   29,
    29,
    29,
    29,
@@ -511,8 +512,8 @@
   ]
  },
  "seguidos": {
-  "NSPA:erro": 8,
-  "NSPA:antigo": 2
+  "NSPA:erro": 9,
+  "NSPA:antigo": 3
  },
  "avisados": {
   "NSPA:erro": "2026-12-22T17:52:17.880Z",
