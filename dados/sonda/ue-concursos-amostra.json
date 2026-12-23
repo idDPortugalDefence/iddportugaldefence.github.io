@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T10:54:25.890Z",
+ "gerado": "2026-12-23T11:51:18.752Z",
  "tipoUsado": "0",
  "total": 1442,
  "entidades": {
@@ -29,19 +29,19 @@
   "127": 2,
   "138": 35,
   "Commission européenne, OIB - Office for Infrastructure and Logistics in Brussels": 16,
-  "European Commission, INTPA - International Partnerships": 14,
   "European Training Foundation (ETF)": 7,
   "European Commission, DG CNECT - Communications Networks, Content and Technology": 11,
   "European Commission, DG ESTAT - Eurostat": 2,
   "European External Action Service (EEAS)": 11,
-  "Translation Centre for the Bodies of the European Union": 2,
   "European Union Agency for the Space Programme": 22,
   "European Banking Authority": 9,
+  "European Commission, INTPA - International Partnerships": 14,
+  "Translation Centre for the Bodies of the European Union": 2,
   "Comisión Europea, DG JRC - Centro Común de Investigación": 1,
-  "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 5,
-  "Europese Commissie, Directoraat-generaal GCO - Gemeenschappelijk Centrum voor Onderzoek": 14,
   "European Maritime Safety Agency": 4,
   "European Environment Agency (EEA)": 7,
+  "European Climate, Infrastructure and Environment Executive Agency (CINEA), CINEA - European Climate,": 5,
+  "Europese Commissie, Directoraat-generaal GCO - Gemeenschappelijk Centrum voor Onderzoek": 14,
   "European Union Drugs Agency": 3,
   "European Union Agency for Asylum": 18,
   "European Commission, DG SANTE - Health and Food Safety": 8,
@@ -57,8 +57,8 @@
   "Health and Digital Executive Agency (HaDEA) , HADEA - Health and Digital Executive Agency": 5,
   "European Public Prosecutor’s Office": 3,
   "European Commission, FPI - Service for Foreign Policy Instruments": 6,
-  "European Education and Culture Executive Agency (EACEA) , EACEA - European Education and Culture Exe": 2,
   "European Defence Agency": 7,
+  "European Education and Culture Executive Agency (EACEA) , EACEA - European Education and Culture Exe": 2,
   "Government of Montenegro, Ministry of Finance, Directorate for Finance, Contracting and Implementati": 1,
   "European Parliament, SG - Directorate-General for Security and Safety": 2,
   "Euroopa Komisjon, DG COMM - Communication": 5,
@@ -281,8 +281,8 @@
  "escolhidas": {
   "EEAS | European External Action Service (EEAS)": 2,
   "EUSPA | European Union Agency for the Space Programme": 7,
-  "EMSA | European Maritime Safety Agency": 3,
   "FPI | European Commission, FPI - Service for Foreign Policy Instruments": 1,
+  "EMSA | European Maritime Safety Agency": 3,
   "JRC | European Commission, DG JRC - Joint Research Centre": 1,
   "ENISA | European Union Agency for Cybersecurity (ENISA)": 2,
   "FRONTEX | European Border and Coast Guard Agency (FRONTEX)": 2,
@@ -489,196 +489,6 @@
   },
   {
    "apiVersion": "2.161",
-   "reference": "23d3bb30-5143-46c7-99cc-d2af4190f353-CN",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/23d3bb30-5143-46c7-99cc-d2af4190f353-CN",
-   "contentType": "text/plain",
-   "language": "en",
-   "databaseLabel": "SEDIA",
-   "database": "SEDIA",
-   "summary": "Technical Assistance for Green Transition through the Cotton Value Chain Tajikistan",
-   "weight": 0,
-   "groupById": "1",
-   "content": "Technical Assistance for Green Transition through the Cotton Value Chain Tajikistan",
-   "accessRestriction": false,
-   "checksum": "DE22A553D566533B4570CBCC6ABD6A76E28258FAC6C29F5C92CB3D9062922847",
-   "metadata": {
-    "es_SortDate": [
-     "2026-12-23T00:00:00.000+0000"
-    ],
-    "cftPartyLegalEntityId": [
-     "47352462"
-    ],
-    "cftMaxNumberOfLots": [
-     "0"
-    ],
-    "contractType": [
-     "31095498"
-    ],
-    "awardMethod": [],
-    "cftContractingSystems": [],
-    "twoStageDeadlineDate": [
-     "2027-02-08T16:00:59Z"
-    ],
-    "language": [
-     "en"
-    ],
-    "type": [
-     "0"
-    ],
-    "cftDocuments": [
-     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e5391728b9\",\"sortKey\":\"00001\",\"documentType\":\"Invitation to submit a request to participate\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Additional info to CN final_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537d102f9\",\"attachmentID\":\"090166e5391728b9\",\"publicationDate\":\"2026-12-23T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"Additional info to CN final\",\"languageCode\":\"EN\"},{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e5392d3895\",\"sortKey\":\"00002\",\"documentType\":\"Invitation to submit a request to participate\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"b3_req_part_form_en_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537d102f9\",\"attachmentID\":\"090166e5392d3895\",\"publicationDate\":\"2026-12-23T00:00:00\",\"versionNR\":\"1\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"documentTitle\":\"b3 req part form en\",\"languageCode\":\"EN\"}]}"
-    ],
-    "callIdentifier": [
-     "EC-INTPA/DYU/2026/EA-RP/0164"
-    ],
-    "cftSubmissionsAllowed": [
-     "true"
-    ],
-    "DATASOURCE": [
-     "SEDIA"
-    ],
-    "frameworkProgramme": [],
-    "cftPublicationDisplayStatus": [],
-    "identifier": [
-     "23d3bb30-5143-46c7-99cc-d2af4190f353-CN"
-    ],
-    "es_ContentType": [
-     "text/plain"
-    ],
-    "geographicalZones": [
-     "31085110",
-     "20001020"
-    ],
-    "programmePeriod": [
-     "2014 - 2020",
-     "2021 - 2027"
-    ],
-    "cftSubscriptionsAllowed": [
-     "true"
-    ],
-    "deadlineDate": [
-     "2027-02-08T16:00:59.000+0000"
-    ],
-    "cftCorrigendaList": [],
-    "closingDate": [],
-    "es_Combine": [
-     "1"
-    ],
-    "esST_URL": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/23d3bb30-5143-46c7-99cc-d2af4190f353-CN"
-    ],
-    "esDA_QueueDate": [
-     "2026-12-23T05:02:29.737+0100"
-    ],
-    "programmeDivisionProspect": [
-     "44995882"
-    ],
-    "mainCpv": [
-     "19400000",
-     "79410000",
-     "77000000",
-     "73220000"
-    ],
-    "mainCpvCode": [
-     "{\"mainCode\":\"73220000\"}"
-    ],
-    "startDate": [
-     "2026-12-23T00:00:00.000+0000"
-    ],
-    "status": [
-     "31094502"
-    ],
-    "procedureType": [
-     "47396224"
-    ],
-    "sortStatus": [
-     "1"
-    ],
-    "conditionOfParticipation": [],
-    "description": [
-     "The Technical Assistance Services (TA) to support the “Green Transition Through the Cotton Value Chain Tajikistan” facilitate the implementation of specific elements of the “National strategy for the development of production and processing cotton and textile industry in the Republic of Tajikistan for 2024-2040”. The project will focus on: providing technical assistance to the Ministry of Agriculture and the Ministry of Industry and Technology regarding cotton-textile sector policies (sector policy and regulatory, trade policy, industrial policy, etc.); stimulating reforms in the agricultural sector, support agro-ecological and sustainable production methods in cotton-based agricultural systems, monitoring and coordination with downstream value-chain stages; supporting private sector development in sustainable cotton processing and investment incentives in the cotton processing phase. The project addresses the political, regulatory, coordination and institutional conditions necessary for the effectiveness and sustainability of these activities."
-    ],
-    "title": [
-     "Technical Assistance for Green Transition through the Cotton Value Chain Tajikistan"
-    ],
-    "esST_checksum": [
-     "DE22A553D566533B4570CBCC6ABD6A76E28258FAC6C29F5C92CB3D9062922847"
-    ],
-    "cftId": [
-     "23d3bb30-5143-46c7-99cc-d2af4190f353-CN"
-    ],
-    "esST_FileName": [
-     "file.txt"
-    ],
-    "REFERENCE": [
-     "23d3bb30-5143-46c7-99cc-d2af4190f353-CN"
-    ],
-    "cftTendersMayBeSubmitted": [],
-    "cftTimezone": [
-     "Asia/Dushanbe"
-    ],
-    "cftEstimatedTotalProcedureValue": [
-     "3000000   EUR"
-    ],
-    "cftContractNoticeLink": [
-     "[\"897177-2026\",\"249/2026\",\"2026-12-23T00:00:00\"]"
-    ],
-    "cftRepublish": [
-     "true"
-    ],
-    "cftSubmissionMethodCode": [
-     "ESUBMISSION"
-    ],
-    "cftProcurementType": [
-     "31095498"
-    ],
-    "cftEstimatedOverallContractAmount": [
-     "3000000"
-    ],
-    "caName": [
-     "Technical Assistance for Green Transition through the Cotton Value Chain Tajikistan"
-    ],
-    "cftPlannedDate": [],
-    "cftPublishedPinReference": [],
-    "esDA_FirstIngestDate": [
-     "2026-12-23T05:02:29.743+0100"
-    ],
-    "esDA_IngestDate": [
-     "2026-12-23T05:02:29.743+0100"
-    ],
-    "cftInterinstitutional": [],
-    "cftQuestionsAnswersAllowed": [
-     "true"
-    ],
-    "url": [
-     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/23d3bb30-5143-46c7-99cc-d2af4190f353-CN"
-    ],
-    "lots": [
-     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{},\"languages\":[{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=23d3bb30-5143-46c7-99cc-d2af4190f353\"},\"fundingProgramCode\":\"eu-funds\",\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"80\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"20\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[{\"ccmCode\":\"AP\",\"ccmTaxonomyTree\":\"45091444.45091456.44995882\",\"ccmType\":\"Program\",\"description\":\"Asia and the Pacific\",\"ccmInternalId\":\"44995882\",\"ccmContext\":\"RELEX\"}],\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2\",\"governmentAgreementConstraintIndicator\":false,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{},\"tenderSubmissionDeadlinePeriod\":{},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{},\"participationRequestReceptionPeriod\":{\"endDate\":\"2027-02-08+05:00\",\"endTime\":\"16:00:59+05:00\"}},\"procurementProject\":{\"procurementProjectID\":\"EC-INTPA/DYU/2026/EA-RP/0164\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"73220000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":3000000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":36},\"procurementTypeCode\":\"services\",\"name\":\"Technical Assistance for Green Transition through the Cotton Value Chain Tajikistan\",\"description\":\"The Technical Assistance Services (TA) to support the \\u201cGreen Transition Through the Cotton Value Chain Tajikistan\\u201d facilitate the implementation of specific elements of the \\u201cNational strategy for the development of production and processing cotton and textile industry in the Republic of Tajikistan for 2024-2040\\u201d. The project will focus on: providing technical assistance to the Ministry of Agriculture and the Ministry of Industry and Technology regarding cotton-textile sector policies (sector policy and regulatory, trade policy, industrial policy, etc.); stimulating reforms in the agricultural sector, support agro-ecological and sustainable production methods in cotton-based agricultural systems, monitoring and coordination with downstream value-chain stages; supporting private sector development in sustainable cotton processing and investment incentives in the cotton processing phase. The project addresses the political, regulatory, coordination and institutional conditions necessary for the effectiveness and sustainability of these activities.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"19400000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"77000000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"79410000\",\"itemClassificationCodeListName\":\"cpv\"}]},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[{\"ccmCode\":\"TJ\",\"ccmTaxonomyTree\":\"31085110.20001020\",\"ccmType\":\"Country\",\"description\":\"Tajikistan\",\"ccmInternalId\":\"20001020\",\"ccmContext\":\"GEN\"}]}]}"
-    ],
-    "cftEXARegistrationDeadline": [],
-    "indicativeLaunch": [],
-    "geographicalZone": [
-     "20001020"
-    ],
-    "cftLeadContractingAuthorityCode": [
-     "[{\"name\":\"European Commission, INTPA - International Partnerships\",\"link\":\"https://international-partnerships.ec.europa.eu/index_en\",\"isLeadAuthority\":true}]"
-    ],
-    "cftBuyerProfileUrl": [],
-    "cftPublicationDateEForm": [
-     "2026-12-23T00:00:00"
-    ],
-    "cftEstimatedOverallContractCurrency": [
-     "EUR"
-    ]
-   },
-   "enrichedMetadata": {},
-   "children": [],
-   "highlightedFragments": [],
-   "citation": "Technical Assistance for Green Transition through the Cotton Value Chain Tajikistan. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/23d3bb30-5143-46c7-99cc-d2af4190f353-CN"
-  },
-  {
-   "apiVersion": "2.161",
    "reference": "6249597e-483d-41df-bc31-a3658ba3a569-CN",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6249597e-483d-41df-bc31-a3658ba3a569-CN",
    "contentType": "text/plain",
@@ -860,6 +670,192 @@
    "children": [],
    "highlightedFragments": [],
    "citation": "Implementation of the European Skills and Jobs Survey in selected ETF partner countries. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6249597e-483d-41df-bc31-a3658ba3a569-CN"
+  },
+  {
+   "apiVersion": "2.161",
+   "reference": "cc5e5623-15f0-4147-be06-5139af79ec4e-CN",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5e5623-15f0-4147-be06-5139af79ec4e-CN",
+   "contentType": "text/plain",
+   "language": "en",
+   "databaseLabel": "SEDIA",
+   "database": "SEDIA",
+   "summary": "Data Centre Monitoring Study",
+   "weight": 0,
+   "groupById": "1",
+   "content": "Data Centre Monitoring Study",
+   "accessRestriction": false,
+   "checksum": "BFF5F573911D44B9E7F5E0501AAFD37BCF480E36EE2906B5FBFCE47277E12AFD",
+   "metadata": {
+    "es_SortDate": [
+     "2026-12-23T00:00:00.000+0000"
+    ],
+    "cftPartyLegalEntityId": [
+     "47352536"
+    ],
+    "cftMaxNumberOfLots": [
+     "0"
+    ],
+    "contractType": [
+     "31095498"
+    ],
+    "awardMethod": [],
+    "cftContractingSystems": [],
+    "twoStageDeadlineDate": [],
+    "language": [
+     "en"
+    ],
+    "type": [
+     "0"
+    ],
+    "cftDocuments": [
+     "{\"cftDocuments\":[{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e537e37934\",\"sortKey\":\"00001\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Invitation_to_tender_EC-CNECT-2026-OP-0170_Data Centre Monitoring Study_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e37b11\",\"attachmentID\":\"090166e537e37934\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-23T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN-Invitation to tender EC-CNECT2026OP0170 Data Centre Monitoring Study for FVA\"},{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e537e37937\",\"sortKey\":\"00004\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"declaration-of-honour-tenders_Data Centre Monitoring Study_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e37b11\",\"attachmentID\":\"090166e537e37937\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-23T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"declaration-of-honour-tenders Data Centre Monitoring Study EC-CNECT2026OP0170\"},{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e537e37938\",\"sortKey\":\"00005\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN-Annex 6- Financial form _V1.xlsx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e37b11\",\"attachmentID\":\"090166e537e37938\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-23T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN-Annex 6- Financial form\"},{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e537e3793a\",\"sortKey\":\"00006\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Annexes_EC-CNECT-2026-OP-0170_V1.docx\",\"publicationFormat\":\"NATIVE\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e37b11\",\"attachmentID\":\"090166e537e3793a\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-23T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Annexes EC-CNECT-2026-OP-0170\"},{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e53904d736\",\"sortKey\":\"00003\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN_Model_Service_Contract_EC-CNECT-2026-OP-0170_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e37b11\",\"attachmentID\":\"090166e53904d736\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-23T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN Model Service Contract EC-CNECT-2026-OP-0170\"},{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e53904d734\",\"sortKey\":\"00002\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"EN_TENDER_SPECIFICATIONS_EC-CNECT-2026-OP-0170_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e37b11\",\"attachmentID\":\"090166e53904d734\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-23T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"EN TENDER SPECIFICATIONS EC-CNECT-2026-OP-0170\"},{\"considerChangedUntilDate\":\"2027-01-06T00:00:00\",\"documentPublicationID\":\"090166e53923bf43\",\"sortKey\":\"00007\",\"documentType\":\"Invitation letter\",\"changedNotificationText\":\"New \",\"obsolete\":false,\"hermesDocumentReferences\":[{\"documentFileName\":\"Appendix-1-Security-requirements_V1.pdf\",\"publicationFormat\":\"PDF\",\"isCurrentVersion\":\"Y\",\"documentID\":\"080166e537e37b11\",\"attachmentID\":\"090166e53923bf43\",\"versionNR\":\"1\",\"publicationDate\":\"2026-12-23T00:00:00\"}],\"applicableProcurementProjectLots\":[{\"procurementProjectLotID\":\"LOT-0001\"}],\"documentChangeCode\":\"NEW\",\"languageCode\":\"EN\",\"documentTitle\":\"Appendix-1-Security-requirements\"}]}"
+    ],
+    "callIdentifier": [
+     "EC-CNECT/2026/OP/0170"
+    ],
+    "cftSubmissionsAllowed": [
+     "true"
+    ],
+    "DATASOURCE": [
+     "SEDIA"
+    ],
+    "frameworkProgramme": [],
+    "cftPublicationDisplayStatus": [],
+    "identifier": [
+     "cc5e5623-15f0-4147-be06-5139af79ec4e-CN"
+    ],
+    "es_ContentType": [
+     "text/plain"
+    ],
+    "geographicalZones": [],
+    "programmePeriod": [
+     "2014 - 2020",
+     "2021 - 2027"
+    ],
+    "cftSubscriptionsAllowed": [
+     "true"
+    ],
+    "deadlineDate": [
+     "2027-02-05T16:00:59.000+0000"
+    ],
+    "cftCorrigendaList": [],
+    "closingDate": [
+     "2027-02-05T16:00:59Z"
+    ],
+    "es_Combine": [
+     "1"
+    ],
+    "esST_URL": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5e5623-15f0-4147-be06-5139af79ec4e-CN"
+    ],
+    "esDA_QueueDate": [
+     "2026-12-23T05:02:33.817+0100"
+    ],
+    "programmeDivisionProspect": [],
+    "mainCpv": [
+     "79330000",
+     "79310000",
+     "79311200",
+     "79311300"
+    ],
+    "mainCpvCode": [
+     "{\"mainCode\":\"79310000\"}"
+    ],
+    "startDate": [
+     "2026-12-23T00:00:00.000+0000"
+    ],
+    "status": [
+     "31094502"
+    ],
+    "procedureType": [
+     "47396220"
+    ],
+    "updateDate": [
+     "2027-02-08T10:00:00.000+0000"
+    ],
+    "sortStatus": [
+     "1"
+    ],
+    "conditionOfParticipation": [],
+    "description": [
+     "This procurement covers a study to annually measure and benchmark the deployment of data centre and cloud/AI compute capacity across the EU27 Member States, building on the methodology established under the Cloud and AI Development Act preparatory study. The study is needed to support the monitoring obligations set out in Article 15 of the proposed Cloud and AI Development Act, and to provide Member States with detailed, comparable information on national and EU-wide capacity to support the development of their national cloud and AI strategies."
+    ],
+    "title": [
+     "Data Centre Monitoring Study"
+    ],
+    "esST_checksum": [
+     "BFF5F573911D44B9E7F5E0501AAFD37BCF480E36EE2906B5FBFCE47277E12AFD"
+    ],
+    "cftId": [
+     "cc5e5623-15f0-4147-be06-5139af79ec4e-CN"
+    ],
+    "esST_FileName": [
+     "file.txt"
+    ],
+    "REFERENCE": [
+     "cc5e5623-15f0-4147-be06-5139af79ec4e-CN"
+    ],
+    "cftTendersMayBeSubmitted": [],
+    "cftTimezone": [
+     "Europe/Brussels"
+    ],
+    "cftEstimatedTotalProcedureValue": [
+     "300000   EUR"
+    ],
+    "cftContractNoticeLink": [
+     "[\"897485-2026\",\"249/2026\",\"2026-12-23T00:00:00\"]"
+    ],
+    "cftRepublish": [
+     "true"
+    ],
+    "cftSubmissionMethodCode": [
+     "ESUBMISSION"
+    ],
+    "cftProcurementType": [
+     "31095498"
+    ],
+    "cftEstimatedOverallContractAmount": [
+     "300000"
+    ],
+    "caName": [
+     "Data Centre Monitoring Study"
+    ],
+    "cftPlannedDate": [],
+    "cftPublishedPinReference": [],
+    "esDA_FirstIngestDate": [
+     "2026-12-23T05:02:33.822+0100"
+    ],
+    "esDA_IngestDate": [
+     "2026-12-23T05:02:33.822+0100"
+    ],
+    "cftInterinstitutional": [],
+    "cftQuestionsAnswersAllowed": [
+     "true"
+    ],
+    "url": [
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5e5623-15f0-4147-be06-5139af79ec4e-CN"
+    ],
+    "lots": [
+     "{\"procurementProjectLots\":[{\"tenderingTerms\":{\"tendererQualificationRequest\":{\"specificTendererRequirement\":{\"tendererRequirementTypeCode\":\"epo-procurement-document\",\"tendererRequirementTypeCodeListName\":\"selection-criteria-source\"}},\"tenderValidityPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":\"9\"},\"languages\":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],\"callForTendersDocumentReference\":{\"documentType\":\"non-restricted-document\",\"documentStatusCode\":\"official\",\"attachmentExternalReferenceURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"languageID\":\"ENG\",\"documentStatusCodelistName\":\"document-status\",\"id\":\"default-text\"},\"fundingProgramCode\":\"eu-funds\",\"tenderRecipientParty\":{\"endpointID\":\"https://webgate.ec.europa.eu/digit/opsys/esubmission?cftUuid=cc5e5623-15f0-4147-be06-5139af79ec4e\"},\"postAwardProcess\":{\"electronicOrderUsageIndicator\":\"true\",\"electronicPaymentUsageIndicator\":\"true\"},\"contractExecutionRequirement\":[{},{},{}],\"fundingProgramCodelistName\":\"eu-funded\",\"awardingTerms\":{\"awardingCriterion\":{\"subordinateAwardingCriterion\":[{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"60\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"quality\"},{\"awardingCriterionTypeCodeListName\":\"award-criterion-type\",\"descriptionLanguageID\":\"ENG\",\"description\":\"Please consult the procurement documents.\",\"awardCriterionParameter\":[{\"parameterNumeric\":\"40\",\"parameterCodeListName\":\"number-weight\",\"parameterCode\":\"per-exa\"}],\"awardingCriterionTypeCode\":\"price\"}]}},\"appealTerms\":{\"appealReceiverPartyID\":\"ORG-0002\"}},\"programmes\":[],\"procurementProject\":{\"procurementProjectID\":\"EC-CNECT/2026/OP/0170\",\"procurementTypeCodeListName\":\"contract-nature\",\"mainCommodityClassification\":{\"itemClassificationCode\":\"79310000\",\"itemClassificationCodeListName\":\"cpv\"},\"requestedTenderTotal\":{\"estimatedOverallContractAmountCurrencyId\":\"EUR\",\"estimatedOverallContractAmount\":300000},\"plannedPeriod\":{\"durationMeasureUnitCode\":\"MONTH\",\"durationMeasure\":30},\"procurementTypeCode\":\"services\",\"name\":\"Data Centre Monitoring Study\",\"description\":\"This procurement covers a study to annually measure and benchmark the deployment of data centre and cloud/AI compute capacity across the EU27 Member States, building on the methodology established under the Cloud and AI Development Act preparatory study. The study is needed to support the monitoring obligations set out in Article 15 of the proposed Cloud and AI Development Act, and to provide Member States with detailed, comparable information on national and EU-wide capacity to support the development of their national cloud and AI strategies.\",\"contractExtension\":{\"renewal\":{\"period\":{}}},\"smeSuitableIndicator\":false,\"additionalCommodityClassifications\":[{\"itemClassificationCode\":\"79330000\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"79311200\",\"itemClassificationCodeListName\":\"cpv\"},{\"itemClassificationCode\":\"79311300\",\"itemClassificationCodeListName\":\"cpv\"}]},\"tenderingProcess\":{\"accessToolsURI\":\"https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/c\",\"governmentAgreementConstraintIndicator\":true,\"eformsExtension\":{\"accessToolName\":\"Funding and Tenders Portal\"},\"submissionMethodCodeListName\":\"esubmission\",\"auctionTerms\":{\"auctionConstraintIndicator\":\"false\"},\"contractingSystems\":[{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"framework-agreement\"},{\"contractingSystemTypeCode\":\"none\",\"contractingSystemTypeCodeListName\":\"dps-usage\"}],\"openTenderEvent\":{\"occurrenceDate\":\"2027-02-08+01:00\",\"occurrenceTime\":\"10:00:00+01:00\"},\"tenderSubmissionDeadlinePeriod\":{\"endDate\":\"2027-02-05+01:00\",\"endTime\":\"16:00:59+01:00\"},\"submissionMethodCode\":\"required\",\"additionalInformationRequestPeriod\":{\"endDate\":\"2027-01-28+01:00\",\"endTime\":\"2027-01-28+01:00\"},\"participationRequestReceptionPeriod\":{}},\"procurementProjectLotID\":\"LOT-0001\",\"benefittingZones\":[]}]}"
+    ],
+    "cftEXARegistrationDeadline": [],
+    "indicativeLaunch": [],
+    "geographicalZone": [],
+    "cftLeadContractingAuthorityCode": [
+     "[{\"name\":\"European Commission, DG CNECT - Communications Networks, Content and Technology\",\"link\":\"https://ec.europa.eu/info/departments/communications-networks-content-and-technology_en\",\"isLeadAuthority\":true}]"
+    ],
+    "cftBuyerProfileUrl": [],
+    "cftPublicationDateEForm": [
+     "2026-12-23T00:00:00"
+    ],
+    "cftEstimatedOverallContractCurrency": [
+     "EUR"
+    ]
+   },
+   "enrichedMetadata": {},
+   "children": [],
+   "highlightedFragments": [],
+   "citation": "Data Centre Monitoring Study. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5e5623-15f0-4147-be06-5139af79ec4e-CN"
   }
  ]
 }
