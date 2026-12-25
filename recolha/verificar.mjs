@@ -98,6 +98,8 @@ const avisos = {}, seguidos = {}, paraAlertar = [];
 for (const p of problemas) {
   seguidos[p.chave] = (seguidosAnt[p.chave] || 0) + 1;
   if (seguidos[p.chave] < 2) continue;
+  // Se a fonte não se consegue ler, o aviso "não é atualizada há X horas" é a mesma falha: não gera um segundo alerta.
+  if (p.chave === p.fonte + ':antigo' && problemas.some((x) => x.chave === p.fonte + ':erro')) continue;
   const ultimo = avisados[p.chave];
   if (!ultimo || horas(ultimo) >= 24) { avisos[p.chave] = agora.toISOString(); paraAlertar.push(p); }
   else avisos[p.chave] = ultimo;
