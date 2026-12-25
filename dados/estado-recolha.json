@@ -1,17 +1,17 @@
 {
- "verificado": "2026-12-25T19:55:42.371Z",
+ "verificado": "2026-12-25T20:51:59.994Z",
  "tudoBem": false,
  "problemas": [
   "NSPA: não foi possível ler a página de origem (fetch failed · o site demorou demasiado a responder · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: eportal.nspa.nato.int:443, timeout: 10000ms) (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
-  "UE concursos: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
+  "UE concursos: não foi possível ler a página de origem (UE concursos 504). O site continua a mostrar a recolha anterior.",
   "UE: não foi possível ler a página de origem (UE 504). O site continua a mostrar a recolha anterior.",
-  "UE: não é atualizada há 7 horas.",
-  "UE concursos: não é atualizada há 18 horas."
+  "UE: não é atualizada há 8 horas.",
+  "UE concursos: não é atualizada há 19 horas."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 32,
-   "atualizado": "2026-12-25T19:48:49.291Z",
+   "atualizado": "2026-12-25T20:45:20.903Z",
    "captura": {
     "naOrigem": 43,
     "lidas": 43,
@@ -30,7 +30,7 @@
   },
   "NATO": {
    "oportunidades": 490,
-   "atualizado": "2026-12-25T19:48:49.291Z",
+   "atualizado": "2026-12-25T20:45:20.903Z",
    "captura": {
     "naOrigem": 457,
     "lidas": 456,
@@ -82,7 +82,6 @@
    29,
    29,
    29,
-   29,
    28,
    28,
    29,
@@ -106,6 +105,7 @@
    33,
    33,
    33,
+   32,
    32,
    32,
    32,
@@ -213,7 +213,6 @@
    488,
    488,
    488,
-   488,
    505,
    505,
    505,
@@ -281,6 +280,7 @@
    489,
    489,
    490,
+   490,
    490
   ],
   "UE": [
@@ -290,7 +290,7 @@
    65,
    65,
    65,
-   65,
+   64,
    64,
    64,
    64,
@@ -364,7 +364,7 @@
    24,
    24,
    24,
-   24,
+   23,
    23,
    23,
    23,
@@ -447,7 +447,7 @@
    29,
    29,
    29,
-   29,
+   30,
    30,
    30,
    30,
@@ -507,11 +507,11 @@
   ]
  },
  "seguidos": {
-  "NSPA:erro": 3,
-  "UE concursos:erro": 17,
-  "UE:erro": 7,
-  "UE:antigo": 2,
-  "UE concursos:antigo": 12
+  "NSPA:erro": 4,
+  "UE concursos:erro": 18,
+  "UE:erro": 8,
+  "UE:antigo": 3,
+  "UE concursos:antigo": 13
  },
  "avisados": {
   "NSPA:erro": "2026-12-25T19:00:08.656Z",
