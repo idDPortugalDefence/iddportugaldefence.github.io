@@ -1,16 +1,16 @@
 {
- "verificado": "2026-12-25T10:59:49.144Z",
+ "verificado": "2026-12-25T11:54:33.074Z",
  "tudoBem": false,
  "problemas": [
-  "UE concursos: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
-  "UE: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
-  "UE: não é atualizada há 7 horas.",
-  "UE concursos: não é atualizada há 9 horas."
+  "UE concursos: não foi possível ler a página de origem (UE concursos 504). O site continua a mostrar a recolha anterior.",
+  "UE: não foi possível ler a página de origem (UE 504). O site continua a mostrar a recolha anterior.",
+  "UE: não é atualizada há 8 horas.",
+  "UE concursos: não é atualizada há 10 horas."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 32,
-   "atualizado": "2026-12-25T10:52:22.428Z",
+   "atualizado": "2026-12-25T11:47:38.594Z",
    "captura": {
     "naOrigem": 43,
     "lidas": 43,
@@ -22,7 +22,7 @@
   },
   "NSPA": {
    "oportunidades": 416,
-   "atualizado": "2026-12-25T10:52:22.428Z",
+   "atualizado": "2026-12-25T11:47:38.594Z",
    "captura": {
     "naOrigem": 6988,
     "lidas": 6988,
@@ -35,8 +35,8 @@
    "ok": true
   },
   "NATO": {
-   "oportunidades": 490,
-   "atualizado": "2026-12-25T10:52:22.428Z",
+   "oportunidades": 489,
+   "atualizado": "2026-12-25T11:47:38.594Z",
    "captura": {
     "naOrigem": 457,
     "lidas": 456,
@@ -61,14 +61,13 @@
   },
   "NCIA": {
    "oportunidades": 30,
-   "atualizado": "2026-12-25T02:12:04.467Z",
+   "atualizado": "2026-12-25T11:20:07.831Z",
    "captura": null,
    "ok": true
   }
  },
  "historico": {
   "Diário da República": [
-   28,
    28,
    28,
    28,
@@ -139,12 +138,13 @@
    32,
    32,
    32,
+   32,
    32
   ],
   "NSPA": [
    415,
    415,
-   415,
+   416,
    416,
    416,
    416,
@@ -218,7 +218,6 @@
   "NATO": [
    490,
    490,
-   490,
    491,
    488,
    488,
@@ -287,7 +286,8 @@
    489,
    490,
    490,
-   490
+   490,
+   489
   ],
   "UE": [
    65,
@@ -305,7 +305,7 @@
    65,
    65,
    65,
-   65,
+   64,
    64,
    64,
    64,
@@ -379,7 +379,7 @@
    24,
    24,
    24,
-   24,
+   23,
    23,
    23,
    23,
@@ -441,7 +441,6 @@
    32,
    32,
    32,
-   32,
    29,
    29,
    29,
@@ -463,6 +462,7 @@
    29,
    29,
    29,
+   30,
    30,
    30,
    30,
@@ -513,10 +513,10 @@
   ]
  },
  "seguidos": {
-  "UE concursos:erro": 8,
-  "UE:erro": 6,
-  "UE:antigo": 2,
-  "UE concursos:antigo": 3
+  "UE concursos:erro": 9,
+  "UE:erro": 7,
+  "UE:antigo": 3,
+  "UE concursos:antigo": 4
  },
  "avisados": {
   "UE concursos:erro": "2026-12-25T04:03:54.587Z",
