@@ -1,16 +1,16 @@
 {
- "verificado": "2026-12-26T03:00:17.012Z",
+ "verificado": "2026-12-26T03:59:27.939Z",
  "tudoBem": false,
  "problemas": [
   "NSPA: não foi possível ler a página de origem (NSPA 503, em manutenção). O site continua a mostrar a recolha anterior.",
-  "UE concursos: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
+  "UE concursos: não foi possível ler a página de origem (UE concursos 504). O site continua a mostrar a recolha anterior.",
   "UE: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
-  "NSPA: não é atualizada há 10 horas."
+  "NSPA: não é atualizada há 11 horas."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 32,
-   "atualizado": "2026-12-26T02:53:40.413Z",
+   "atualizado": "2026-12-26T03:53:30.321Z",
    "captura": {
     "naOrigem": 43,
     "lidas": 43,
@@ -29,7 +29,7 @@
   },
   "NATO": {
    "oportunidades": 505,
-   "atualizado": "2026-12-26T02:53:40.413Z",
+   "atualizado": "2026-12-26T03:53:30.321Z",
    "captura": {
     "naOrigem": 457,
     "lidas": 456,
@@ -54,7 +54,7 @@
   },
   "NCIA": {
    "oportunidades": 30,
-   "atualizado": "2026-12-26T02:12:06.098Z",
+   "atualizado": "2026-12-26T03:12:05.274Z",
    "captura": null,
    "ok": true
   }
@@ -74,7 +74,6 @@
    29,
    29,
    29,
-   29,
    28,
    28,
    29,
@@ -98,6 +97,7 @@
    33,
    33,
    33,
+   32,
    32,
    32,
    32,
@@ -214,7 +214,6 @@
    504,
    504,
    504,
-   504,
    487,
    488,
    488,
@@ -277,6 +276,7 @@
    490,
    490,
    490,
+   505,
    505,
    505,
    505,
@@ -439,7 +439,7 @@
    29,
    29,
    29,
-   29,
+   30,
    30,
    30,
    30,
@@ -506,10 +506,10 @@
   ]
  },
  "seguidos": {
-  "NSPA:erro": 10,
-  "UE concursos:erro": 4,
-  "UE:erro": 4,
-  "NSPA:antigo": 4
+  "NSPA:erro": 11,
+  "UE concursos:erro": 5,
+  "UE:erro": 5,
+  "NSPA:antigo": 5
  },
  "avisados": {
   "NSPA:erro": "2026-12-25T19:00:08.656Z",
