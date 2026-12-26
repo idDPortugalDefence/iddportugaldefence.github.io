@@ -1,16 +1,16 @@
 {
- "verificado": "2026-12-26T15:48:24.782Z",
+ "verificado": "2026-12-26T16:51:46.491Z",
  "tudoBem": false,
  "problemas": [
-  "UE concursos: não foi possível ler a página de origem (UE concursos 504). O site continua a mostrar a recolha anterior.",
-  "UE: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
-  "UE: não é atualizada há 17 horas.",
-  "UE concursos: não é atualizada há 17 horas."
+  "UE concursos: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
+  "UE: não foi possível ler a página de origem (UE 504). O site continua a mostrar a recolha anterior.",
+  "UE: não é atualizada há 18 horas.",
+  "UE concursos: não é atualizada há 18 horas."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 32,
-   "atualizado": "2026-12-26T15:40:56.365Z",
+   "atualizado": "2026-12-26T16:44:26.904Z",
    "captura": {
     "naOrigem": 43,
     "lidas": 43,
@@ -22,7 +22,7 @@
   },
   "NSPA": {
    "oportunidades": 416,
-   "atualizado": "2026-12-26T15:40:56.365Z",
+   "atualizado": "2026-12-26T16:44:26.904Z",
    "captura": {
     "naOrigem": 6988,
     "lidas": 6988,
@@ -36,7 +36,7 @@
   },
   "NATO": {
    "oportunidades": 489,
-   "atualizado": "2026-12-26T15:40:56.365Z",
+   "atualizado": "2026-12-26T16:44:26.904Z",
    "captura": {
     "naOrigem": 457,
     "lidas": 456,
@@ -61,14 +61,13 @@
   },
   "NCIA": {
    "oportunidades": 30,
-   "atualizado": "2026-12-26T15:31:45.300Z",
+   "atualizado": "2026-12-26T16:12:05.780Z",
    "captura": null,
    "ok": true
   }
  },
  "historico": {
   "Diário da República": [
-   29,
    28,
    28,
    29,
@@ -92,6 +91,7 @@
    33,
    33,
    33,
+   32,
    32,
    32,
    32,
@@ -223,7 +223,6 @@
    488,
    488,
    488,
-   488,
    504,
    504,
    504,
@@ -287,6 +286,7 @@
    490,
    490,
    490,
+   489,
    489
   ],
   "UE": [
@@ -513,10 +513,10 @@
   ]
  },
  "seguidos": {
-  "UE concursos:erro": 17,
-  "UE:erro": 17,
-  "UE:antigo": 12,
-  "UE concursos:antigo": 12
+  "UE concursos:erro": 18,
+  "UE:erro": 18,
+  "UE:antigo": 13,
+  "UE concursos:antigo": 13
  },
  "avisados": {
   "UE concursos:erro": "2026-12-26T01:14:42.142Z",
