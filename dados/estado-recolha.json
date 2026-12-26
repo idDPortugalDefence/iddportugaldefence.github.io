@@ -1,17 +1,17 @@
 {
- "verificado": "2026-12-26T17:46:00.319Z",
+ "verificado": "2026-12-26T18:58:23.924Z",
  "tudoBem": false,
  "problemas": [
-  "NSPA: não foi possível ler a página de origem (NSPA 503, em manutenção). O site continua a mostrar a recolha anterior.",
+  "NSPA: não foi possível ler a página de origem (fetch failed · o site demorou demasiado a responder · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: eportal.nspa.nato.int:443, timeout: 10000ms) (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
   "UE concursos: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
-  "UE: não foi possível ler a página de origem (The operation was aborted due to timeout · o site demorou demasiado a responder · TIMEOUT (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
-  "UE: não é atualizada há 19 horas.",
-  "UE concursos: não é atualizada há 19 horas."
+  "UE: não foi possível ler a página de origem (UE 504). O site continua a mostrar a recolha anterior.",
+  "UE: não é atualizada há 20 horas.",
+  "UE concursos: não é atualizada há 20 horas."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 32,
-   "atualizado": "2026-12-26T17:39:49.871Z",
+   "atualizado": "2026-12-26T18:51:45.425Z",
    "captura": {
     "naOrigem": 43,
     "lidas": 43,
@@ -26,11 +26,11 @@
    "atualizado": "2026-12-26T16:44:26.904Z",
    "captura": null,
    "ok": false,
-   "indisponivel": "manutencao"
+   "indisponivel": "erro"
   },
   "NATO": {
    "oportunidades": 489,
-   "atualizado": "2026-12-26T17:39:49.871Z",
+   "atualizado": "2026-12-26T18:51:45.425Z",
    "captura": {
     "naOrigem": 457,
     "lidas": 456,
@@ -55,14 +55,13 @@
   },
   "NCIA": {
    "oportunidades": 30,
-   "atualizado": "2026-12-26T17:12:04.529Z",
+   "atualizado": "2026-12-26T18:12:04.289Z",
    "captura": null,
    "ok": true
   }
  },
  "historico": {
   "Diário da República": [
-   28,
    29,
    29,
    29,
@@ -84,6 +83,7 @@
    33,
    33,
    33,
+   32,
    32,
    32,
    32,
@@ -215,7 +215,6 @@
    488,
    488,
    488,
-   488,
    504,
    504,
    504,
@@ -279,6 +278,7 @@
    490,
    490,
    490,
+   489,
    489,
    489,
    489
@@ -507,13 +507,14 @@
   ]
  },
  "seguidos": {
-  "NSPA:erro": 1,
-  "UE concursos:erro": 19,
-  "UE:erro": 19,
-  "UE:antigo": 14,
-  "UE concursos:antigo": 14
+  "NSPA:erro": 2,
+  "UE concursos:erro": 20,
+  "UE:erro": 20,
+  "UE:antigo": 15,
+  "UE concursos:antigo": 15
  },
  "avisados": {
+  "NSPA:erro": "2026-12-26T18:58:23.924Z",
   "UE concursos:erro": "2026-12-26T01:14:42.142Z",
   "UE:erro": "2026-12-26T01:14:42.142Z"
  }
