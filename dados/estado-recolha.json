@@ -1,38 +1,34 @@
 {
- "verificado": "2026-12-29T12:31:20.574Z",
+ "verificado": "2026-12-29T20:47:22.969Z",
  "tudoBem": false,
  "problemas": [
-  "NCIA: não é atualizada há 16 horas. O computador pode estar desligado ou a tarefa agendada parou."
+  "NSPA: não foi possível ler a página de origem (NSPA 503, em manutenção). O site continua a mostrar a recolha anterior.",
+  "NSPA: não é atualizada há 8 horas.",
+  "NCIA: não é atualizada há 25 horas. O computador pode estar desligado ou a tarefa agendada parou."
  ],
  "fontes": {
   "Diário da República": {
-   "oportunidades": 30,
-   "atualizado": "2026-12-29T12:29:25.995Z",
+   "oportunidades": 31,
+   "atualizado": "2026-12-29T20:46:22.467Z",
    "captura": {
-    "naOrigem": 15,
-    "lidas": 15,
-    "defesa": 0,
-    "detalheFalhou": 0
+    "naOrigem": 57,
+    "lidas": 57,
+    "defesa": 1,
+    "detalheFalhou": 0,
+    "versoes": "yJE7g1tqZlJfx6dLP0QvzA / zArGTO0Cl4zl9FelceDBVQ"
    },
    "ok": true
   },
   "NSPA": {
    "oportunidades": 416,
    "atualizado": "2026-12-29T12:29:25.995Z",
-   "captura": {
-    "naOrigem": 6988,
-    "lidas": 6988,
-    "malformadas": 0,
-    "semTitulo": 0,
-    "semPrazo": 0,
-    "paginas": 35,
-    "limiteAtingido": false
-   },
-   "ok": true
+   "captura": null,
+   "ok": false,
+   "indisponivel": "manutencao"
   },
   "NATO": {
-   "oportunidades": 490,
-   "atualizado": "2026-12-29T12:29:25.995Z",
+   "oportunidades": 506,
+   "atualizado": "2026-12-29T20:46:22.467Z",
    "captura": {
     "naOrigem": 457,
     "lidas": 456,
@@ -43,7 +39,7 @@
   },
   "UE": {
    "oportunidades": 63,
-   "atualizado": "2026-12-29T12:29:25.995Z",
+   "atualizado": "2026-12-29T20:46:22.467Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -54,7 +50,7 @@
   },
   "UE concursos": {
    "oportunidades": 22,
-   "atualizado": "2026-12-29T12:29:25.995Z",
+   "atualizado": "2026-12-29T20:46:22.467Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1448,
@@ -73,7 +69,6 @@
  "historico": {
   "Diário da República": [
    29,
-   29,
    33,
    33,
    33,
@@ -143,7 +138,8 @@
    33,
    32,
    29,
-   30
+   30,
+   31
   ],
   "NSPA": [
    416,
@@ -220,7 +216,6 @@
    416
   ],
   "NATO": [
-   505,
    506,
    490,
    490,
@@ -291,7 +286,8 @@
    489,
    505,
    506,
-   490
+   490,
+   506
   ],
   "UE": [
    64,
@@ -358,7 +354,7 @@
    64,
    64,
    64,
-   64,
+   63,
    63,
    63,
    63,
@@ -432,7 +428,7 @@
    23,
    23,
    23,
-   23,
+   22,
    22,
    22,
    22,
@@ -517,7 +513,11 @@
   ]
  },
  "seguidos": {
-  "NCIA:antigo": 1
+  "NSPA:erro": 1,
+  "NSPA:antigo": 1,
+  "NCIA:antigo": 2
  },
- "avisados": {}
+ "avisados": {
+  "NCIA:antigo": "2026-12-29T20:47:22.969Z"
+ }
 }
