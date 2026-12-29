@@ -1,14 +1,14 @@
 {
- "verificado": "2026-12-28T20:49:40.286Z",
+ "verificado": "2026-12-29T03:42:50.299Z",
  "tudoBem": false,
  "problemas": [
   "NSPA: não foi possível ler a página de origem (NSPA 503, em manutenção). O site continua a mostrar a recolha anterior.",
-  "NSPA: não é atualizada há 11 horas."
+  "NSPA: não é atualizada há 18 horas."
  ],
  "fontes": {
   "Diário da República": {
-   "oportunidades": 32,
-   "atualizado": "2026-12-28T20:48:38.420Z",
+   "oportunidades": 29,
+   "atualizado": "2026-12-29T03:41:52.520Z",
    "captura": {
     "naOrigem": 83,
     "lidas": 83,
@@ -26,8 +26,8 @@
    "indisponivel": "manutencao"
   },
   "NATO": {
-   "oportunidades": 505,
-   "atualizado": "2026-12-28T20:48:38.420Z",
+   "oportunidades": 506,
+   "atualizado": "2026-12-29T03:41:52.520Z",
    "captura": {
     "naOrigem": 457,
     "lidas": 456,
@@ -38,7 +38,7 @@
   },
   "UE": {
    "oportunidades": 63,
-   "atualizado": "2026-12-28T20:48:38.420Z",
+   "atualizado": "2026-12-29T03:41:52.520Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -49,7 +49,7 @@
   },
   "UE concursos": {
    "oportunidades": 22,
-   "atualizado": "2026-12-28T20:48:38.420Z",
+   "atualizado": "2026-12-29T03:41:52.520Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1447,
@@ -70,7 +70,6 @@
    29,
    29,
    29,
-   29,
    33,
    33,
    33,
@@ -138,7 +137,8 @@
    31,
    31,
    33,
-   32
+   32,
+   29
   ],
   "NSPA": [
    416,
@@ -216,7 +216,6 @@
   ],
   "NATO": [
    504,
-   504,
    505,
    506,
    490,
@@ -286,7 +285,8 @@
    489,
    505,
    489,
-   505
+   505,
+   506
   ],
   "UE": [
    64,
@@ -355,7 +355,7 @@
    64,
    64,
    64,
-   64,
+   63,
    63,
    63,
    63,
@@ -429,7 +429,7 @@
    23,
    23,
    23,
-   23,
+   22,
    22,
    22,
    22,
@@ -512,8 +512,10 @@
   ]
  },
  "seguidos": {
-  "NSPA:erro": 1,
-  "NSPA:antigo": 1
+  "NSPA:erro": 2,
+  "NSPA:antigo": 2
  },
- "avisados": {}
+ "avisados": {
+  "NSPA:erro": "2026-12-29T03:42:50.299Z"
+ }
 }
