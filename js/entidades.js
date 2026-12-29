@@ -238,15 +238,14 @@
     var L = S.lista.filter(function (e) { return SEL[e.id]; }).sort(function (a, b) { return a.curto.localeCompare(b.curto, 'pt'); }); if (!L.length) return;
     var IMG = function (p) { return BASE + 'assets/' + p; }, logo = function (e) { return e.logo ? '<img src="' + IMG(e.logo) + '" alt="">' : '<i>' + esc(inic(e.curto)) + '</i>'; };
     var secs = {}, dist = {}; L.forEach(function (e) { e.setores.forEach(function (x) { secs[x] = (secs[x] || 0) + 1; }); if (e.distrito) dist[e.distrito] = 1; });
-    var partes = S.dom.map(function (d) { return ['Domínio', DOMS.filter(function (y) { return y.id === d; })[0].nome]; })
-      .concat(S.tipo ? [['Tipo', TIPN[S.tipo]]] : []).concat(S.set.map(function (x) { return ['Setor', setNome(x)]; })).concat(S.grp ? [['Filtro', 'Grupo idD']] : []).concat(S.lic ? [['Filtro', 'Licenciadas pela DGAPDN']] : []).concat(S.dist ? [['Distrito', S.dist]] : []).concat(S.q ? [['Pesquisa', S.q]] : []);
-    var cab = partes[0], resto = partes.slice(1), ano = new Date().getFullYear();
-    var ic = cab && cab[0] === 'Domínio' ? '<i class="cv-ic">' + svg(DOMS.filter(function (y) { return y.nome === cab[1]; })[0].ic) + '</i>' : '';
+    var nomes = S.dom.length ? DOMS.filter(function (y) { return S.dom.indexOf(y.id) > -1; }).map(function (y) { return y.nome; }) : [];
+    var linhas = [[nomes.length === 1 ? 'Domínio' : 'Domínios', nomes], [S.set.length === 1 ? 'Setor' : 'Setores', S.set.map(setNome)], ['Tipo', S.tipo ? [TIPN[S.tipo]] : []], ['Distrito', S.dist ? [S.dist] : []], ['Filtro', (S.grp ? ['Grupo idD'] : []).concat(S.lic ? ['Licenciadas pela DGAPDN'] : [])], ['Pesquisa', S.q ? [S.q] : []]].filter(function (l) { return l[1].length; });
+    if (!linhas.length) linhas = [['Seleção', [L.length === 1 ? '1 entidade selecionada' : L.length + ' entidades selecionadas']]];
+    var ano = new Date().getFullYear();
     var BG = '<img class="cat-bg" src="' + IMG('cat-fundo.jpg') + '" alt="">';
     var h = '<section class="cv">' + BG + '<div class="cv-top"><img src="' + IMG('logo-idd-white.png') + '" alt=""><span>' + hoje() + '</span></div>' +
       '<div class="cv-mid"><div class="cv-ey">Catálogo · ' + ano + '</div><h1>Indústria de Defesa <b>portuguesa</b></h1>' +
-      '<div class="cv-sel"><span>' + ic + esc(cab ? cab[0] : 'Seleção') + '</span><b>' + esc(cab ? cab[1] : (L.length === 1 ? '1 entidade selecionada' : L.length + ' entidades selecionadas')) + '</b></div>' +
-      (resto.length ? '<div class="cv-chips">' + resto.map(function (p) { return '<span><em>' + esc(p[0]) + '</em>' + esc(p[1]) + '</span>'; }).join('') + '</div>' : '') + '</div>' +
+      '<div class="cv-sel">' + linhas.map(function (l) { return '<div class="cv-ln"><span>' + l[0] + '</span><p>' + l[1].map(function (x) { return '<b>' + esc(x) + '</b>'; }).join(' ') + '</p></div>'; }).join('') + '</div></div>' +
       '<img class="cv-mosaic" src="' + IMG('mosaic.webp') + '" alt="">' +
       '<div class="cv-stats"><div><b>' + L.length + '</b><span>' + (L.length === 1 ? 'entidade' : 'entidades') + '</span></div><div><b>' + Object.keys(secs).length + '</b><span>setores de atividade</span></div><div><b>' + Object.keys(dist).length + '</b><span>distritos e regiões</span></div></div>' +
       '<div class="cv-bot"><a href="https://www.iddportugal.pt">iddportugal.pt</a></div></section>';
