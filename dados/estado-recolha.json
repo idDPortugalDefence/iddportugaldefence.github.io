@@ -1,14 +1,13 @@
 {
- "verificado": "2027-01-02T07:45:03.387Z",
+ "verificado": "2027-01-02T15:19:45.751Z",
  "tudoBem": false,
  "problemas": [
-  "NSPA: não foi possível ler a página de origem (fetch failed · o site demorou demasiado a responder · UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: eportal.nspa.nato.int:443, timeout: 10000ms) (após 3 tentativas) · o site demorou demasiado a responder). O site continua a mostrar a recolha anterior.",
-  "NSPA: não é atualizada há 21 horas."
+  "NCIA: não é atualizada há 12 horas. O computador pode estar desligado ou a tarefa agendada parou."
  ],
  "fontes": {
   "Diário da República": {
    "oportunidades": 33,
-   "atualizado": "2027-01-02T07:43:32.906Z",
+   "atualizado": "2027-01-02T15:18:28.739Z",
    "captura": {
     "naOrigem": 29,
     "lidas": 29,
@@ -20,14 +19,21 @@
   },
   "NSPA": {
    "oportunidades": 416,
-   "atualizado": "2027-01-01T11:00:13.128Z",
-   "captura": null,
-   "ok": false,
-   "indisponivel": "erro"
+   "atualizado": "2027-01-02T15:18:28.739Z",
+   "captura": {
+    "naOrigem": 4514,
+    "lidas": 4514,
+    "malformadas": 0,
+    "semTitulo": 0,
+    "semPrazo": 0,
+    "paginas": 23,
+    "limiteAtingido": false
+   },
+   "ok": true
   },
   "NATO": {
-   "oportunidades": 505,
-   "atualizado": "2027-01-02T07:43:32.906Z",
+   "oportunidades": 490,
+   "atualizado": "2027-01-02T15:18:28.739Z",
    "captura": {
     "naOrigem": 457,
     "lidas": 456,
@@ -38,7 +44,7 @@
   },
   "UE": {
    "oportunidades": 63,
-   "atualizado": "2027-01-02T07:43:32.906Z",
+   "atualizado": "2027-01-02T15:18:28.739Z",
    "captura": {
     "naOrigemTotal": 41,
     "limiteAtingido": false,
@@ -49,7 +55,7 @@
   },
   "UE concursos": {
    "oportunidades": 22,
-   "atualizado": "2027-01-02T07:43:32.906Z",
+   "atualizado": "2027-01-02T15:18:28.739Z",
    "captura": {
     "limiteAtingido": false,
     "naOrigem": 1448,
@@ -62,12 +68,11 @@
    "oportunidades": 30,
    "atualizado": "2027-01-02T03:12:07.332Z",
    "captura": null,
-   "ok": true
+   "ok": false
   }
  },
  "historico": {
   "Diário da República": [
-   32,
    32,
    32,
    32,
@@ -132,6 +137,7 @@
    32,
    31,
    31,
+   33,
    33,
    33,
    33,
@@ -215,7 +221,6 @@
    416
   ],
   "NATO": [
-   489,
    490,
    490,
    506,
@@ -286,7 +291,8 @@
    490,
    505,
    505,
-   505
+   505,
+   490
   ],
   "UE": [
    64,
@@ -340,7 +346,7 @@
    64,
    64,
    64,
-   64,
+   63,
    63,
    63,
    63,
@@ -414,7 +420,7 @@
    23,
    23,
    23,
-   23,
+   22,
    22,
    22,
    22,
@@ -512,10 +518,7 @@
   ]
  },
  "seguidos": {
-  "NSPA:erro": 3,
-  "NSPA:antigo": 3
+  "NCIA:antigo": 1
  },
- "avisados": {
-  "NSPA:erro": "2027-01-02T00:43:01.110Z"
- }
+ "avisados": {}
 }
